@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-11-27 12:17:24",
+ "generatedAt": "2026-11-30 21:10:41",
  "site": {
   "title": "硬见 · 智能硬件产品笔记",
   "subtitle": "一套面向工程端的产品拆解笔记：从原理、参数到落地案例",
@@ -414,6 +414,14 @@
    "categoryName": "网络与传输",
    "url": "article.html?slug=wireless-bridge",
    "chunks": 61
+  },
+  {
+   "slug": "lorawan-gateway",
+   "title": "LoRaWAN物联网关产品综述：把分散电池供电的低功耗终端用LoRa扩频信号汇聚回传，在52号文红线内用最低空中时间接住海量小节点",
+   "category": "iot",
+   "categoryName": "物联网感知",
+   "url": "article.html?slug=lorawan-gateway",
+   "chunks": 76
   }
  ],
  "chunks": [
@@ -30846,6 +30854,766 @@
    "section": "无线网桥产品综述 › 附录 C 标准索引",
    "text": "GB 4943.1 音视频/信息技术设备安全 GB/T 4208 外壳防护等级（IP 代码） GB 50348-2018 安全防范工程技术标准 GB 50395-2007 视频安防监控系统工程设计规范",
    "url": "article.html?slug=wireless-bridge"
+  },
+  {
+   "id": 3043,
+   "slug": "lorawan-gateway",
+   "article": "LoRaWAN物联网关产品综述：把分散电池供电的低功耗终端用LoRa扩频信号汇聚回传，在52号文红线内用最低空中时间接住海量小节点",
+   "category": "iot",
+   "categoryName": "物联网感知",
+   "section": "LoRaWAN物联网关产品综述：把分散电池供电的低功耗终端用LoRa扩频信号汇聚回传，在52号文红线内用最低空中时间接住海量小节点",
+   "text": "概念图：一片园区里分散的水表、烟感与土壤传感器以 LoRa 扩频信号汇聚到一座屋顶网关，网关再经以太网/4G 回传到网络服务器；图上标注上行 96 信道、空中时间、链路预算与 8 路并行解调。示意图。",
+   "url": "article.html?slug=lorawan-gateway"
+  },
+  {
+   "id": 3044,
+   "slug": "lorawan-gateway",
+   "article": "LoRaWAN物联网关产品综述：把分散电池供电的低功耗终端用LoRa扩频信号汇聚回传，在52号文红线内用最低空中时间接住海量小节点",
+   "category": "iot",
+   "categoryName": "物联网感知",
+   "section": "LoRaWAN物联网关产品综述 › 〇 一句话定位",
+   "text": "LoRaWAN 物联网关（工程上常称「LoRa 网关」「LoRaWAN 网关」「物联网关」「集中器」「无线汇聚网关」「LoRaWAN gateway」「chirp stack 网关」）是 把一大片分散、电池供电的低功耗终端用 LoRa 扩频信号收上来，再经以太网/4G/Wi-Fi 回传到网络服务器的设备：它一端用 SX1301 等多通道 concentrates 射频前端同时解调 8 路乃至更多 LoRa 上行，另一端以标准 IP 链路把报文转发给 LoRaWAN Network Server，自身不解析业务、不管终端权限，只做「射频汇聚 + 透明回传」 。",
+   "url": "article.html?slug=lorawan-gateway"
+  },
+  {
+   "id": 3045,
+   "slug": "lorawan-gateway",
+   "article": "LoRaWAN物联网关产品综述：把分散电池供电的低功耗终端用LoRa扩频信号汇聚回传，在52号文红线内用最低空中时间接住海量小节点",
+   "category": "iot",
+   "categoryName": "物联网感知",
+   "section": "LoRaWAN物联网关产品综述 › 〇 一句话定位",
+   "text": "它买的不是「一个能连很多传感器的盒子」，而是「在 470 510 MHz 免许可频段里、在 52 号文的功率与时长红线内、用最低的空中时间把成千上万节点可靠收上来、网关常年在线」的确定性。上行 96 信道决定容量天花板、扩频因子 SF 决定距离与空中时间的取舍、ALOHA 碰撞决定并发上限、法规决定这频段能不能这么用。",
+   "url": "article.html?slug=lorawan-gateway"
+  },
+  {
+   "id": 3046,
+   "slug": "lorawan-gateway",
+   "article": "LoRaWAN物联网关产品综述：把分散电池供电的低功耗终端用LoRa扩频信号汇聚回传，在52号文红线内用最低空中时间接住海量小节点",
+   "category": "iot",
+   "categoryName": "物联网感知",
+   "section": "LoRaWAN物联网关产品综述 › 〇 一句话定位",
+   "text": "本篇与 iot 分类明确分工：网关管「分散终端怎么收上来、怎么回传」，同系列的终端节点（传感器/表计）不在本篇范围；与 network 分类《无线网桥》也不同——网桥是「点对点替代光缆、扛大吞吐」，网关是「点对多点汇聚、扛海量低速率小包」。与 NB-IoT 的差别更根本：NB-IoT 借运营商蜂窝基站、无需自建网关，LoRaWAN 要自己布网关但免流量费、自主可控。一句话区分： 网桥管「没缆怎么点对点」，网关管「海量小节点怎么汇聚回传」，蜂窝管「借别人的网覆盖」 。",
+   "url": "article.html?slug=lorawan-gateway"
+  },
+  {
+   "id": 3047,
+   "slug": "lorawan-gateway",
+   "article": "LoRaWAN物联网关产品综述：把分散电池供电的低功耗终端用LoRa扩频信号汇聚回传，在52号文红线内用最低空中时间接住海量小节点",
+   "category": "iot",
+   "categoryName": "物联网感知",
+   "section": "LoRaWAN物联网关产品综述 › 〇 一句话定位",
+   "text": "反直觉点一：网关不是「功率更大的节点」，而是一台「多通道并行解调的射频服务器」。 终端用 SX1276/SX1262 单通路芯片，同一时刻只能收发一路；网关用 SX1301 一类前端有 8 路并行 LoRa 解调通道 + 1 路 GFSK ，能同时抓住 8 个不同信道/不同 SF 的上行。真正卡住网关容量的不是发射功率，而是 空中时间（ToA）与 ALOHA 碰撞 ：SF12 传 20 字节要约 743 ms、占用信道时间是 SF7 的约 18 倍，节点一多、SF 一高，信道就被占用时间吃满（算例 3、4、5、6）。",
+   "url": "article.html?slug=lorawan-gateway"
+  },
+  {
+   "id": 3048,
+   "slug": "lorawan-gateway",
+   "article": "LoRaWAN物联网关产品综述：把分散电池供电的低功耗终端用LoRa扩频信号汇聚回传，在52号文红线内用最低空中时间接住海量小节点",
+   "category": "iot",
+   "categoryName": "物联网感知",
+   "section": "LoRaWAN物联网关产品综述 › 〇 一句话定位",
+   "text": "反直觉点二：「标称覆盖 10 km」在城区要打三折，而且免执照不等于随便用。 470 MHz 自由空间 10 km 损耗约 105.9 dB（算例 1），账面链路预算 158 dB 看似能打很远，但砖墙 10 15 dB/堵、金属表箱 10 20 dB、密集楼栋 15 25 dB、再加 10 dB 衰落余量一扣，城区稳定覆盖就剩 1 3 km。",
+   "url": "article.html?slug=lorawan-gateway"
+  },
+  {
+   "id": 3049,
+   "slug": "lorawan-gateway",
+   "article": "LoRaWAN物联网关产品综述：把分散电池供电的低功耗终端用LoRa扩频信号汇聚回传，在52号文红线内用最低空中时间接住海量小节点",
+   "category": "iot",
+   "categoryName": "物联网感知",
+   "section": "LoRaWAN物联网关产品综述 › 〇 一句话定位",
+   "text": " 更关键的是法规 ：工信部 2019 年第 52 号公告下 470 510 MHz 民用计量设备 免频率许可、免执照、免型号核准，但被限定在「建筑楼宇、住宅小区及村庄等小范围组网」和「电力/热力/水务/燃气等公用计量业务」，且不得有害干扰、不受保护、不得擅自加大功率或改天线 ——拿它做城市级城域网、停车场等非计量业务，正好踩在红线外（算例 2、第 3.6 节）。",
+   "url": "article.html?slug=lorawan-gateway"
+  },
+  {
+   "id": 3050,
+   "slug": "lorawan-gateway",
+   "article": "LoRaWAN物联网关产品综述：把分散电池供电的低功耗终端用LoRa扩频信号汇聚回传，在52号文红线内用最低空中时间接住海量小节点",
+   "category": "iot",
+   "categoryName": "物联网感知",
+   "section": "LoRaWAN物联网关产品综述 › 〇 一句话定位",
+   "text": "反直觉点三：SF 越高越远是半句真话，高 SF 会反过来压低全网容量。 SF 每加一级，灵敏度约改善 3 dB、速率减半、空中时间翻倍：SF12 比 SF7 灵敏度高约 23 dB，但传同样包要 18 倍时间。 一个边缘节点抬高 SF 保住自己的链路，代价是全网关信道被它占用 18 倍、其他节点碰撞率上升 。所以 ADR（自适应数据速率）的正确目标不是「让每个节点用最高 SF」，而是「用刚好够通的最低 SF」——把节点从 SF12 降到 SF7，单包空中时间 743 ms→40 ms，网关可容纳节点数能提升一个数量级（算例 3、4、9）。",
+   "url": "article.html?slug=lorawan-gateway"
+  },
+  {
+   "id": 3051,
+   "slug": "lorawan-gateway",
+   "article": "LoRaWAN物联网关产品综述：把分散电池供电的低功耗终端用LoRa扩频信号汇聚回传，在52号文红线内用最低空中时间接住海量小节点",
+   "category": "iot",
+   "categoryName": "物联网感知",
+   "section": "LoRaWAN物联网关产品综述 › 〇 一句话定位",
+   "text": "反直觉点四：网关越多越可靠，但「可靠」不等于「快」，下行还是单信道瓶颈。 不同 SF 在同一信道近似正交、同一 SF 同频仍是纯 ALOHA，多网关靠宏分集提升的是 包送达率 ，不是单包速率。而下行更紧：52 号文要求网关任意时刻限单个信道发射、单次发射 ≤1 s，Class A 终端又只在上行后开两个短接收窗口—— 上行确认包（ACK）会挤占本就稀缺的下行资源 ，下行密度设计不好，上行再强也收不到确认（算例 5、12、13）。",
+   "url": "article.html?slug=lorawan-gateway"
+  },
+  {
+   "id": 3052,
+   "slug": "lorawan-gateway",
+   "article": "LoRaWAN物联网关产品综述：把分散电池供电的低功耗终端用LoRa扩频信号汇聚回传，在52号文红线内用最低空中时间接住海量小节点",
+   "category": "iot",
+   "categoryName": "物联网感知",
+   "section": "LoRaWAN物联网关产品综述 › 〇 一句话定位",
+   "text": "锚定数字 （均有公开标准或稳定来源可查）： 工信部 2019 年第 52 号公告《微功率短距离无线电发射设备目录和技术要求》 （2020-01-01 起施行；民用计量仪表 470 510 MHz 自 2022-01-01 起按新要求；符合目录的免频率使用许可、免无线电台执照、免型号核准，但不得有害干扰、不得提出免受干扰保护、不得擅自改变使用场景/扩大频段/加大功率/更改天线，场景限建筑楼宇·住宅小区·村庄等小范围、业务限公用计量）／ 《中华人民共和国无线电管理条例》（2016 修订） 与 SRRC 无线电发射设备型号核准（CMIIT ID） （超出微功率目录或非公用计量场景须核准）／ LoRa Alliance TS001-1.0.",
+   "url": "article.html?slug=lorawan-gateway"
+  },
+  {
+   "id": 3053,
+   "slug": "lorawan-gateway",
+   "article": "LoRaWAN物联网关产品综述：把分散电池供电的低功耗终端用LoRa扩频信号汇聚回传，在52号文红线内用最低空中时间接住海量小节点",
+   "category": "iot",
+   "categoryName": "物联网感知",
+   "section": "LoRaWAN物联网关产品综述 › 〇 一句话定位",
+   "text": "4《LoRaWAN Link Layer Specification v1.0.4》 与 LoRaWAN 1.1 （Class A/B/C、ADR 退避 ADR ACK LIMIT=64 / ADR ACK DELAY=32）／ LoRaWAN RP002-1.0.x 地区参数 CN470 （上行 96 信道 470.3 489.3 MHz 步进 200 kHz、下行 48 信道 500.3 509.7 MHz、BW 125 kHz / CR 4/5、DR0=SF12(250 bps) DR5=SF7(5470 bps)、MaxEIRP 19.15 dBm 默认 14 dBm、RX2=505.",
+   "url": "article.html?slug=lorawan-gateway"
+  },
+  {
+   "id": 3054,
+   "slug": "lorawan-gateway",
+   "article": "LoRaWAN物联网关产品综述：把分散电池供电的低功耗终端用LoRa扩频信号汇聚回传，在52号文红线内用最低空中时间接住海量小节点",
+   "category": "iot",
+   "categoryName": "物联网感知",
+   "section": "LoRaWAN物联网关产品综述 › 〇 一句话定位",
+   "text": "3 MHz/DR0、RX1 信道=上行信道 mod 48、最大载荷 DR0 59 B DR5 230 B）／ Semtech SX1301 （8 路 LoRa 并行解调 + 1 路 GFSK）、 SX1276/SX1268 （SF12/125 kHz 灵敏度约 -148 dBm）／ GB/T 32400 系列 （物联网无线电发射设备）、 GB 4943.1 、 GB/T 9254.1 （设备安全与电磁兼容）／ 工程参数（FSPL、链路预算、ToA、ALOHA 容量、电池寿命、穿透损耗）为 工程基准 / 演示估算，厂商口径均未独立复现，须以现场勘测与实测验收 。 ---",
+   "url": "article.html?slug=lorawan-gateway"
+  },
+  {
+   "id": 3055,
+   "slug": "lorawan-gateway",
+   "article": "LoRaWAN物联网关产品综述：把分散电池供电的低功耗终端用LoRa扩频信号汇聚回传，在52号文红线内用最低空中时间接住海量小节点",
+   "category": "iot",
+   "categoryName": "物联网感知",
+   "section": "LoRaWAN物联网关产品综述 › 一、产品设计方案 › 1.1 系统组成：一片终端 + 一座网关 + 一条回传 + 一个服务器",
+   "text": "一套 LoRaWAN 系统由四部分构成，核心是「终端睡、网关听、服务器算」： 海量终端节点（感知末梢） ：水表、烟感、土壤传感器、资产标签等，用 SX1276/SX1262 单通路 LoRa 芯片，电池供电，平时深度休眠（约 1 2 μA），按业务周期醒来发一帧小包（几字节到几十字节），发完开启 Class A 短接收窗口，然后继续睡。终端不关心网关在哪，也不建立连接。",
+   "url": "article.html?slug=lorawan-gateway"
+  },
+  {
+   "id": 3056,
+   "slug": "lorawan-gateway",
+   "article": "LoRaWAN物联网关产品综述：把分散电池供电的低功耗终端用LoRa扩频信号汇聚回传，在52号文红线内用最低空中时间接住海量小节点",
+   "category": "iot",
+   "categoryName": "物联网感知",
+   "section": "LoRaWAN物联网关产品综述 › 一、产品设计方案 › 1.1 系统组成：一片终端 + 一座网关 + 一条回传 + 一个服务器",
+   "text": "LoRaWAN 网关（本篇主角） ：核心是 SX1301 等多通道集中器射频前端—— 8 路并行 LoRa 解调通道 同时监听不同信道/SF，加一路 GFSK；主控（多为 ARM + Linux）跑 packet forwarder，把收到的 LoRa 帧打成 UDP 报文经回传送上网络服务器。按形态分 室内型 （小容量、Wi-Fi/以太网回传）、 室外一体化型 （IP65 IP67、PoE 供电、4G 回传）、 导轨工业型 （宽温、冗余供电）、 宏基站型 （多射频前端、GPS 同步、大容量）。",
+   "url": "article.html?slug=lorawan-gateway"
+  },
+  {
+   "id": 3057,
+   "slug": "lorawan-gateway",
+   "article": "LoRaWAN物联网关产品综述：把分散电池供电的低功耗终端用LoRa扩频信号汇聚回传，在52号文红线内用最低空中时间接住海量小节点",
+   "category": "iot",
+   "categoryName": "物联网感知",
+   "section": "LoRaWAN物联网关产品综述 › 一、产品设计方案 › 1.1 系统组成：一片终端 + 一座网关 + 一条回传 + 一个服务器",
+   "text": "一条 IP 回传链路 ：以太网 / 4G / Wi-Fi，把网关收到的报文透明送到网络服务器；网关与服务器之间走标准 UDP（Semtech UDP packet forwarder）或 MQTT 等，回传延迟通常几十毫秒，远小于 LoRa 空口时间。 网络服务器与应用层 ：LoRaWAN Network Server（如 ChirpStack、TTN）负责去重（多网关收到同一帧只算一次）、解密、ADR 决策、下行调度，再把数据交给应用服务器做业务解析。",
+   "url": "article.html?slug=lorawan-gateway"
+  },
+  {
+   "id": 3058,
+   "slug": "lorawan-gateway",
+   "article": "LoRaWAN物联网关产品综述：把分散电池供电的低功耗终端用LoRa扩频信号汇聚回传，在52号文红线内用最低空中时间接住海量小节点",
+   "category": "iot",
+   "categoryName": "物联网感知",
+   "section": "LoRaWAN物联网关产品综述 › 一、产品设计方案 › 1.2 三种典型组网形态",
+   "text": "形态 做法 适用 工程取舍 单网关星型 一片区内一座网关，终端直连 园区、小区、厂区，半径 1 3 km 最简单、成本最低；网关单点故障即全区断联（算例 1、2） 多网关宏分集 重叠覆盖区布多座网关，同帧多点接收 大园区、地形复杂、关键计量 靠分集提升送达率（算例 12）；需服务器去重与回传带宽冗余（算例 14） 网关 + 中继/回传级联 偏远网关经另一网关或 4G 回传 分散点位、无有线回传 部署灵活；回传链路成为新瓶颈与单点（算例 14）",
+   "url": "article.html?slug=lorawan-gateway"
+  },
+  {
+   "id": 3059,
+   "slug": "lorawan-gateway",
+   "article": "LoRaWAN物联网关产品综述：把分散电池供电的低功耗终端用LoRa扩频信号汇聚回传，在52号文红线内用最低空中时间接住海量小节点",
+   "category": "iot",
+   "categoryName": "物联网感知",
+   "section": "LoRaWAN物联网关产品综述 › 一、产品设计方案 › 1.2 三种典型组网形态",
+   "text": "工程上先算「单网关能收多少节点、覆盖多大」，再定「一座够不够、要不要多网关分集」，最后才选形态。 不是先看网关标称「接 1 万个节点」，而是先把实际距离、SF 分布、空中时间、ALOHA 碰撞与法规 EIRP 逐项对账 （算例 1 6）。",
+   "url": "article.html?slug=lorawan-gateway"
+  },
+  {
+   "id": 3060,
+   "slug": "lorawan-gateway",
+   "article": "LoRaWAN物联网关产品综述：把分散电池供电的低功耗终端用LoRa扩频信号汇聚回传，在52号文红线内用最低空中时间接住海量小节点",
+   "category": "iot",
+   "categoryName": "物联网感知",
+   "section": "LoRaWAN物联网关产品综述 › 一、产品设计方案 › 1.4 系统架构图",
+   "text": "图 1：LoRaWAN 系统架构——左侧分散终端（水表/烟感/土壤传感器）以 LoRa 上行汇聚到屋顶网关 8 路解调前端，经以太网/4G 回传到网络服务器与应用层；右下角对比单网关星型、多网关分集与回传级联三种形态。 ---",
+   "url": "article.html?slug=lorawan-gateway"
+  },
+  {
+   "id": 3061,
+   "slug": "lorawan-gateway",
+   "article": "LoRaWAN物联网关产品综述：把分散电池供电的低功耗终端用LoRa扩频信号汇聚回传，在52号文红线内用最低空中时间接住海量小节点",
+   "category": "iot",
+   "categoryName": "物联网感知",
+   "section": "LoRaWAN物联网关产品综述 › 二、核心参数与选型 › 2.1 关键参数清单（工程基准）",
+   "text": "下表为招标文件常见技术要求与工程基准（法规与规范为实查，厂商口径已标注，未独立复现），具体以厂家 datasheet、现行法规原文与现场实测为准： 参数 典型区间 / 要求 选型含义 执行法规 工信部 2019 年第 52 号公告；非计量场景须 SRRC 型号核准 先确认频段、功率、场景合规（第 3.6 节） 工作频段 CN470 上行 470.3 489.3 MHz（96 信道）；下行 500.3 509.7 MHz（48 信道） 免许可但受限，境外 868/915 频段国内不开放（算例 13） 调制方式 LoRa CSS 扩频，BW 125 kHz / CR 4/5 扩频抗多径，灵敏度高（算例 7）",
+   "url": "article.html?slug=lorawan-gateway"
+  },
+  {
+   "id": 3062,
+   "slug": "lorawan-gateway",
+   "article": "LoRaWAN物联网关产品综述：把分散电池供电的低功耗终端用LoRa扩频信号汇聚回传，在52号文红线内用最低空中时间接住海量小节点",
+   "category": "iot",
+   "categoryName": "物联网感知",
+   "section": "LoRaWAN物联网关产品综述 › 二、核心参数与选型 › 2.1 关键参数清单（工程基准）",
+   "text": "数据速率 DR0=SF12(250 bps) DR5=SF7(5470 bps) SF 越低越快、空中时间越短（算例 3、4） 发射功率 终端默认 14 dBm，MaxEIRP 19.15 dBm（地区参数）；52 号文民用计量 50 mW ERP 档 与天线合计受 EIRP 硬限，不能光加天线（算例 11） 接收灵敏度 SX1276 SF12/125 kHz 约 -148 dBm；网关约 -140 dBm（厂商口径） 决定链路预算与覆盖（算例 2、7） 解调通道 SX1301 8 路 LoRa 并行 + 1 路 GFSK（厂商口径） 并发容量看通道数与空中时间（算例 6）",
+   "url": "article.html?slug=lorawan-gateway"
+  },
+  {
+   "id": 3063,
+   "slug": "lorawan-gateway",
+   "article": "LoRaWAN物联网关产品综述：把分散电池供电的低功耗终端用LoRa扩频信号汇聚回传，在52号文红线内用最低空中时间接住海量小节点",
+   "category": "iot",
+   "categoryName": "物联网感知",
+   "section": "LoRaWAN物联网关产品综述 › 二、核心参数与选型 › 2.1 关键参数清单（工程基准）",
+   "text": "单次发射时长 LoRaWAN 地区参数 ≤5 s；52 号文 ≤1 s、占用带宽 ≤500 kHz 高 SF 大包会超 1 s 红线（算例 4） 上行容量 纯 ALOHA，理论吞吐上限约 18%（S=Ge^-2G 峰值） 并发节点越多碰撞越重（算例 5、6） 最大载荷 DR0 59 B DR5 230 B（CN470 地区参数） 大包要降 SF 或分片（算例 4） 下行窗口 Class A 上行后 RX1=1 s、RX2=2 s；RX2 默认 505.3 MHz/DR0 下行走单信道、资源稀缺（算例 10、13）",
+   "url": "article.html?slug=lorawan-gateway"
+  },
+  {
+   "id": 3064,
+   "slug": "lorawan-gateway",
+   "article": "LoRaWAN物联网关产品综述：把分散电池供电的低功耗终端用LoRa扩频信号汇聚回传，在52号文红线内用最低空中时间接住海量小节点",
+   "category": "iot",
+   "categoryName": "物联网感知",
+   "section": "LoRaWAN物联网关产品综述 › 二、核心参数与选型 › 2.1 关键参数清单（工程基准）",
+   "text": "供电与防护 网关 12 VDC / PoE 802.3at；室外 IP65 IP67；防雷接地 回传与供电是网关在线率关键（算例 14） 终端续航 Class A 电池 3 10 年（休眠 1 2 μA） 电池寿命由发包频次与 SF 决定（算例 8）",
+   "url": "article.html?slug=lorawan-gateway"
+  },
+  {
+   "id": 3065,
+   "slug": "lorawan-gateway",
+   "article": "LoRaWAN物联网关产品综述：把分散电池供电的低功耗终端用LoRa扩频信号汇聚回传，在52号文红线内用最低空中时间接住海量小节点",
+   "category": "iot",
+   "categoryName": "物联网感知",
+   "section": "LoRaWAN物联网关产品综述 › 二、核心参数与选型 › 2.2 十四个原创工程算例",
+   "text": "下面每一条都是定距离、算预算、配信道、做验收时要真算的账，标号贯穿正文。参数按「工程基准 / 演示估算 / 厂商口径」给出，以现场实测为准。 【算例 1】自由空间损耗——470 MHz 比 2.4 G 少损约 6 dB 微波在自由空间扩散的损耗（FSPL，工程基准公式）： $$L {fs}=32.44+20\\lg f {\\mathrm{MHz}}+20\\lg d {\\mathrm{km}}$$ 470 MHz、1 km：$L {fs}=32.44+20\\lg 470+0=32.44+53.44\\approx85.9\\ \\mathrm{dB}$。",
+   "url": "article.html?slug=lorawan-gateway"
+  },
+  {
+   "id": 3066,
+   "slug": "lorawan-gateway",
+   "article": "LoRaWAN物联网关产品综述：把分散电池供电的低功耗终端用LoRa扩频信号汇聚回传，在52号文红线内用最低空中时间接住海量小节点",
+   "category": "iot",
+   "categoryName": "物联网感知",
+   "section": "LoRaWAN物联网关产品综述 › 二、核心参数与选型 › 2.2 十四个原创工程算例",
+   "text": "5 km：$85.9+20\\lg 5=85.9+14.0\\approx99.9$ dB。10 km：$85.9+20\\approx105.9$ dB。 2.4 GHz、1 km：$32.44+20\\lg 2400=32.44+67.6\\approx100.0$ dB。 结论：470 MHz 比 2.4 GHz 每公里少损约 14 dB，相当于同样功率下自由空间覆盖距离约翻倍 ，这是「亚 GHz 绕射好、覆盖远」的物理根源。但自由空间只是理想值，城区穿透与衰落才是真瓶颈（算例 2、3）。 图 2：左——链路预算瀑布图（发射功率加增益、扣自由空间与穿透损耗，落到灵敏度门限）；右——SF 与灵敏度/速率/空中时间的三方权衡曲线。",
+   "url": "article.html?slug=lorawan-gateway"
+  },
+  {
+   "id": 3067,
+   "slug": "lorawan-gateway",
+   "article": "LoRaWAN物联网关产品综述：把分散电池供电的低功耗终端用LoRa扩频信号汇聚回传，在52号文红线内用最低空中时间接住海量小节点",
+   "category": "iot",
+   "categoryName": "物联网感知",
+   "section": "LoRaWAN物联网关产品综述 › 二、核心参数与选型 › 2.2 十四个原创工程算例",
+   "text": "【算例 2】链路预算与覆盖半径——账面 158 dB，城区打三折 链路预算（工程基准）： $$LB=P t+G t+G r-S {rx}$$ 取终端 $P t=17$ dBm（52 号文 50 mW ERP 档口径），两端天线各 $G t=G r=2$ dBi，SF12 接收灵敏度 $S {rx}=-137$ dBm（保守值，芯片标称可达 -148 dBm）： $$LB=17+2+2-(-137)=158\\ \\mathrm{dB}$$",
+   "url": "article.html?slug=lorawan-gateway"
+  },
+  {
+   "id": 3068,
+   "slug": "lorawan-gateway",
+   "article": "LoRaWAN物联网关产品综述：把分散电池供电的低功耗终端用LoRa扩频信号汇聚回传，在52号文红线内用最低空中时间接住海量小节点",
+   "category": "iot",
+   "categoryName": "物联网感知",
+   "section": "LoRaWAN物联网关产品综述 › 二、核心参数与选型 › 2.2 十四个原创工程算例",
+   "text": "若按自由空间只允许 10 dB 衰落余量，允许路径损耗 $=158-10=148$ dB，反推 $d$：$20\\lg d=148-85.9=62.1$ → $d\\approx10^{3.1}\\approx1260$ km（显然自由空间不适用）。真实城区要扣穿透：砖墙 $12\\times3=36$ dB、金属表箱 15 dB、密集楼栋 20 dB、植被雨衰 3 dB、衰落余量 10 dB，合计约 84 dB → 可用 $158-84=74$ dB → $20\\lg d=74-...",
+   "url": "article.html?slug=lorawan-gateway"
+  },
+  {
+   "id": 3069,
+   "slug": "lorawan-gateway",
+   "article": "LoRaWAN物联网关产品综述：把分散电池供电的低功耗终端用LoRa扩频信号汇聚回传，在52号文红线内用最低空中时间接住海量小节点",
+   "category": "iot",
+   "categoryName": "物联网感知",
+   "section": "LoRaWAN物联网关产品综述 › 二、核心参数与选型 › 2.2 十四个原创工程算例",
+   "text": "$ 已低于 1 km 损耗，说明 SF12 大余量在密集城区也只够 1 3 km ，开阔农排点可到 5 10 km—— 覆盖是穿透预算算出来的，不是标称公里数 （算例 3）。 【算例 3】SF 灵敏度与速率阶梯——每加一级 SF，灵敏度 +3 dB、速率减半 LoRa 扩频因子 SF 决定每符号的啁啾数 $2^{SF}$，SF 每加一级（工程基准 / 厂商口径）：符号时长翻倍、速率约减半、灵敏度改善约 3 dB： SF 速率 (bps, 125 k) 灵敏度 (dBm, 厂商口径) 相对 SF7 空中时间 SF7 5470 约 -125 1× SF9 1760 约 -131 约 4×",
+   "url": "article.html?slug=lorawan-gateway"
+  },
+  {
+   "id": 3070,
+   "slug": "lorawan-gateway",
+   "article": "LoRaWAN物联网关产品综述：把分散电池供电的低功耗终端用LoRa扩频信号汇聚回传，在52号文红线内用最低空中时间接住海量小节点",
+   "category": "iot",
+   "categoryName": "物联网感知",
+   "section": "LoRaWAN物联网关产品综述 › 二、核心参数与选型 › 2.2 十四个原创工程算例",
+   "text": "SF12 250 约 -140 -148 约 18× 从 SF7 到 SF12：灵敏度改善约 15 23 dB（换 4 8 倍距离），代价是速率降到 1/22、空中时间涨到 18 倍。 结论：SF 是「距离换容量」的旋钮，不是越高越好 。边缘节点该用高 SF 保链路，近点节点必须压到低 SF 给全网腾信道（算例 4、9）。 【算例 4】空中时间 ToA——SF12 传 20 字节要 743 ms，逼近 1 s 红线 LoRa 符号时长与载荷符号数（工程基准公式）：",
+   "url": "article.html?slug=lorawan-gateway"
+  },
+  {
+   "id": 3071,
+   "slug": "lorawan-gateway",
+   "article": "LoRaWAN物联网关产品综述：把分散电池供电的低功耗终端用LoRa扩频信号汇聚回传，在52号文红线内用最低空中时间接住海量小节点",
+   "category": "iot",
+   "categoryName": "物联网感知",
+   "section": "LoRaWAN物联网关产品综述 › 二、核心参数与选型 › 2.2 十四个原创工程算例",
+   "text": "$$T {sym}=\\frac{2^{SF}}{BW},\\qquad T {payload}=\\left(8+\\max\\left(0,\\left\\lceil\\frac{8PL-4SF+28}{4(SF-2)}\\right\\rceil(CR+4)\\right)\\right)T {sym}$$",
+   "url": "article.html?slug=lorawan-gateway"
+  },
+  {
+   "id": 3072,
+   "slug": "lorawan-gateway",
+   "article": "LoRaWAN物联网关产品综述：把分散电池供电的低功耗终端用LoRa扩频信号汇聚回传，在52号文红线内用最低空中时间接住海量小节点",
+   "category": "iot",
+   "categoryName": "物联网感知",
+   "section": "LoRaWAN物联网关产品综述 › 二、核心参数与选型 › 2.2 十四个原创工程算例",
+   "text": "取 $BW=125$ kHz、$CR=1$（即 4/5）、$PL=20$ 字节（前导码 8 符号）：SF7：$T {sym}=128/125000=1.024$ ms，载荷符号约 25 → $T {ToA}\\approx(8+25)\\times1.024\\approx34$ ms（厂商口径约 40 ms）。SF9：$T {sym}=512/125000=4.096$ ms，载荷符号约 32 → $(8+32)\\times4.096\\approx164$ ms（厂商口径约 148 ms）。SF12：$T {sym}=4096/125000=32.77$ ms，载荷符号约 23 → $(8+23)\\times32.",
+   "url": "article.html?slug=lorawan-gateway"
+  },
+  {
+   "id": 3073,
+   "slug": "lorawan-gateway",
+   "article": "LoRaWAN物联网关产品综述：把分散电池供电的低功耗终端用LoRa扩频信号汇聚回传，在52号文红线内用最低空中时间接住海量小节点",
+   "category": "iot",
+   "categoryName": "物联网感知",
+   "section": "LoRaWAN物联网关产品综述 › 二、核心参数与选型 › 2.2 十四个原创工程算例",
+   "text": "77\\approx1016$ ms（厂商口径约 743 ms，取口径值）。 结论：同样 20 字节，SF12 占用信道约 743 ms，是 SF7 的约 18 倍 ；52 号文单次发射 ≤1 s，SF12 传 20 字节已逼近红线—— 大包 + 高 SF 既吃满信道又踩法规 ，必须降包长或降 SF（算例 3、9）。 【算例 5】纯 ALOHA 容量——理论吞吐上限只有约 18% LoRaWAN 上行是纯 ALOHA（想发就发、不先听），归一化吞吐 $S$ 与 offered load $G$ 的关系（工程基准）： $$S=G\\,e^{-2G}$$",
+   "url": "article.html?slug=lorawan-gateway"
+  },
+  {
+   "id": 3074,
+   "slug": "lorawan-gateway",
+   "article": "LoRaWAN物联网关产品综述：把分散电池供电的低功耗终端用LoRa扩频信号汇聚回传，在52号文红线内用最低空中时间接住海量小节点",
+   "category": "iot",
+   "categoryName": "物联网感知",
+   "section": "LoRaWAN物联网关产品综述 › 二、核心参数与选型 › 2.2 十四个原创工程算例",
+   "text": "对 $G$ 求导取极值：$G=0.5$ 时 $S {max}=0.5\\,e^{-1}\\approx0.184$，即约 18.4%。超过 $G=0.5$ 后碰撞加剧、吞吐反而下降。 结论：ALOHA 决定了单个「同 SF 同频信道」的吞吐天花板只有约 18%，节点数一多必须靠多信道（CN470 上行 96 信道）+ 多 SF 正交性 + 低占空比上报来分散 。不同 SF 在同一信道近似正交，相当于并行了好几条 ALOHA 信道（算例 6、7）。 图 3：左——ALOHA 吞吐曲线（S=Ge^-2G 峰值约 18.4%）与网关 8 通道并发示意；右——电池寿命随上报频次与 SF 变化的阶梯图。",
+   "url": "article.html?slug=lorawan-gateway"
+  },
+  {
+   "id": 3075,
+   "slug": "lorawan-gateway",
+   "article": "LoRaWAN物联网关产品综述：把分散电池供电的低功耗终端用LoRa扩频信号汇聚回传，在52号文红线内用最低空中时间接住海量小节点",
+   "category": "iot",
+   "categoryName": "物联网感知",
+   "section": "LoRaWAN物联网关产品综述 › 二、核心参数与选型 › 2.2 十四个原创工程算例",
+   "text": "【算例 6】网关并发容量——8 通道 × 1/ToA × 效率系数，算可接多少节点 网关可处理的包速率（工程估算）： $$R {gw}=N {ch}\\cdot\\frac{1}{\\overline{T {ToA}}}\\cdot\\eta$$ 取 $N {ch}=8$（SX1301）、效率系数 $\\eta=0.3$（给 ALOHA 碰撞、下行 ACK、处理留余量，厂商口径 0.25 0.35）。若节点多在 SF9，$\\overline{T {ToA}}\\approx0.148$ s： $$R {gw}=8\\times\\frac{1}{0.148}\\times0.3\\approx16.2\\ \\mathrm{pkt/s}$$",
+   "url": "article.html?slug=lorawan-gateway"
+  },
+  {
+   "id": 3076,
+   "slug": "lorawan-gateway",
+   "article": "LoRaWAN物联网关产品综述：把分散电池供电的低功耗终端用LoRa扩频信号汇聚回传，在52号文红线内用最低空中时间接住海量小节点",
+   "category": "iot",
+   "categoryName": "物联网感知",
+   "section": "LoRaWAN物联网关产品综述 › 二、核心参数与选型 › 2.2 十四个原创工程算例",
+   "text": "单节点每 15 min 上报一次：$r=1/900\\approx0.00111$ 包/s → 可接节点数 $N=16.2/0.00111\\approx1.46\\times10^4$。 结论：理论上限约 1.4 万节点，但工程经验要打三折（节点分布不均、边缘高 SF、遮挡），实际规划 3 千 5 千节点一座网关更稳妥 。 若节点全挤在 SF12（ToA ≈743 ms），$R {gw}\\approx3.2$ 包/s、可接节点骤降到约 3 千→工程仅千级 ——这就是「ADR 把节点压到低 SF 能提一个数量级容量」的量化依据（算例 3、9）。 【算例 7】扩频处理增益与灵敏度——为什么 LoRa 能在噪声下 -20 dB 解调",
+   "url": "article.html?slug=lorawan-gateway"
+  },
+  {
+   "id": 3077,
+   "slug": "lorawan-gateway",
+   "article": "LoRaWAN物联网关产品综述：把分散电池供电的低功耗终端用LoRa扩频信号汇聚回传，在52号文红线内用最低空中时间接住海量小节点",
+   "category": "iot",
+   "categoryName": "物联网感知",
+   "section": "LoRaWAN物联网关产品综述 › 二、核心参数与选型 › 2.2 十四个原创工程算例",
+   "text": "CSS 扩频把窄带信号铺到带宽 $BW$ 上，处理增益（工程基准）： $$G {proc}\\approx10\\lg\\frac{BW}{R {sym}}\\approx10\\lg 2^{SF}=3\\,SF\\ \\mathrm{dB}$$ SF12：$G {proc}\\approx36$ dB，因此可在信噪比 SNR 约 -20 dB 时仍正确解调；SF7：约 21 dB、SNR 门限约 -7 dB。 结论：灵敏度来自「用时间换信噪比」——SF 越高、符号越长、相干积累越多、门限越低 ，这正是 SF 提升 3 dB/级、BW 翻倍灵敏度降约 3 dB 的根因（算例 3）。 【算例 8】电池寿命——5000 mAh 每天 4 发能撑多久",
+   "url": "article.html?slug=lorawan-gateway"
+  },
+  {
+   "id": 3078,
+   "slug": "lorawan-gateway",
+   "article": "LoRaWAN物联网关产品综述：把分散电池供电的低功耗终端用LoRa扩频信号汇聚回传，在52号文红线内用最低空中时间接住海量小节点",
+   "category": "iot",
+   "categoryName": "物联网感知",
+   "section": "LoRaWAN物联网关产品综述 › 二、核心参数与选型 › 2.2 十四个原创工程算例",
+   "text": "平均电流法（工程基准）： $$t=\\frac{Q}{I {sleep}+\\frac{N {tx}(I {tx}T {tx}+I {rx}T {rx})}{86400}}$$ 取 $Q=5000$ mAh、休眠 $I {sleep}=1.2$ μA、SF9 20 dBm 发射 $I {tx}\\approx46$ mA、$T {tx}\\approx0.148$ s、每天 $N {tx}=4$ 次、接收窗口电流 $I {rx}\\approx12$ mA、$T {rx}\\approx0.1$ s：",
+   "url": "article.html?slug=lorawan-gateway"
+  },
+  {
+   "id": 3079,
+   "slug": "lorawan-gateway",
+   "article": "LoRaWAN物联网关产品综述：把分散电池供电的低功耗终端用LoRa扩频信号汇聚回传，在52号文红线内用最低空中时间接住海量小节点",
+   "category": "iot",
+   "categoryName": "物联网感知",
+   "section": "LoRaWAN物联网关产品综述 › 二、核心参数与选型 › 2.2 十四个原创工程算例",
+   "text": "$$t=\\frac{5000}{0.0012+\\frac{4\\times(46\\times0.148/3600+12\\times0.1/3600)}{1}}\\ \\mathrm{h}\\approx\\frac{5000}{0.0012+0.0069}\\ \\mathrm{h}\\approx6.2\\times10^5\\ \\mathrm{h}\\approx70\\ \\mathrm{yr}$$",
+   "url": "article.html?slug=lorawan-gateway"
+  },
+  {
+   "id": 3080,
+   "slug": "lorawan-gateway",
+   "article": "LoRaWAN物联网关产品综述：把分散电池供电的低功耗终端用LoRa扩频信号汇聚回传，在52号文红线内用最低空中时间接住海量小节点",
+   "category": "iot",
+   "categoryName": "物联网感知",
+   "section": "LoRaWAN物联网关产品综述 › 二、核心参数与选型 › 2.2 十四个原创工程算例",
+   "text": "结论：理论算到 70 年，但电池自放电（锂亚电池约 1 2%/年）与低温、脉冲负载才是真上限，工程上按 5 10 年规划 。 关键洞察：发射电流虽大但时间占比极小（0.148 s/天），续航主要由休眠电流与自放电决定——想延长寿命，压休眠电流比降发射功率更有效 （厂商口径 SF9 每日 4 次约 8.7 年，与本估算同量级）。 【算例 9】ADR 自适应速率——把节点从 SF12 降到 SF7，容量提一个数量级",
+   "url": "article.html?slug=lorawan-gateway"
+  },
+  {
+   "id": 3081,
+   "slug": "lorawan-gateway",
+   "article": "LoRaWAN物联网关产品综述：把分散电池供电的低功耗终端用LoRa扩频信号汇聚回传，在52号文红线内用最低空中时间接住海量小节点",
+   "category": "iot",
+   "categoryName": "物联网感知",
+   "section": "LoRaWAN物联网关产品综述 › 二、核心参数与选型 › 2.2 十四个原创工程算例",
+   "text": "ADR 由网络服务器根据终端上报的信噪比裕量下发 LinkADRReq，逐步降 SF / 降功率；终端若 ADR ACK LIMIT=64 帧收不到下行响应，按 ADR ACK DELAY=32 逐级退避回高 SF（LoRaWAN 1.0.4 规范）。 设边缘节点原用 SF12（$T {ToA}=743$ ms），信号裕量实测有 20 dB：每降一级 SF 约需 3 dB 裕量 → 可降约 6 级到 SF7。单节点占信道时间 $743/40\\approx18.6$ 倍下降。代入算例 6 的 $R {gw}=8\\times\\frac{1}{0.040}\\times0.3\\approx60$ 包/s。",
+   "url": "article.html?slug=lorawan-gateway"
+  },
+  {
+   "id": 3082,
+   "slug": "lorawan-gateway",
+   "article": "LoRaWAN物联网关产品综述：把分散电池供电的低功耗终端用LoRa扩频信号汇聚回传，在52号文红线内用最低空中时间接住海量小节点",
+   "category": "iot",
+   "categoryName": "物联网感知",
+   "section": "LoRaWAN物联网关产品综述 › 二、核心参数与选型 › 2.2 十四个原创工程算例",
+   "text": "结论：ADR 把 SF 从 12 压到 7，网关包速率从 3.2 提至约 60 包/s（约 18 倍），这就是为什么「ADR 开着」是 LoRaWAN 容量设计的第一原则 ——它让近点节点自动腾出信道给真正的远点（算例 3、6）。 【算例 10】Class A/B/C 下行时延与功耗——省电与实时性的三选一 Class A 终端上行后开 RX1（默认 1 s）、RX2（默认 2 s）两个短窗口；Class B 按信标周期开 ping slot；Class C 除发射外常开接收。接收电流对比（厂商口径）： Class A 休眠 1 2 μA、只在窗口收 10 12 mA → 电池 3 10 年",
+   "url": "article.html?slug=lorawan-gateway"
+  },
+  {
+   "id": 3083,
+   "slug": "lorawan-gateway",
+   "article": "LoRaWAN物联网关产品综述：把分散电池供电的低功耗终端用LoRa扩频信号汇聚回传，在52号文红线内用最低空中时间接住海量小节点",
+   "category": "iot",
+   "categoryName": "物联网感知",
+   "section": "LoRaWAN物联网关产品综述 › 二、核心参数与选型 › 2.2 十四个原创工程算例",
+   "text": "Class B 需收信标与 ping slot，约 0.5 2 年 Class C 常听 10 50 mA → 数天到数月，需外接电源 结论：下行时延与电池寿命直接矛盾 ——Class A 下行不可主动（要等上行开窗）、最省电；Class C 下行毫秒级但费电。 网关侧要为 Class A 的短窗口保留下行发送能力，ACK 需在 RX1/RX2 精准送达 （算例 13）。 【算例 11】EIRP 与天线核算——别光加天线 等效全向辐射功率（工程基准）： $$EIRP=P t+G t-L c$$",
+   "url": "article.html?slug=lorawan-gateway"
+  },
+  {
+   "id": 3084,
+   "slug": "lorawan-gateway",
+   "article": "LoRaWAN物联网关产品综述：把分散电池供电的低功耗终端用LoRa扩频信号汇聚回传，在52号文红线内用最低空中时间接住海量小节点",
+   "category": "iot",
+   "categoryName": "物联网感知",
+   "section": "LoRaWAN物联网关产品综述 › 二、核心参数与选型 › 2.2 十四个原创工程算例",
+   "text": "CN470 地区参数 MaxEIRP 19.15 dBm、终端默认 14 dBm。若 $P t=14$ dBm、天线 $G t=3$ dBi、馈线损耗 $L c=1$ dB：$EIRP=14+3-1=16$ dBm 19.15 dBm ✗。 结论：换高增益天线会把 EIRP 顶过地区参数上限，法规上须降发射功率或换合规天线 ；52 号文还要求「不得擅自更改发射天线」—— 网关/终端天线是认证的一部分，不能现场随便换 （算例 2、第 3.6 节）。 【算例 12】多网关宏分集——N 座网关把送达率抬上去 边缘节点被多座网关同时覆盖，只要有一座收到即成功。设单网关单包送达率 $p=0.9$，N 座独立网关（工程基准）：",
+   "url": "article.html?slug=lorawan-gateway"
+  },
+  {
+   "id": 3085,
+   "slug": "lorawan-gateway",
+   "article": "LoRaWAN物联网关产品综述：把分散电池供电的低功耗终端用LoRa扩频信号汇聚回传，在52号文红线内用最低空中时间接住海量小节点",
+   "category": "iot",
+   "categoryName": "物联网感知",
+   "section": "LoRaWAN物联网关产品综述 › 二、核心参数与选型 › 2.2 十四个原创工程算例",
+   "text": "$$P {deliver}=1-(1-p)^N$$ N=1：$P=0.9$；N=2：$P=1-0.1^2=0.99$；N=3：$P=0.999$。 结论：三网关重叠覆盖把送达率从 90% 抬到 99.9%，靠的是宏分集对抗阴影衰落 ；代价是服务器要去重（同一帧被多网关上报只算一次）、回传带宽按 N 倍冗余规划（算例 14）。 但分集提升的是可靠性，不是速率——单包空中时间与 ALOHA 碰撞不变 （算例 5、6）。 【算例 13】下行瓶颈——ACK 挤占单信道，确认率要设计",
+   "url": "article.html?slug=lorawan-gateway"
+  },
+  {
+   "id": 3086,
+   "slug": "lorawan-gateway",
+   "article": "LoRaWAN物联网关产品综述：把分散电池供电的低功耗终端用LoRa扩频信号汇聚回传，在52号文红线内用最低空中时间接住海量小节点",
+   "category": "iot",
+   "categoryName": "物联网感知",
+   "section": "LoRaWAN物联网关产品综述 › 二、核心参数与选型 › 2.2 十四个原创工程算例",
+   "text": "52 号文要求网关任意时刻限单个信道发射、单次 ≤1 s；Class A 下行 ACK 需落在 RX1（上行后 1 s）或 RX2（2 s）。设网关下行速率 $\\mu=20$ 包/s（单信道）、上行确认请求比例 $\\alpha=10\\%$、上行速率 $\\lambda=16$ 包/s（算例 6）： $$\\rho {dl}=\\frac{\\alpha\\lambda}{\\mu}=\\frac{0.1\\times16}{20}=0.08$$",
+   "url": "article.html?slug=lorawan-gateway"
+  },
+  {
+   "id": 3087,
+   "slug": "lorawan-gateway",
+   "article": "LoRaWAN物联网关产品综述：把分散电池供电的低功耗终端用LoRa扩频信号汇聚回传，在52号文红线内用最低空中时间接住海量小节点",
+   "category": "iot",
+   "categoryName": "物联网感知",
+   "section": "LoRaWAN物联网关产品综述 › 二、核心参数与选型 › 2.2 十四个原创工程算例",
+   "text": "排队等待约 $\\frac{\\rho}{\\mu(1-\\rho)}=\\frac{0.08}{20\\times0.92}\\approx4.3$ ms，尚在 RX1 窗口内 ✓。若确认比例升到 50%：$\\rho=0.4$、等待约 33 ms 仍可接受；但若上行 $\\lambda$ 翻倍到 32 包/s 且 $\\alpha=50\\%$：$\\rho=0.8$、等待约 200 ms，逼近窗口边缘。 结论：下行的稀缺性在于「单信道 + 窗口时限」，不是速率本身——ACK 比例与上行密度的乘积一旦把单信道利用率 $\\rho$ 推到 0.8 以上，确认就会迟到、上行被认为失败而重传，形成正反馈拥塞 （算例 5、6）。",
+   "url": "article.html?slug=lorawan-gateway"
+  },
+  {
+   "id": 3088,
+   "slug": "lorawan-gateway",
+   "article": "LoRaWAN物联网关产品综述：把分散电池供电的低功耗终端用LoRa扩频信号汇聚回传，在52号文红线内用最低空中时间接住海量小节点",
+   "category": "iot",
+   "categoryName": "物联网感知",
+   "section": "LoRaWAN物联网关产品综述 › 二、核心参数与选型 › 2.2 十四个原创工程算例",
+   "text": "【算例 14】回传与供电预算——网关在线率的新单点 一座 8 通道网关在 5 千节点、每 15 min 一包的满负荷下，上行包速率约 $\\lambda=16$ 包/s，每包含 LoRa 载荷 + 元数据约 100 B → 回传流量 $\\approx16\\times100=1600$ B/s $\\approx13$ kbps， 4G/以太网回传都远够用 ；但多网关分集 N=3 时按 3 倍冗余约 40 kbps，仍轻松。供电方面，网关 802.3at PoE 受电上限 30 W，室外型含 4G 模块典型功耗 5 15 W： $$P {margin}=30-15=15\\ \\mathrm{W} 0\\ \\checkmark$$",
+   "url": "article.html?slug=lorawan-gateway"
+  },
+  {
+   "id": 3089,
+   "slug": "lorawan-gateway",
+   "article": "LoRaWAN物联网关产品综述：把分散电池供电的低功耗终端用LoRa扩频信号汇聚回传，在52号文红线内用最低空中时间接住海量小节点",
+   "category": "iot",
+   "categoryName": "物联网感知",
+   "section": "LoRaWAN物联网关产品综述 › 二、核心参数与选型 › 2.2 十四个原创工程算例",
+   "text": "离网太阳能供电时，按连续阴雨 3 天、网关 10 W、铅酸/锂电 DoD 50%：$Q=\\frac{10\\times24\\times3}{12\\times0.5}=120$ Ah（12 V）。 结论：回传带宽通常不是瓶颈，网关在线率的真风险是供电与回传链路本身——PoE 供电余量、4G 信号、太阳能离网容量要在勘察阶段定死，否则网关一掉线，整片终端的数据都在本地缓存里积压 （算例 12）。 ---",
+   "url": "article.html?slug=lorawan-gateway"
+  },
+  {
+   "id": 3090,
+   "slug": "lorawan-gateway",
+   "article": "LoRaWAN物联网关产品综述：把分散电池供电的低功耗终端用LoRa扩频信号汇聚回传，在52号文红线内用最低空中时间接住海量小节点",
+   "category": "iot",
+   "categoryName": "物联网感知",
+   "section": "LoRaWAN物联网关产品综述 › 三、技术原理 › 3.1 LoRa CSS 扩频：把信号藏在噪声里",
+   "text": "LoRa 采用 Chirp Spread Spectrum（线性调频扩频）：每个符号是一段频率线性扫过的啁啾，信息编码在啁啾的初始相位（循环移位）上。接收端用匹配滤波解扩，把能量从宽带积累回来—— SF 决定每符号的啁啾数 $2^{SF}$，SF 越大积累越久、门限越低（算例 3、7） 。不同 SF 的啁啾码近似正交，这是「不同 SF 可在同频并行」的物理基础，也是网关 8 通道能同时解调不同 SF 的前提（算例 6）。",
+   "url": "article.html?slug=lorawan-gateway"
+  },
+  {
+   "id": 3091,
+   "slug": "lorawan-gateway",
+   "article": "LoRaWAN物联网关产品综述：把分散电池供电的低功耗终端用LoRa扩频信号汇聚回传，在52号文红线内用最低空中时间接住海量小节点",
+   "category": "iot",
+   "categoryName": "物联网感知",
+   "section": "LoRaWAN物联网关产品综述 › 三、技术原理 › 3.2 LoRaWAN MAC：终端睡、网关听、服务器算",
+   "text": "LoRaWAN 是 MAC 层协议，网关只是透明转发、不解析业务：终端用 ABP（预置密钥）或 OTAA（空中激活）入网，帧经网关上送网络服务器，服务器负责去重、解密、MIC 校验、ADR 与下行调度。 网关「傻」、服务器「聪明」是这套架构的核心分工 ——网关可以做得便宜、铺得多，复杂度集中在可集中升级的服务器上（算例 12）。",
+   "url": "article.html?slug=lorawan-gateway"
+  },
+  {
+   "id": 3092,
+   "slug": "lorawan-gateway",
+   "article": "LoRaWAN物联网关产品综述：把分散电池供电的低功耗终端用LoRa扩频信号汇聚回传，在52号文红线内用最低空中时间接住海量小节点",
+   "category": "iot",
+   "categoryName": "物联网感知",
+   "section": "LoRaWAN物联网关产品综述 › 三、技术原理 › 3.3 Class A/B/C：省电与实时性的三角权衡",
+   "text": "Class A 上行后开两个短窗口、其余深睡（最省电、下行不可主动）；Class B 靠网关下发的信标同步、开周期性 ping slot（下行延迟可预测）；Class C 常开接收（下行毫秒级、最费电）。 三种模式对应三种业务：抄表/环境监测用 A、智能路灯用 B、实时控制用 C （算例 10）。",
+   "url": "article.html?slug=lorawan-gateway"
+  },
+  {
+   "id": 3093,
+   "slug": "lorawan-gateway",
+   "article": "LoRaWAN物联网关产品综述：把分散电池供电的低功耗终端用LoRa扩频信号汇聚回传，在52号文红线内用最低空中时间接住海量小节点",
+   "category": "iot",
+   "categoryName": "物联网感知",
+   "section": "LoRaWAN物联网关产品综述 › 三、技术原理 › 3.4 ADR 自适应速率：容量设计的第一原则",
+   "text": "ADR 让网络服务器按每个终端的链路裕量动态降 SF / 降功率：信号好的近点降到 SF7、发得快、占信道短；远点保留高 SF。终端 64 帧收不到下行响应就按 32 帧步长逐级退避回高 SF，保证失联时仍能恢复（算例 9）。 ADR 的本质是把「每人都能通」变成「用最省信道资源的方式通」 ，是把网关容量从千级提到万级的关键（算例 6）。",
+   "url": "article.html?slug=lorawan-gateway"
+  },
+  {
+   "id": 3094,
+   "slug": "lorawan-gateway",
+   "article": "LoRaWAN物联网关产品综述：把分散电池供电的低功耗终端用LoRa扩频信号汇聚回传，在52号文红线内用最低空中时间接住海量小节点",
+   "category": "iot",
+   "categoryName": "物联网感知",
+   "section": "LoRaWAN物联网关产品综述 › 三、技术原理 › 3.5 CN470 信道与频率规划：96 上行 / 48 下行",
+   "text": "CN470 上行 96 信道（470.3 489.3 MHz，步进 200 kHz，BW 125 kHz、CR 4/5），下行 48 信道（500.3 509.7 MHz）；RX1 信道 = 上行信道 mod 48，RX2 默认 505.3 MHz/DR0。 96 个上行信道给了分散碰撞的空间 ，但网关只有 8 路解调通道，靠逐信道跳频监听覆盖——工程上要么开同频模式简化、要么按地区参数规划信道掩码与网关监听计划（算例 5、6、13）。",
+   "url": "article.html?slug=lorawan-gateway"
+  },
+  {
+   "id": 3095,
+   "slug": "lorawan-gateway",
+   "article": "LoRaWAN物联网关产品综述：把分散电池供电的低功耗终端用LoRa扩频信号汇聚回传，在52号文红线内用最低空中时间接住海量小节点",
+   "category": "iot",
+   "categoryName": "物联网感知",
+   "section": "LoRaWAN物联网关产品综述 › 三、技术原理 › 3.6 频率法规与 SRRC：免执照的四道红线",
+   "text": "工信部 2019 年第 52 号公告把符合目录的 470 510 MHz 民用计量设备列为微功率设备， 免频率许可、免台站执照、免型号核准 ，但有四道红线：① 不得有害干扰、不受免受干扰保护 ；② 不得擅自改变场景、扩大频段、加大功率（含加 PA）、更改天线 ；③ 场景限建筑楼宇/住宅小区/村庄等小范围组网 ；④ 业务限电力/热力/水务/燃气等公用计量 ，且 50 mW ERP 档须具备 LBT（先听后发）、单次发射 ≤1 s、占用带宽 ≤500 kHz、不干扰电视业务。 超出微功率目录或非公用计量场景（如城域网、停车、资产追踪）须走 SRRC 型号核准拿 CMIIT ID 。",
+   "url": "article.html?slug=lorawan-gateway"
+  },
+  {
+   "id": 3096,
+   "slug": "lorawan-gateway",
+   "article": "LoRaWAN物联网关产品综述：把分散电池供电的低功耗终端用LoRa扩频信号汇聚回传，在52号文红线内用最低空中时间接住海量小节点",
+   "category": "iot",
+   "categoryName": "物联网感知",
+   "section": "LoRaWAN物联网关产品综述 › 三、技术原理 › 3.6 频率法规与 SRRC：免执照的四道红线",
+   "text": "网关选型必须先把「用在什么场景、什么业务、什么功率」对到法规条款上，否则设备再好也违规（算例 2、11）。 ---",
+   "url": "article.html?slug=lorawan-gateway"
+  },
+  {
+   "id": 3097,
+   "slug": "lorawan-gateway",
+   "article": "LoRaWAN物联网关产品综述：把分散电池供电的低功耗终端用LoRa扩频信号汇聚回传，在52号文红线内用最低空中时间接住海量小节点",
+   "category": "iot",
+   "categoryName": "物联网感知",
+   "section": "LoRaWAN物联网关产品综述 › 四、产品功能与差异化",
+   "text": "能力 工程价值 差异化要点 8 路并行解调 同时收 8 路不同 SF/信道上行 SX1301 多通道前端是网关 vs 节点的分水岭（算例 6） 多网关去重 宏分集提升送达率、服务器只算一次 靠 NS 去重而非网关，网关可廉价铺开（算例 12） ADR 下发 近点降 SF 腾容量、远点保链路 容量设计第一原则（算例 9） 多回传（以太网/4G/Wi-Fi） 适应有/无有线回传场景 回传链路是网关在线率新单点（算例 14） 远程管理/FOTA 批量部署后免现场维护 网关分散在楼顶/杆上，运维成本占比高 宽温/IP 防护/防雷 室外常年在线 室外型 IP65 IP67、防雷接地必配",
+   "url": "article.html?slug=lorawan-gateway"
+  },
+  {
+   "id": 3098,
+   "slug": "lorawan-gateway",
+   "article": "LoRaWAN物联网关产品综述：把分散电池供电的低功耗终端用LoRa扩频信号汇聚回传，在52号文红线内用最低空中时间接住海量小节点",
+   "category": "iot",
+   "categoryName": "物联网感知",
+   "section": "LoRaWAN物联网关产品综述 › 四、产品功能与差异化",
+   "text": "与相近产品的分工 ：NB-IoT/LTE-M 网关借运营商蜂窝、免自建但按流量计费且受覆盖制约；Zigbee/蓝牙网关短距高吞吐、适合室内少量设备；LoRaWAN 网关的价值在「免许可频段、自建可控、海量低速率小包、终端超长续航」—— 选型的分水岭是「节点数 × 上报频次 × 是否自建网络 × 是否有公用计量合规身份」 （算例 6、8）。 ---",
+   "url": "article.html?slug=lorawan-gateway"
+  },
+  {
+   "id": 3099,
+   "slug": "lorawan-gateway",
+   "article": "LoRaWAN物联网关产品综述：把分散电池供电的低功耗终端用LoRa扩频信号汇聚回传，在52号文红线内用最低空中时间接住海量小节点",
+   "category": "iot",
+   "categoryName": "物联网感知",
+   "section": "LoRaWAN物联网关产品综述 › 五、应用场景",
+   "text": "图 4：LoRaWAN 网关六类场景共用骨架——感知末梢（表计/烟感/土壤/资产/路灯/井盖）→ LoRa 上行 → 网关汇聚 → IP 回传 → 网络服务器 → 应用层，各场景标注典型上报周期与 SF/容量特征。 智慧抄表（水/电/气/热） ：最典型的合规场景，垃圾井/金属表箱穿透是难点，Class A 每日 1 4 报、SF9 SF12（算例 2、8）。 消防烟感 / 环境监控 ：低频上报 + 告警优先，告警帧要抢在 ALOHA 碰撞前送达（算例 5、13）。 智慧农业 / 土壤传感器 ：开阔地覆盖远、节点稀疏，SF7 SF9、电池续航优先（算例 1、8）。",
+   "url": "article.html?slug=lorawan-gateway"
+  },
+  {
+   "id": 3100,
+   "slug": "lorawan-gateway",
+   "article": "LoRaWAN物联网关产品综述：把分散电池供电的低功耗终端用LoRa扩频信号汇聚回传，在52号文红线内用最低空中时间接住海量小节点",
+   "category": "iot",
+   "categoryName": "物联网感知",
+   "section": "LoRaWAN物联网关产品综述 › 五、应用场景",
+   "text": "智能路灯 / 园区照明 ：Class B 可预测下行、群控指令，需网关下行能力（算例 10、13）。 资产追踪 / 井盖位移 ：事件驱动上报、突发并发，ALOHA 峰值碰撞要留余量（算例 5、6）。 工业厂区 / 设备状态监测 ：金属遮挡多、电磁干扰强，多网关宏分集 + 低 SF 规划（算例 2、12）。 ---",
+   "url": "article.html?slug=lorawan-gateway"
+  },
+  {
+   "id": 3101,
+   "slug": "lorawan-gateway",
+   "article": "LoRaWAN物联网关产品综述：把分散电池供电的低功耗终端用LoRa扩频信号汇聚回传，在52号文红线内用最低空中时间接住海量小节点",
+   "category": "iot",
+   "categoryName": "物联网感知",
+   "section": "LoRaWAN物联网关产品综述 › 六、实际案例与设计方案 › 案例一：老旧小区水表集抄（需求 → 方案 → 配置核算 → 交付价值）",
+   "text": "需求 ：1200 户水表，分布在 6 栋楼，要求每日 2 次集抄、准确率 ≥99%，表箱多为金属、楼间距 30 50 m，属公用计量合规场景。 方案 ：小区中心楼顶 1 座室外一体化网关（8 通道、4G 回传），终端 Class A、SF 由 ADR 动态管理、每日 2 报；金属表箱处天线外引。",
+   "url": "article.html?slug=lorawan-gateway"
+  },
+  {
+   "id": 3102,
+   "slug": "lorawan-gateway",
+   "article": "LoRaWAN物联网关产品综述：把分散电池供电的低功耗终端用LoRa扩频信号汇聚回传，在52号文红线内用最低空中时间接住海量小节点",
+   "category": "iot",
+   "categoryName": "物联网感知",
+   "section": "LoRaWAN物联网关产品综述 › 六、实际案例与设计方案 › 案例一：老旧小区水表集抄（需求 → 方案 → 配置核算 → 交付价值）",
+   "text": "配置核算 ：单表每 12 h 一报 → $r=1/43200\\approx2.31\\times10^{-5}$ 包/s；节点 1200 → 总 $\\lambda\\approx0.0277$ 包/s；按 SF9 $\\overline{T {ToA}}=0.148$ s、8 通道 $\\eta=0.3$ → $R {gw}\\approx16.2$ 包/s，利用率 $\\rho=0.0277/16.2\\approx0.17<0.5$（ALOHA 最佳点，算例 5、6）✓。覆盖：楼间距 50 m + 金属箱 15 dB + 2 堵墙 24 dB，链路预算 158 dB 余量充足（算例 2）。",
+   "url": "article.html?slug=lorawan-gateway"
+  },
+  {
+   "id": 3103,
+   "slug": "lorawan-gateway",
+   "article": "LoRaWAN物联网关产品综述：把分散电池供电的低功耗终端用LoRa扩频信号汇聚回传，在52号文红线内用最低空中时间接住海量小节点",
+   "category": "iot",
+   "categoryName": "物联网感知",
+   "section": "LoRaWAN物联网关产品综述 › 六、实际案例与设计方案 › 案例一：老旧小区水表集抄（需求 → 方案 → 配置核算 → 交付价值）",
+   "text": "交付价值 ：单网关覆盖全小区、免布线免流量费、抄表准确率达标；对比人工抄表省人力，对比 NB-IoT 省流量费、数据自主可控。",
+   "url": "article.html?slug=lorawan-gateway"
+  },
+  {
+   "id": 3104,
+   "slug": "lorawan-gateway",
+   "article": "LoRaWAN物联网关产品综述：把分散电池供电的低功耗终端用LoRa扩频信号汇聚回传，在52号文红线内用最低空中时间接住海量小节点",
+   "category": "iot",
+   "categoryName": "物联网感知",
+   "section": "LoRaWAN物联网关产品综述 › 六、实际案例与设计方案 › 案例二：工业园区设备状态监测多网关分集（需求 → 方案 → 配置核算 → 交付价值）",
+   "text": "需求 ：园区 2 km²、300 台设备传感器，金属构架遮挡严重，要求送达率 ≥99.5%，属非公用计量场景（须 SRRC 合规设备）。 方案 ：3 座宏基站型网关重叠覆盖、GPS 同步，终端 Class A、每 10 min 一报，服务器去重；选用已获 SRRC 型号核准的网关与终端。",
+   "url": "article.html?slug=lorawan-gateway"
+  },
+  {
+   "id": 3105,
+   "slug": "lorawan-gateway",
+   "article": "LoRaWAN物联网关产品综述：把分散电池供电的低功耗终端用LoRa扩频信号汇聚回传，在52号文红线内用最低空中时间接住海量小节点",
+   "category": "iot",
+   "categoryName": "物联网感知",
+   "section": "LoRaWAN物联网关产品综述 › 六、实际案例与设计方案 › 案例二：工业园区设备状态监测多网关分集（需求 → 方案 → 配置核算 → 交付价值）",
+   "text": "配置核算 ：单节点 $r=1/600\\approx0.00167$ 包/s、300 节点 → $\\lambda\\approx0.5$ 包/s；单网关 $R {gw}\\approx16.2$ 包/s、利用率极低，主要开销在多网关分集：单网关送达率 $p=0.92$ → $P {deliver}=1-(1-0.92)^3=0.9995\\approx99.95\\%$ ✓（算例 12）。回传按 3 倍冗余约 $\\lambda\\times100\\times3\\approx150$ kbps，4G 轻松（算例 14）。 交付价值 ：送达率超指标、金属遮挡区可靠覆盖；合规设备规避非计量场景的法规风险；三网关冗余消除单点故障。",
+   "url": "article.html?slug=lorawan-gateway"
+  },
+  {
+   "id": 3106,
+   "slug": "lorawan-gateway",
+   "article": "LoRaWAN物联网关产品综述：把分散电池供电的低功耗终端用LoRa扩频信号汇聚回传，在52号文红线内用最低空中时间接住海量小节点",
+   "category": "iot",
+   "categoryName": "物联网感知",
+   "section": "LoRaWAN物联网关产品综述 › 六、实际案例与设计方案 › 案例三：农业大棚土壤监测离网部署（需求 → 方案 → 配置核算 → 交付价值）",
+   "text": "需求 ：8 个分散大棚、每棚 30 个土壤传感器，最近大棚离市电 2 km，要求电池 ≥5 年、无市电处网关自持。 方案 ：每 2 棚 1 座网关共 4 座，其中 2 座太阳能离网供电（4G 回传）；终端 Class A、SF7 SF9、每 30 min 一报；网关按连续阴雨 3 天配储能。",
+   "url": "article.html?slug=lorawan-gateway"
+  },
+  {
+   "id": 3107,
+   "slug": "lorawan-gateway",
+   "article": "LoRaWAN物联网关产品综述：把分散电池供电的低功耗终端用LoRa扩频信号汇聚回传，在52号文红线内用最低空中时间接住海量小节点",
+   "category": "iot",
+   "categoryName": "物联网感知",
+   "section": "LoRaWAN物联网关产品综述 › 六、实际案例与设计方案 › 案例三：农业大棚土壤监测离网部署（需求 → 方案 → 配置核算 → 交付价值）",
+   "text": "配置核算 ：单节点 $r=1/1800\\approx5.6\\times10^{-4}$ 包/s、每网关 60 节点 → $\\lambda\\approx0.033$ 包/s，利用率极低（算例 6）。电池寿命：休眠 1.2 μA、每 30 min 一报 SF7（$T {tx}\\approx0.04$ s）→ $t\\approx5000/(0.0012+0.0005)\\approx2.9\\times10^6$ h ≈ 300 年理论，按自放电 2%/年实际 5 10 年 ✓（算例 8）。离网储能：网关 10 W × 24 h × 3 天 /(12 V × 0.5 DoD) ≈ 120 Ah（算例 14）。",
+   "url": "article.html?slug=lorawan-gateway"
+  },
+  {
+   "id": 3108,
+   "slug": "lorawan-gateway",
+   "article": "LoRaWAN物联网关产品综述：把分散电池供电的低功耗终端用LoRa扩频信号汇聚回传，在52号文红线内用最低空中时间接住海量小节点",
+   "category": "iot",
+   "categoryName": "物联网感知",
+   "section": "LoRaWAN物联网关产品综述 › 六、实际案例与设计方案 › 案例三：农业大棚土壤监测离网部署（需求 → 方案 → 配置核算 → 交付价值）",
+   "text": "交付价值 ：无市电处自持运行、终端免换电池 5 年以上、开阔地覆盖远（算例 1）；SF7 低占空比为后续扩容留足余量。 ---",
+   "url": "article.html?slug=lorawan-gateway"
+  },
+  {
+   "id": 3109,
+   "slug": "lorawan-gateway",
+   "article": "LoRaWAN物联网关产品综述：把分散电池供电的低功耗终端用LoRa扩频信号汇聚回传，在52号文红线内用最低空中时间接住海量小节点",
+   "category": "iot",
+   "categoryName": "物联网感知",
+   "section": "LoRaWAN物联网关产品综述 › 七、市场背景与竞争格局",
+   "text": "LoRaWAN 是 LPWAN（低功耗广域网）两条主线之一：一条是 LoRa Alliance 主导的 免许可频段自建网络 （LoRaWAN），一条是 3GPP 主导的 授权频段运营商网络 （NB-IoT / LTE-M）。国内 NB-IoT 在公用计量抄表占据运营商主导的存量市场，LoRaWAN 凭借 免流量费、自主可控、灵活自建 在园区、厂区、农业、海外市场形成差异化。芯片侧 Semtech 是 LoRa 射频核心供应商（SX1301 网关前端、SX1276/SX126x 终端），国内厂商基于其芯片做模组与整机；服务器侧 ChirpStack 等开源方案降低了自建门槛。",
+   "url": "article.html?slug=lorawan-gateway"
+  },
+  {
+   "id": 3110,
+   "slug": "lorawan-gateway",
+   "article": "LoRaWAN物联网关产品综述：把分散电池供电的低功耗终端用LoRa扩频信号汇聚回传，在52号文红线内用最低空中时间接住海量小节点",
+   "category": "iot",
+   "categoryName": "物联网感知",
+   "section": "LoRaWAN物联网关产品综述 › 七、市场背景与竞争格局",
+   "text": "竞争格局的关键变量是 法规口径 ：52 号公告把 470 510 MHz 限制在公用计量小范围场景，非计量场景要走 SRRC 核准，这直接决定了 LoRaWAN 在国内的合规边界与打法。 ---",
+   "url": "article.html?slug=lorawan-gateway"
+  },
+  {
+   "id": 3111,
+   "slug": "lorawan-gateway",
+   "article": "LoRaWAN物联网关产品综述：把分散电池供电的低功耗终端用LoRa扩频信号汇聚回传，在52号文红线内用最低空中时间接住海量小节点",
+   "category": "iot",
+   "categoryName": "物联网感知",
+   "section": "LoRaWAN物联网关产品综述 › 八、商业模式与趋势",
+   "text": "LoRaWAN 网关的商业模式有三层： 卖设备 （网关 + 终端模组硬件）、 卖平台 （网络服务器 SaaS / 私有化部署 + 设备管理服务费）、 卖解决方案 （抄表/消防/农业垂直行业集成）。趋势上，① 区域规范持续演进（RP002 地区参数、LoRaWAN 1.1 安全增强）；② 网关向「多射频前端 + 边缘计算」演进，把部分去重与预处理下沉；③ 与 NB-IoT 融合组网（网关同时支持 LoRa 与蜂窝回传）；④ 合规化是长期使用前提——非计量场景须 SRRC 核准、公用计量场景严守 52 号文的功率/时长/天线约束。 对工程方而言，「先合规、再算容量、最后谈成本」是不可跳过的顺序 （算例 2、6、11）。 ---",
+   "url": "article.html?slug=lorawan-gateway"
+  },
+  {
+   "id": 3112,
+   "slug": "lorawan-gateway",
+   "article": "LoRaWAN物联网关产品综述：把分散电池供电的低功耗终端用LoRa扩频信号汇聚回传，在52号文红线内用最低空中时间接住海量小节点",
+   "category": "iot",
+   "categoryName": "物联网感知",
+   "section": "LoRaWAN物联网关产品综述 › 附录 A 核算清单速查",
+   "text": "核算项 公式 关键结论 自由空间损耗 $L {fs}=32.44+20\\lg f {\\mathrm{MHz}}+20\\lg d {\\mathrm{km}}$ 470 MHz 比 2.4 G 少损约 14 dB（算例 1） 链路预算 $LB=P t+G t+G r-S {rx}$ 城区稳定覆盖是穿透预算算出来的（算例 2） 空中时间 $T {sym}=2^{SF}/BW$，按载荷符号数累加 SF12 传 20 B 约 743 ms，逼近 1 s 红线（算例 4） ALOHA 吞吐 $S=G\\,e^{-2G}$ 峰值约 18.4%，节点多要分散信道（算例 5）",
+   "url": "article.html?slug=lorawan-gateway"
+  },
+  {
+   "id": 3113,
+   "slug": "lorawan-gateway",
+   "article": "LoRaWAN物联网关产品综述：把分散电池供电的低功耗终端用LoRa扩频信号汇聚回传，在52号文红线内用最低空中时间接住海量小节点",
+   "category": "iot",
+   "categoryName": "物联网感知",
+   "section": "LoRaWAN物联网关产品综述 › 附录 A 核算清单速查",
+   "text": "网关容量 $R {gw}=N {ch}\\cdot\\frac{1}{\\overline{T {ToA}}}\\cdot\\eta$ 8 通道、$\\eta=0.3$；低 SF 提一个数量级（算例 6、9） 处理增益 $G {proc}\\approx3\\,SF$ dB SF12 可在 SNR -20 dB 解调（算例 7） 电池寿命 $t=Q/I {avg}$ 自放电与休眠电流才是真上限（算例 8） 宏分集送达率 $P=1-(1-p)^N$ 三网关把 90% 抬到 99.9%（算例 12） 下行利用率 $\\rho=\\alpha\\lambda/\\mu$ $\\rho 0.8$ 时 ACK 迟到、重传拥塞（算例 13）",
+   "url": "article.html?slug=lorawan-gateway"
+  },
+  {
+   "id": 3114,
+   "slug": "lorawan-gateway",
+   "article": "LoRaWAN物联网关产品综述：把分散电池供电的低功耗终端用LoRa扩频信号汇聚回传，在52号文红线内用最低空中时间接住海量小节点",
+   "category": "iot",
+   "categoryName": "物联网感知",
+   "section": "LoRaWAN物联网关产品综述 › 附录 A 核算清单速查",
+   "text": "EIRP $EIRP=P t+G t-L c$ 换高增益天线会顶过 19.15 dBm 上限（算例 11）",
+   "url": "article.html?slug=lorawan-gateway"
+  },
+  {
+   "id": 3115,
+   "slug": "lorawan-gateway",
+   "article": "LoRaWAN物联网关产品综述：把分散电池供电的低功耗终端用LoRa扩频信号汇聚回传，在52号文红线内用最低空中时间接住海量小节点",
+   "category": "iot",
+   "categoryName": "物联网感知",
+   "section": "LoRaWAN物联网关产品综述 › 附录 B 术语表",
+   "text": "术语 含义 LoRaWAN 基于 LoRa 调制的低功耗广域网 MAC 层协议 CSS 线性调频扩频，LoRa 的物理调制方式 SF 扩频因子，7 12，越大越远越慢 DR 数据速率，CN470 为 DR0(SF12) DR5(SF7) ToA Time on Air，空中时间 ADR 自适应数据速率，动态调 SF/功率优化容量 Class A/B/C 终端三种接收模式，省电与实时性取舍 SX1301 Semtech 多通道网关射频前端，8 路 LoRa 解调 NS Network Server，网络服务器，负责去重/解密/ADR OTAA / ABP 空中激活 / 预置激活，两种入网方式",
+   "url": "article.html?slug=lorawan-gateway"
+  },
+  {
+   "id": 3116,
+   "slug": "lorawan-gateway",
+   "article": "LoRaWAN物联网关产品综述：把分散电池供电的低功耗终端用LoRa扩频信号汇聚回传，在52号文红线内用最低空中时间接住海量小节点",
+   "category": "iot",
+   "categoryName": "物联网感知",
+   "section": "LoRaWAN物联网关产品综述 › 附录 B 术语表",
+   "text": "CMIIT ID 无线电发射设备型号核准代码（SRRC） ERP / EIRP 相对/等效全向辐射功率",
+   "url": "article.html?slug=lorawan-gateway"
+  },
+  {
+   "id": 3117,
+   "slug": "lorawan-gateway",
+   "article": "LoRaWAN物联网关产品综述：把分散电池供电的低功耗终端用LoRa扩频信号汇聚回传，在52号文红线内用最低空中时间接住海量小节点",
+   "category": "iot",
+   "categoryName": "物联网感知",
+   "section": "LoRaWAN物联网关产品综述 › 附录 C 标准索引",
+   "text": "标准 / 文件 作用 工信部 2019 年第 52 号公告 + 附件《微功率短距离无线电发射设备目录和技术要求》 470 510 MHz 民用计量微功率设备的免许可条件与四道红线 《中华人民共和国无线电管理条例》（2016 修订） 无线电发射设备管理的顶层法规 SRRC 型号核准（CMIIT ID） 非微功率目录/非公用计量场景设备的强制准入 信部无〔2005〕423 号 旧版微功率设备技术要求（2022-01-01 起民用计量按 52 号公告过渡） LoRa Alliance TS001-1.0.4 / LoRaWAN 1.1 LoRaWAN 链路层规范（Class A/B/C、ADR）",
+   "url": "article.html?slug=lorawan-gateway"
+  },
+  {
+   "id": 3118,
+   "slug": "lorawan-gateway",
+   "article": "LoRaWAN物联网关产品综述：把分散电池供电的低功耗终端用LoRa扩频信号汇聚回传，在52号文红线内用最低空中时间接住海量小节点",
+   "category": "iot",
+   "categoryName": "物联网感知",
+   "section": "LoRaWAN物联网关产品综述 › 附录 C 标准索引",
+   "text": "LoRaWAN RP002-1.0.x Regional Parameters（CN470） 中国 470 频段信道、速率、功率、载荷定义 Semtech SX1301 / SX1276 / SX1268 datasheet 网关多通道前端与终端射频芯片参数 GB/T 32400 系列 物联网无线电发射设备技术要求 GB 4943.1 / GB/T 9254.1 设备安全与电磁兼容 GB/T 4208 IP 防护等级",
+   "url": "article.html?slug=lorawan-gateway"
   }
  ]
 }
