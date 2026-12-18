@@ -1,630 +1,640 @@
 {
- "site": {
-  "title": "硬见 · 智能硬件产品笔记",
-  "subtitle": "一套面向工程端的产品拆解笔记：从原理、参数到落地案例",
-  "author": "硬见",
-  "description": "聚焦智能硬件与弱电安防产品，以工程选型与落地视角拆解系统架构、技术原理、核心参数与真实案例。"
- },
- "categories": [
-  {
-   "id": "display",
-   "name": "显控与显示"
-  },
-  {
-   "id": "perimeter",
-   "name": "周界安防"
-  },
-  {
-   "id": "access",
-   "name": "出入口控制"
-  },
-  {
-   "id": "fiber",
-   "name": "光纤传感"
-  },
-  {
-   "id": "video",
-   "name": "视频物联"
-  },
-  {
-   "id": "building",
-   "name": "楼宇智能"
-  },
-  {
-   "id": "control",
-   "name": "中央控制"
-  },
-  {
-   "id": "power",
-   "name": "供电与环境"
-  },
-  {
-   "id": "network",
-   "name": "网络与传输"
-  },
-  {
-   "id": "iot",
-   "name": "物联网感知"
-  },
-  {
-   "id": "alarm",
-   "name": "入侵报警"
-  },
-  {
-   "id": "fire",
-   "name": "消防与应急"
-  }
- ],
- "articles": [
-  {
-   "slug": "led-display-control",
-   "title": "LED 显示控制系统产品综述",
-   "category": "display",
-   "date": "2026-09-20",
-   "cover": "images/cover.png",
-   "file": "LED显控产品综述.md",
-   "readTime": 22,
-   "excerpt": "LED 显控系统 = 接收内容信号 → 处理 / 分割图像 → 驱动灯珠点亮 → 呈现画面的完整硬件链路，是决定显示效果、系统稳定性与可维护性的核心环节。"
-  },
-  {
-   "slug": "electronic-fence",
-   "title": "电子围栏产品综述：一段高压脉冲，筑起主动周界警戒线",
-   "category": "perimeter",
-   "date": "2026-09-28",
-   "cover": "images/cover.png",
-   "file": "电子围栏产品综述.md",
-   "readTime": 24,
-   "excerpt": "电子围栏用受国标约束的高压脉冲，让触碰即报警、破坏即感知成为一条连续的全天候警戒线——相比纯视频方案具备主动阻挡与实时感知。"
-  },
-  {
-   "slug": "attendance-system",
-   "title": "考勤系统产品综述",
-   "category": "access",
-   "date": "2026-09-22",
-   "cover": "images/cover.png",
-   "file": "考勤系统产品综述.md",
-   "readTime": 20,
-   "excerpt": "考勤系统是把人的身份与考勤行为精确绑定、把每一次打卡变成可信考勤数据的一体化识人—判勤—成据系统。"
-  },
-  {
-   "slug": "temperature-fiber",
-   "title": "分布式光纤测温系统（DTS）产品综述",
-   "category": "fiber",
-   "date": "2026-09-25",
-   "cover": "images/cover.png",
-   "file": "测温光纤产品综述.md",
-   "readTime": 25,
-   "excerpt": "DTS 让整条光缆本身成为连续成千上万个温度像素的传感介质——长距离、全程无源、抗电磁干扰，把温度从点测变成线测。"
-  },
-  {
-   "slug": "barrier-gate",
-   "title": "道闸系统技术分析",
-   "category": "access",
-   "date": "2026-09-15",
-   "cover": "cover.jpg",
-   "file": "道闸系统技术分析.md",
-   "readTime": 18,
-   "excerpt": "道闸是一根闸杆即一道车辆闸门的机电一体化通行控制终端，负责放行 / 拦截这一最基础也最关键的动作。"
-  },
-  {
-   "slug": "video-surveillance",
-   "title": "视频监控系统（泛视频监控）技术分析",
-   "category": "video",
-   "date": "2026-09-12",
-   "cover": "assets/视频监控系统封面.jpg",
-   "file": "视频监控系统技术分析.md",
-   "readTime": 21,
-   "excerpt": "视频监控系统是以摄像机为感知末梢、以平台为中枢，串联采集—传输—存储—分析—调阅全链路的视觉基础设施。"
-  },
-  {
-   "slug": "access-control",
-   "title": "门禁设备（泛门禁系统）技术分析",
-   "category": "access",
-   "date": "2026-09-10",
-   "cover": "assets/门禁设备系统封面.jpg",
-   "file": "门禁设备系统技术分析.md",
-   "readTime": 19,
-   "excerpt": "门禁系统是以身份凭证为入口、以授权策略为中枢，串联感知识别—决策控制—执行输出—通信留痕的出入口控制基础设施。"
-  },
-  {
-   "slug": "vibration-fiber",
-   "title": "振动光纤周界安防系统：一根光纤，一条无形的警戒线",
-   "category": "fiber",
-   "date": "2026-09-16",
-   "cover": "assets/cover.jpg",
-   "file": "zhengdong-guangxian.md",
-   "readTime": 26,
-   "excerpt": "振动光纤把识别威胁从逐点传感器升级为整条光纤的分布式感知——误报更低、距离更长、维护成本更省，是大尺度周界防护的高性价比底座。"
-  },
-  {
-   "slug": "central-controller",
-   "title": "智能中控网关是部署在楼宇 / 园区弱电间里的进出枢纽",
-   "category": "building",
-   "date": "2026-09-29",
-   "cover": "images/cover.png",
-   "file": "智能中控网关产品综述.md",
-   "readTime": 26,
-   "excerpt": "中控网关南向接入照明、暖通、门禁、能耗等各说各话的子系统和设备（Modbus、BACnet、KNX、Zigbee 等异构协议），北向以统一的 MQTT / HTTP / OPC UA 对接云平台，并在本地完成协议转换、边缘计算与断网自主联动。"
-  },
-  {
-   "slug": "network-video",
-   "title": "网络硬盘录像机（NVR）产品综述",
-   "category": "video",
-   "date": "2026-09-30",
-   "cover": "images/cover.png",
-   "file": "NVR产品资料.md",
-   "readTime": 20,
-   "excerpt": "NVR 是视频监控系统的中心节点——接入所有 IPC、管好每一路录像、交给任何一个查看端，工程选型就是给项目定「吞吐与存储的大脑」。"
-  },
-  {
-   "slug": "Intercom-system",
-   "title": "楼宇对讲系统技术综述",
-   "category": "access",
-   "date": "2026-09-30",
-   "cover": "assets/cover.png",
-   "file": "楼宇对讲系统技术综述.md",
-   "readTime": 19,
-   "excerpt": "楼宇对讲是单元入口到户内的最后一米身份核验与远程交互终端——把门口访客、户内终端、物业中心连成可视、可控、可留痕的通行与通讯链路。"
-  },
-  {
-   "slug": "lcd-video-wall",
-   "title": "LCD 液晶拼接屏产品综述",
-   "category": "display",
-   "date": "2026-10-01",
-   "cover": "images/cover.png",
-   "file": "LCD液晶拼接屏产品综述.md",
-   "readTime": 28,
-   "excerpt": "LCD 液晶拼接屏由多块工业级面板以极窄边拼接而成，配合拼接处理器实现整屏显示与任意开窗，是指挥中心、监控室与商业展示最常用的大屏方案。"
-  },
-  {
-   "slug": "led-indoor-display",
-   "title": "室内 LED 显示屏产品综述",
-   "category": "display",
-   "date": "2026-10-01",
-   "cover": "images/cover.png",
-   "file": "室内LED显示屏产品综述.md",
-   "readTime": 30,
-   "excerpt": "室内 LED 显示屏是以微小间距灯珠为像素单元的无缝拼接大屏，靠 R/G/B 三原色自发光实现高亮度与高对比度，是指挥中心与高端展示场景追求极致视觉效果的核心方案。"
-  },
-  {
-   "slug": "fbg-sensor",
-   "title": "光纤光栅传感器（FBG）产品综述",
-   "category": "fiber",
-   "date": "2026-10-01",
-   "cover": "images/cover.png",
-   "file": "光纤光栅传感器产品综述.md",
-   "readTime": 35,
-   "excerpt": "FBG 把温度、应变等物理量编码进光的波长里，一根光纤串接几十个高精度测点，全光无源、抗电磁干扰、长期稳定，是桥梁、电力、隧道等结构健康监测的高精度底座。"
-  },
-  {
-   "slug": "public-address-system",
-   "title": "公共广播系统（PA）产品综述",
-   "category": "building",
-   "date": "2026-10-01",
-   "cover": "images/cover.png",
-   "file": "公共广播系统产品综述.md",
-   "readTime": 31,
-   "excerpt": "公共广播系统集业务广播、背景音与消防应急广播于一体，是建筑内信息传递与紧急疏散的重要基础设施，平时服务、急时应急。"
-  },
-  {
-   "slug": "turnstile-gate",
-   "title": "人行通道闸（摆闸 / 翼闸 / 三辊闸）产品综述",
-   "category": "access",
-   "date": "2026-10-02",
-   "cover": "images/cover.png",
-   "file": "人行通道闸产品综述.md",
-   "readTime": 31,
-   "excerpt": "人行通道闸把识读身份、判定权限、开闸放行、检测通行、关闸留痕压缩进一秒之内。本文从四层架构、通道数选型公式、四层技术原理到两个落地案例，拆解摆闸、翼闸、三辊闸的工程选型与实施要点。"
-  },
-  {
-   "slug": "video-processor",
-   "title": "视频处理器产品综述",
-   "category": "display",
-   "date": "2026-10-03",
-   "cover": "images/cover.png",
-   "file": "视频处理器产品综述.md",
-   "readTime": 31,
-   "excerpt": "视频处理器站在信号源与大屏之间，把多源画面统一成屏体能懂的像素并按调度意图开窗上屏。本文从五层架构、带载核算公式、十二环节信号链路到三个落地案例，拆解 LED 视频处理器的工程选型与实施要点。"
-  },
-  {
-   "slug": "infrared-beam",
-   "title": "红外对射探测器产品综述：一道不可见光束，划出周界第一道警戒线",
-   "category": "perimeter",
-   "date": "2026-10-03",
-   "cover": "images/cover.png",
-   "file": "红外对射探测器产品综述.md",
-   "readTime": 29,
-   "excerpt": "红外对射用一对不可见的调制红外光束划出周界警戒线，遮断即报警。本文从四层架构、距离折减公式、人体遮挡模型到三个落地案例，拆解红外对射探测器的工程选型与实施要点。"
-  },
-  {
-   "slug": "tension-fence",
-   "title": "张力围栏产品综述：不带电的周界，靠一根钢索的拉力说话",
-   "category": "perimeter",
-   "date": "2026-10-03",
-   "cover": "images/cover.png",
-   "file": "张力围栏产品综述.md",
-   "readTime": 36,
-   "excerpt": "张力围栏把不锈钢索预紧到设定拉力，靠拉力变化判定攀爬、拉扯与剪断，前端无电无火花。本文从四层架构、GA/T 1032 参数核算、附属式与落地式安装几何到三个落地案例，拆解张力围栏的工程选型与实施要点。"
-  },
-  {
-   "slug": "microwave-wall",
-   "title": "微波对射探测器产品综述：一道纺锤形电磁墙，替周界挡住雨雾与黑夜",
-   "category": "perimeter",
-   "date": "2026-10-04",
-   "cover": "images/cover.png",
-   "file": "微波对射探测器产品综述.md",
-   "readTime": 35,
-   "excerpt": "微波对射用一束 10.525 GHz 的电磁波在两端之间撑起纺锤形立体探测区，穿透雨雾与黑夜，靠电平变化判定入侵。本文从四层架构、菲涅耳区净空核算、交叉布防到三个落地案例，拆解微波对射探测器的工程选型与实施要点。"
-  },
-  {
-   "slug": "parking-management",
-   "title": "停车场管理系统产品综述：以车牌为凭证，把一次通行压进两秒",
-   "category": "access",
-   "date": "2026-10-05",
-   "cover": "images/cover.png",
-   "file": "停车场管理系统产品综述.md",
-   "readTime": 38,
-   "excerpt": "停车场管理系统以车牌为凭证，把入口放行、场内引导、计费缴费与出口核销串成闭环。本文从五层架构、GA/T 761 参数核算、通行能力排队模型与相机几何，到三个案例的配置核算，拆解其工程选型与实施要点。"
-  },
-  {
-   "slug": "face-recognition-terminal",
-   "title": "人脸识别终端产品综述：把一张脸变成通行凭证",
-   "category": "access",
-   "date": "2026-10-06",
-   "cover": "images/cover.png",
-   "file": "人脸识别终端产品综述.md",
-   "readTime": 44,
-   "excerpt": "人脸识别终端在本地完成采集、活体判别与特征比对，把一张脸变成通行凭证。本文从六段流水架构、GA/T 1093-2023 性能条款、阈值-FAR/FRR 权衡、1:N 系统级误识累积到三个案例的配置核算，拆解其工程选型与实施要点。"
-  },
-  {
-   "slug": "bopda-sensor",
-   "title": "分布式光纤应变传感（BOTDA）产品综述：把一根光缆变成上万个测点的传感神经",
-   "category": "fiber",
-   "date": "2026-10-08",
-   "cover": "images/cover.png",
-   "file": "分布式光纤应变传感（BOTDA）产品综述.md",
-   "readTime": 36,
-   "excerpt": "BOTDA 用受激布里渊散射把一根几十公里光缆变成沿程连续的上万个应变与温度测点。从环路型架构、空间分辨率与精度的孪生权衡、温度解耦的 24 µε/℃ 这笔账，到三个案例的配置核算，给出工程端选型与落地判据。"
-  },
-  {
-   "slug": "video-decoder",
-   "title": "视频解码器产品综述：从码流到大屏，解码能力这笔账到底怎么算",
-   "category": "video",
-   "date": "2026-10-10",
-   "cover": "images/cover.png",
-   "file": "视频解码器产品综述.md",
-   "readTime": 36,
-   "excerpt": "视频解码器把网络压缩码流实时还原成大屏点对点画面，是监控上墙的最后一公里。本文以解码当量换算、HDMI 2.0 链路速率核算、GOP 起播等待与延迟六段分解六笔账，到三个案例的配置核算，给出工程端选型与落地判据。"
-  },
-  {
-   "slug": "video-management-platform",
-   "title": "视频监控管理平台（VMS）产品综述：把一万台摄像机管成一套系统，靠的不是路数",
-   "category": "video",
-   "date": "2026-10-12",
-   "cover": "images/cover.png",
-   "file": "视频监控管理平台（VMS）产品综述.md",
-   "readTime": 35,
-   "excerpt": "VMS 把成千上万台摄像机变成找得到、看得上、存得住、查得快的一套系统。本文以扇出复制、注册风暴、存储容量、回放 IO、级联收敛、时钟漂移、故障接管、网络组播八笔账，到三个案例的配置核算与 GB 35114 分级改造，给出工程端选型与落地判据。"
-  },
-  {
-   "slug": "building-automation-system",
-   "title": "楼宇自控系统（BAS）产品综述：法定门槛之上，拼的不是设备清单而是参数整定",
-   "category": "building",
-   "date": "2026-10-14",
-   "cover": "images/cover.png",
-   "file": "楼宇自控系统（BAS）产品综述.md",
-   "readTime": 53,
-   "excerpt": "BAS 的成败八成发生在通电之后。本文以单位风量耗功率反推余压上限、变频三次方定律的三层折扣、静压 Trim-and-Respond、冷冻水低温差综合征、MS/TP 令牌轮转与点表刷新预算、趋势采样与存储、最优启停时间常数反演、CO2 需求控制通风、最大需量控制十笔原创账，给出四层架构、三层时间尺度、六类功能验收与三个案例的完整推导。"
-  },
-  {
-   "slug": "smart-lighting",
-   "title": "智能照明控制系统产品综述：LPD 收紧之后，节能的重心从灯具转到了策略",
-   "category": "building",
-   "date": "2026-10-15",
-   "cover": "images/cover.png",
-   "file": "智能照明控制系统产品综述.md",
-   "readTime": 51,
-   "excerpt": "GB/T 50034-2024 把 LPD 目标值收紧到 6.5 W/m2 并首次写入智能照明控制系统章节。本文以 LPD-照度-光效三角约束反推灯具光效下限、调光的感知幂律与 droop 超线性、恒照度光反馈系数、节能四笔账与回收期敏感性矩阵、DALI 总线电流与轮询时延、PWM 频闪低风险下限、双色混白 Duv 偏差、PoE 线损账十二笔原创推导，给出四层架构、两条总线、六类功能验收与三个案例的完整方法。"
-  },
-  {
-   "slug": "energy-management",
-   "title": "能耗管理系统产品综述：计量只是入口，真正的节能发生在诊断之后",
-   "category": "building",
-   "date": "2026-10-19",
-   "cover": "images/cover.png",
-   "file": "能耗管理系统产品综述.md",
-   "readTime": 24,
-   "excerpt": "能耗管理系统对水、电、气、暖能耗数据进行分项计量、统计分析与节能诊断，帮助建筑实现精细化用能管理。本文以 EUI 归一化、度日数回归基线、CT 量程匹配、最大需量控制、碳排核算、数据存储、帕累托 ABC、负载率诊断、夜间基底检测、力率电费、三相不平衡损耗、折标煤口径十三个原创工程算例，给出三级计量、三层架构、六类功能与三个案例的完整方法。"
-  },
-  {
-   "slug": "conference-control-system",
-   "title": "会议中控系统产品综述：把十几个遥控器的逻辑，收进一块主机的时序里",
-   "category": "control",
-   "date": "2026-10-21",
-   "cover": "images/cover.png",
-   "file": "会议中控系统产品综述.md",
-   "readTime": 21,
-   "excerpt": "会议中控系统把投影、矩阵、灯光、窗帘、音量等设备集中到一台中央控制主机，一键切换会议场景。本文以串口预算、场景时序、继电器容量、状态回读等十二个原创工程算例，给出接口选型、场景状态机与联锁设计的完整方法。"
-  },
-  {
-   "slug": "knx-controller",
-   "title": "KNX 智能楼宇控制器产品综述：用一根安全特低压总线，把灯、帘、空调、地暖连成可互操作的系统",
-   "category": "control",
-   "date": "2026-10-21",
-   "cover": "images/cover.png",
-   "file": "KNX智能楼宇控制器产品综述.md",
-   "readTime": 21,
-   "excerpt": "KNX 用一根 SELV 总线把灯、帘、空调、地暖连成「按组地址广播、订阅者响应」的分布式系统。本文以组地址空间、总线电流、压降、隧道数、总线负载、调光兼容等 14 个原创算例，给出拓扑选型与组态落地的完整方法。"
-  },
-  {
-   "slug": "modbus-gateway",
-   "title": "Modbus 协议网关产品综述：把串口上的老设备，翻译成以太网能听懂的语言",
-   "category": "control",
-   "date": "2026-10-22",
-   "cover": "images/cover.png",
-   "file": "Modbus协议网关产品综述.md",
-   "readTime": 20,
-   "excerpt": "Modbus 协议网关把串口（RS-485）上的老设备翻译成以太网能听懂的语言。本文以单帧时长、轮询周期、波特-节点-距离三角、字节序四拼法、TCP 并发、变化上报等 14 个原创算例，给出南向选型与点表落地的完整方法。"
-  },
-  {
-   "slug": "plc-controller",
-   "title": "PLC 可编程逻辑控制器产品综述：用循环扫描的可编程内核，把继电器逻辑换成可随时改写的生产线大脑",
-   "category": "control",
-   "date": "2026-10-23",
-   "cover": "images/cover.png",
-   "file": "PLC可编程逻辑控制器产品综述.md",
-   "readTime": 20,
-   "excerpt": "PLC 用循环扫描的可编程内核替代继电器硬接线，是产线、泵站、设备的大脑。本文以扫描周期、I/O 余量、模拟量换算、背板电源、感性浪涌、PID 采样、热备切换等 14 个原创算例，给出工程选型与落地的完整方法。"
-  },
-  {
-   "slug": "elevator-intercom",
-   "title": "电梯五方对讲系统产品综述：用一条应急电源供电的总线，把轿厢、轿顶、底坑、机房与监控中心连成被困者的保命通道",
-   "category": "access",
-   "date": "2026-10-23",
-   "cover": "images/cover.png",
-   "file": "电梯五方对讲系统产品综述.md",
-   "readTime": 21,
-   "excerpt": "电梯五方对讲系统不是几部对讲机连成网，而是特种设备检验机构逐项查的强制应急救援保底通信部件。本文以总线负载、终端匹配、24 V 供电压降、语音带宽、应急续航、分支反射等 14 个原创算例，给出五方架构、总线型与 IP 型选型、安装与防雷的完整方法。"
-  },
-  {
-   "slug": "visitor-management",
-   "title": "访客管理系统产品综述：把身份核验、权限发放与轨迹留痕串成一条可追溯的临时通行链路",
-   "category": "access",
-   "date": "2026-10-27",
-   "cover": "images/cover.png",
-   "file": "访客管理系统产品综述.md",
-   "readTime": 13,
-   "excerpt": "访客管理系统的本质是把身份核验、权限发放、通行放行、轨迹记录与数据合规串成一条有时空边界的临时通行链路。本文以二维码有效期、人脸 1:N 误识累积、闸机吞吐、合规留存等 14 个原创算例，给出云-边-端架构、登记方式取舍与三类落地案例。"
-  },
-  {
-   "slug": "ups-power",
-   "title": "UPS 不间断电源产品综述：把市电的不可靠挡在关键负载之外",
-   "category": "power",
-   "date": "2026-10-28",
-   "cover": "images/cover.png",
-   "file": "UPS不间断电源产品综述.md",
-   "readTime": 15,
-   "excerpt": "UPS 的本质是把市电的中断、浪涌、谐波与频率漂移隔离在关键负载之外的一道电力护城河。本文以容量反推、后备时间高倍率折扣、效率损耗账、N+1 并机与可用度对比等 14 个原创算例，给出在线双变换选型、电池与发电机联动的完整工程方法。"
-  },
-  {
-   "slug": "led-outdoor-display",
-   "title": "户外 LED 显示屏产品综述：用高亮度、IP65 密封与抗风结构，把大屏立进日晒雨淋的户外环境",
-   "category": "display",
-   "date": "2026-10-29",
-   "cover": "images/cover.png",
-   "file": "户外LED显示屏产品综述.md",
-   "readTime": 11,
-   "excerpt": "户外 LED 显示屏的全部工程难点来自三个室内屏没有的敌人：强环境光、风雨尘土与太阳得热。本文以可视对比度、太阳得热温升、结温降额、风荷载、配电压降等 14 个原创算例，给出亮度选型、散热与结构设计的完整工程方法。"
-  },
-  {
-   "slug": "digital-matrix-switcher",
-   "title": "数字矩阵切换器产品综述：用交叉点硬件路由实现零解码、帧级切换，把多路 HDMI 源任意调度到多块屏",
-   "category": "display",
-   "date": "2026-10-30",
-   "cover": "images/cover.png",
-   "file": "数字矩阵切换器产品综述.md",
-   "readTime": 12,
-   "excerpt": "数字矩阵切换器的本质是不解码、只路由：把 N 路基带音视频在交叉点芯片里任意映射到 M 路输出。本文以链路带宽、切换延迟、布线节省、级联规模、EDID/HDCP 等14 个原创算例，给出矩阵选型与指挥大厅落地的完整工程方法。"
-  },
-  {
-   "slug": "digital-signage-terminal",
-   "title": "信息发布终端产品综述：工控播放器+显示屏+CMS 按排期自动播放，把营业厅/电梯厅/门店的屏幕纳入统一管控",
-   "category": "display",
-   "date": "2026-11-06",
-   "cover": "images/cover.png",
-   "file": "信息发布终端产品综述.md",
-   "readTime": 12,
-   "excerpt": "信息发布终端的本质是「能听指挥的屏」：一体机按 CMS 下发的排期自动播放图文视频，断网续播、心跳监播、哈希一致性可集中运维。本文以存储、带宽、亮度、温升、PoE 等 14 个原创算例，给出选型与多网点落地的完整工程方法。"
-  },
-  {
-   "slug": "leakage-cable-detector",
-   "title": "泄漏电缆入侵探测器产品综述：收发电缆间隐形电磁场扰动即报警，埋地或贴墙敷设的看不见周界",
-   "category": "perimeter",
-   "date": "2026-11-06",
-   "cover": "images/cover.png",
-   "file": "泄漏电缆入侵探测器产品综述.md",
-   "readTime": 10,
-   "excerpt": "泄漏电缆靠「空间中被泄漏出来的射频场」做周界：双缆沿线形成连续电磁灵敏区，人体尺度扰动经相关比对与持续时长判定后报警。本文以探测半宽、埋深衰减、射频长度预算、湿度漂移等 14 个原创算例，给出埋地与贴墙两种敷设的完整工程方法。"
-  },
-  {
-   "slug": "perimeter-security-radar",
-   "title": "周界警戒雷达产品综述：毫米波 FMCW 扇形扫描，主动解算距离/方位/速度并联动球机复核",
-   "category": "perimeter",
-   "date": "2026-11-11",
-   "cover": "images/cover.png",
-   "file": "周界警戒雷达产品综述.md",
-   "readTime": 10,
-   "excerpt": "周界警戒雷达以毫米波 FMCW 扇形扫描，主动解算目标距离、方位与速度并联动球机做二次复核，不挑天气与光照，单部覆盖数万平方米警戒带。本文以雷达方程、差频测距、CFAR 虚警、重叠布站等 14 个原创算例，给出长周界落地的完整工程方法。"
-  },
-  {
-   "slug": "fbg-demodulator",
-   "title": "光纤光栅解调仪产品综述：宽带光扫描光栅阵，1 pm 级解析布拉格波长漂移并换算温度与应变",
-   "category": "fiber",
-   "date": "2026-11-12",
-   "cover": "images/cover.png",
-   "file": "光纤光栅解调仪产品综述.md",
-   "readTime": 12,
-   "excerpt": "光纤光栅解调仪向光栅阵列发出宽带光并解析各光栅布拉格波长，以 1 pm 级分辨率把波长漂移换算为温度与应变，是 FBG 准分布式传感的采集与解算主机。本文以波长-应变与温度交叉敏感、单纤复用容量、峰值检测精度、源漂补偿等 14 个原创算例，给出选型与落地的完整工程方法。"
-  },
-  {
-   "slug": "otdr-tester",
-   "title": "光时域反射仪（OTDR）产品综述：单端测背向散射曲线，读出衰减、熔接损耗、宏弯与断点",
-   "category": "fiber",
-   "date": "2026-11-16",
-   "cover": "images/cover.png",
-   "file": "光时域反射仪产品综述.md",
-   "readTime": 16,
-   "excerpt": "OTDR 向光纤一端注入窄光脉冲，接收沿线返回的瑞利背向散射与菲涅尔反射，绘出功率—距离曲线，一次读出衰减系数、熔接与连接器事件损耗、宏弯与断点位置。本文以时域测距、脉宽盲区、动态范围、折射率误差、双端测试等 14 个原创算例，给出选型、设表与验收的完整工程方法。"
-  },
-  {
-   "slug": "ipc-camera",
-   "title": "网络摄像机（IPC）产品综述：前端完成取像、处理、编码与网络输出，视频监控取像第一环",
-   "category": "video",
-   "date": "2026-11-17",
-   "cover": "images/cover.png",
-   "file": "网络摄像机产品综述.md",
-   "readTime": 16,
-   "excerpt": "网络摄像机在前端把镜头捕获的光经 ISP 处理、压缩编码后输出为网络码流，是整个视频监控系统取像的第一环节。本文以 DORI 识别距离、分辨率贡献、码率与存储、带宽预算、PoE 线损、最低照度、红外夜视等 14 个原创算例，给出选型与落地的完整工程方法。"
-  },
-  {
-   "slug": "video-storage-server",
-   "title": "视频存储服务器产品综述：磁盘阵列承载大规模并发写入与长期留存，以冗余与可运维性撑起视频后端底座",
-   "category": "video",
-   "date": "2026-11-18",
-   "cover": "images/cover.png",
-   "file": "视频存储服务器产品综述.md",
-   "readTime": 20,
-   "excerpt": "视频存储服务器以机架式磁盘阵列和分布式资源池承载大规模、高并发、长期的视频码流写入与检索回放，与嵌入式 NVR 的区别在容量、冗余与可运维性。本文以容量折算、并发写入带宽、纠删码容错、冷热分层、在线扩容等 14 个原创算例，给出选型与落地的完整工程方法。"
-  },
-  {
-   "slug": "body-worn-camera-station",
-   "title": "执法记录仪与采集站产品综述：前端随身防篡改取证，归队自动上传校验充电归档，串起完整证据链",
-   "category": "video",
-   "date": "2026-11-19",
-   "cover": "images/cover.png",
-   "file": "执法记录仪与采集站产品综述.md",
-   "readTime": 19,
-   "excerpt": "执法记录仪在前端采集音视频并防篡改存储，回到采集站集中上传、充电与归档，形成完整证据链。本文以单班容量、续航、并发上传、归档留存与防篡改校验等 14 个原创算例，给出端—站—管选型与落地的完整工程方法。"
-  },
-  {
-   "slug": "elevator-access-control",
-   "title": "电梯楼层控制器产品综述：按权限开放指定楼层按键，把人员活动范围约束到授权区间",
-   "category": "access",
-   "date": "2026-11-20",
-   "cover": "images/cover.png",
-   "file": "电梯楼层控制器产品综述.md",
-   "readTime": 20,
-   "excerpt": "电梯楼层控制器在轿厢 COP 或厅外读凭证，按楼层、时段、群组三级授权开放指定楼层按键，是垂直方向的出入口控制。本文以授权位图容量、刷卡时延、消防强切、断网离线、楼层映射偏移等 14 个原创算例，给出管得住又不挡逃生的完整工程方法。"
-  },
-  {
-   "slug": "kvm-distributed-node",
-   "title": "分布式可视化坐席节点产品综述：把远端主机打包上局域网，实现跨楼层的一人多机与坐席协作",
-   "category": "control",
-   "date": "2026-11-23",
-   "cover": "images/cover.png",
-   "file": "分布式可视化坐席节点产品综述.md",
-   "readTime": 23,
-   "excerpt": "分布式坐席节点把远端主机的视频、音频与键鼠信号编码上局域网，实现跨楼层的一人多机、一机多屏与坐席协作。本文以未压缩裸流带宽、并发链路、组播放大、端到端延时、帧缓冲、色度采样、键鼠回路、P99 确定性、权限矩阵、PoE 预算、国密开销等 14 个原创算例，给出人怎么操控一堆主机的完整工程方法。"
-  },
-  {
-   "slug": "bacnet-controller",
-   "title": "BACnet 楼宇控制器产品综述：遵循国际互操作标准，让不同厂商的空调与机电设备在同一平台对话",
-   "category": "control",
-   "date": "2026-11-24",
-   "cover": "images/cover.png",
-   "file": "BACnet楼宇控制器产品综述.md",
-   "readTime": 24,
-   "excerpt": "BACnet 控制器把不同厂商的空调与机电设备抽象成统一的标准对象与服务，实现跨厂商互操作。本文以实例号编码、AHU 点数、MS/TP 令牌环、COV 流量、优先级仲裁、BBMD 广播、报警抑制、BACnet/SC 安全与 BIBB/PICS 覆盖率等 14 个原创算例，给出不被厂商锁死的楼控工程方法。"
-  },
-  {
-   "slug": "industrial-ethernet-switch",
-   "title": "工业以太网交换机产品综述：宽温、冗余电源与环网自愈，撑起现场机柜里断一处不瘫痪的网络骨干",
-   "category": "network",
-   "date": "2026-11-25",
-   "cover": "images/cover.png",
-   "file": "工业以太网交换机产品综述.md",
-   "readTime": 23,
-   "excerpt": "工业以太网交换机用宽温无风扇硬件、冗余电源与环网协议，在断链时快速自愈。本文以交换容量、包转发率、50ms倒换四段分解、业务恢复陷阱、PoE预算、光链路预算、组播治理、PTP精度与MTBF降额等14个原创算例，给出网络骨干的完整工程方法。"
-  },
-  {
-   "slug": "fiber-transceiver",
-   "title": "光纤收发器产品综述：在电信号与光信号之间做媒介转换，把铜缆的百米限制延伸到数公里光纤距离",
-   "category": "network",
-   "date": "2026-11-26",
-   "cover": "images/cover.png",
-   "file": "光纤收发器产品综述.md",
-   "readTime": 23,
-   "excerpt": "光纤收发器在电口与光口之间做透明媒介转换，把铜缆百米限制延伸到数公里乃至上百公里。本文以链路预算、单模双窗口、熔接损耗、温度漂移、BIDI波长配对、包转发线速、视频复合业务、传播时延与防雷接地等14个原创算例，给出算得通、配得对、验收得清的完整工程方法。"
-  },
-  {
-   "slug": "wireless-bridge",
-   "title": "无线网桥产品综述：以点对点微波链路替代光缆，解决跨路跨河与临时点位难以敷设线缆的接入问题",
-   "category": "network",
-   "date": "2026-11-27",
-   "cover": "images/cover.png",
-   "file": "无线网桥产品综述.md",
-   "readTime": 20,
-   "excerpt": "无线网桥用点对点或点对多点微波链路替代光缆，把没法拉缆的两端接起来。本文以自由空间损耗、链路预算、衰落余量、菲涅尔净空、地球曲率、天线增益与波束宽、指向偏差、极化失配、EIRP法规硬限、速率灵敏度阶梯等14个原创算例，给出算得清、配得对、合规可用的完整工程方法。"
-  },
-  {
-   "slug": "lorawan-gateway",
-   "title": "LoRaWAN物联网关产品综述：把分散电池供电的低功耗终端用LoRa扩频信号汇聚回传，在52号文红线内用最低空中时间接住海量小节点",
-   "category": "iot",
-   "date": "2026-11-30",
-   "cover": "images/cover.png",
-   "file": "LoRaWAN物联网关产品综述.md",
-   "readTime": 22,
-   "excerpt": "LoRaWAN网关把分散终端的LoRa上行经8路并行解调汇聚、再回传网络服务器。本文以自由空间损耗、链路预算、SF阶梯、空中时间、ALOHA容量、网关并发、处理增益、电池寿命、ADR、Class A/B/C、EIRP、宏分集、下行瓶颈与回传供电十四个原创算例，给出合规、算得清、配得对的完整工程方法。"
-  },
-  {
-   "slug": "environment-sensor-terminal",
-   "title": "环境传感器终端产品综述：把温湿度、CO2、PM2.5、甲醛与水浸等环境量测准并送到监控平台，在正确的点位用长期稳定的原理做环境数据入口",
-   "category": "iot",
-   "date": "2026-12-04",
-   "cover": "images/cover.png",
-   "file": "环境传感器终端产品综述.md",
-   "readTime": 22,
-   "excerpt": "环境传感器终端把温湿度、CO2、PM2.5、甲醛、水浸等环境量经调理标定数字化后送监控平台。本文以相对湿度温度敏感性、CO2质量平衡、NDIR朗伯-比尔、零点漂移与ABC、电化学寿命、光散射湿度虚高、机房测点、RS-485轮询、4-20mA分辨率、自热误差、T90告警延迟、存储容量、露点结露判据与PoE供电预算十四个原创算例，给出测准、布对点、常年在线的完整工程方法。"
-  },
-  {
-   "slug": "intrusion-alarm-host",
-   "title": "入侵报警主机产品综述：统一接入探测器防区并完成布撤防、联动与上报，是防盗报警系统的控制中枢",
-   "category": "alarm",
-   "date": "2026-12-07",
-   "cover": "images/cover.png",
-   "file": "入侵报警主机产品综述.md",
-   "readTime": 24,
-   "excerpt": "入侵报警主机统一接入探测器防区信号，完成布撤防、报警判定、防拆故障自检、联动与远程上报。本文以EOL四态判别、退出延时、2秒响应四段预算、总线轮询、24小时防区、备电续航、声压衰减、事件记录、防拆角度、互连验证、胁迫报警、防区划分与无线电池监督十四个原创算例，给出不漏报、误报可控、断线断电都能报的完整工程方法。"
-  },
-  {
-   "slug": "emergency-alarm-column",
-   "title": "紧急报警柱产品综述：一键触发视频联动与双向对讲，把公共区域求助直达监控中心与公安平台",
-   "category": "alarm",
-   "date": "2026-12-08",
-   "cover": "images/cover.png",
-   "file": "紧急报警柱产品综述.md",
-   "readTime": 22,
-   "excerpt": "紧急报警柱把求助按钮、摄像机、对讲机与警号集成在一根杆上。本文以端到端响应预算、SOS触发力与防误触发、EOL四态监督、双链路可用性、布点覆盖、声压衰减、备电续航、录像存储、对讲时延、防雷接地、IP65/IK10、太阳能、平台并发与耐久生命周期十四个原创算例，给出按下去秒级连通、断网断电依然在线的完整工程方法。"
-  },
-  {
-   "slug": "fire-alarm-system",
-   "title": "火灾自动报警系统产品综述：从自动识别、声光警报到消防设备联动，火情下的建筑总调度",
-   "category": "fire",
-   "date": "2026-12-14",
-   "cover": "images/cover.png",
-   "file": "火灾自动报警系统产品综述.md",
-   "readTime": 26,
-   "excerpt": "火灾自动报警系统由探测器、手报、主机与联动模块组成，完成火灾自动识别、声光警报与消防设备联动。本文以探测器数量、安装间距校核、走道布点、回路容量、感温感烟对比、联动时序、声压衰减、备电容量、总线压降、接警响应、原理选型、控制室位置、事件存储与标准换版十四个原创算例，给出设置范围、系统形式、点位容量、联动逻辑与维保闭环的完整工程方法。"
-  },
-  {
-   "slug": "electrical-fire-monitor",
-   "title": "电气火灾监控系统产品综述：在线监测剩余电流、线缆温度与故障电弧，在电弧成灾前把隐患暴露出来",
-   "category": "fire",
-   "date": "2026-12-18",
-   "cover": "images/cover.png",
-   "file": "电气火灾监控系统产品综述.md",
-   "readTime": 28,
-   "excerpt": "电气火灾监控系统由监控设备、剩余电流式、测温式与故障电弧探测器组成，只报警不跳闸，在电弧成灾前预警。本文以报警值整定、首端与下级设置、分布电容漏流、测温阈值、电弧半周期门限、线路分段、串联电弧盲区、限流式 I²t、监测点分界、互感器穿线、独立式点数、总线分段、测温探头数与端到端响应十四个原创算例，给出从设置范围、系统形式到实测整定的完整工程方法。"
-  }
- ]
+  "site": {
+    "title": "硬见 · 智能硬件产品笔记",
+    "subtitle": "一套面向工程端的产品拆解笔记：从原理、参数到落地案例",
+    "author": "硬见",
+    "description": "聚焦智能硬件与弱电安防产品，以工程选型与落地视角拆解系统架构、技术原理、核心参数与真实案例。"
+  },
+  "categories": [
+    {
+      "id": "display",
+      "name": "显控与显示"
+    },
+    {
+      "id": "perimeter",
+      "name": "周界安防"
+    },
+    {
+      "id": "access",
+      "name": "出入口控制"
+    },
+    {
+      "id": "fiber",
+      "name": "光纤传感"
+    },
+    {
+      "id": "video",
+      "name": "视频物联"
+    },
+    {
+      "id": "building",
+      "name": "楼宇智能"
+    },
+    {
+      "id": "control",
+      "name": "中央控制"
+    },
+    {
+      "id": "power",
+      "name": "供电与环境"
+    },
+    {
+      "id": "network",
+      "name": "网络与传输"
+    },
+    {
+      "id": "iot",
+      "name": "物联网感知"
+    },
+    {
+      "id": "alarm",
+      "name": "入侵报警"
+    },
+    {
+      "id": "fire",
+      "name": "消防与应急"
+    }
+  ],
+  "articles": [
+    {
+      "slug": "led-display-control",
+      "title": "LED 显示控制系统产品综述",
+      "category": "display",
+      "date": "2026-09-20",
+      "cover": "images/cover.png",
+      "file": "LED显控产品综述.md",
+      "readTime": 22,
+      "excerpt": "LED 显控系统 = 接收内容信号 → 处理 / 分割图像 → 驱动灯珠点亮 → 呈现画面的完整硬件链路，是决定显示效果、系统稳定性与可维护性的核心环节。"
+    },
+    {
+      "slug": "electronic-fence",
+      "title": "电子围栏产品综述：一段高压脉冲，筑起主动周界警戒线",
+      "category": "perimeter",
+      "date": "2026-09-28",
+      "cover": "images/cover.png",
+      "file": "电子围栏产品综述.md",
+      "readTime": 24,
+      "excerpt": "电子围栏用受国标约束的高压脉冲，让触碰即报警、破坏即感知成为一条连续的全天候警戒线——相比纯视频方案具备主动阻挡与实时感知。"
+    },
+    {
+      "slug": "attendance-system",
+      "title": "考勤系统产品综述",
+      "category": "access",
+      "date": "2026-09-22",
+      "cover": "images/cover.png",
+      "file": "考勤系统产品综述.md",
+      "readTime": 20,
+      "excerpt": "考勤系统是把人的身份与考勤行为精确绑定、把每一次打卡变成可信考勤数据的一体化识人—判勤—成据系统。"
+    },
+    {
+      "slug": "temperature-fiber",
+      "title": "分布式光纤测温系统（DTS）产品综述",
+      "category": "fiber",
+      "date": "2026-09-25",
+      "cover": "images/cover.png",
+      "file": "测温光纤产品综述.md",
+      "readTime": 25,
+      "excerpt": "DTS 让整条光缆本身成为连续成千上万个温度像素的传感介质——长距离、全程无源、抗电磁干扰，把温度从点测变成线测。"
+    },
+    {
+      "slug": "barrier-gate",
+      "title": "道闸系统技术分析",
+      "category": "access",
+      "date": "2026-09-15",
+      "cover": "cover.jpg",
+      "file": "道闸系统技术分析.md",
+      "readTime": 18,
+      "excerpt": "道闸是一根闸杆即一道车辆闸门的机电一体化通行控制终端，负责放行 / 拦截这一最基础也最关键的动作。"
+    },
+    {
+      "slug": "video-surveillance",
+      "title": "视频监控系统（泛视频监控）技术分析",
+      "category": "video",
+      "date": "2026-09-12",
+      "cover": "assets/视频监控系统封面.jpg",
+      "file": "视频监控系统技术分析.md",
+      "readTime": 21,
+      "excerpt": "视频监控系统是以摄像机为感知末梢、以平台为中枢，串联采集—传输—存储—分析—调阅全链路的视觉基础设施。"
+    },
+    {
+      "slug": "access-control",
+      "title": "门禁设备（泛门禁系统）技术分析",
+      "category": "access",
+      "date": "2026-09-10",
+      "cover": "assets/门禁设备系统封面.jpg",
+      "file": "门禁设备系统技术分析.md",
+      "readTime": 19,
+      "excerpt": "门禁系统是以身份凭证为入口、以授权策略为中枢，串联感知识别—决策控制—执行输出—通信留痕的出入口控制基础设施。"
+    },
+    {
+      "slug": "vibration-fiber",
+      "title": "振动光纤周界安防系统：一根光纤，一条无形的警戒线",
+      "category": "fiber",
+      "date": "2026-09-16",
+      "cover": "assets/cover.jpg",
+      "file": "zhengdong-guangxian.md",
+      "readTime": 26,
+      "excerpt": "振动光纤把识别威胁从逐点传感器升级为整条光纤的分布式感知——误报更低、距离更长、维护成本更省，是大尺度周界防护的高性价比底座。"
+    },
+    {
+      "slug": "central-controller",
+      "title": "智能中控网关是部署在楼宇 / 园区弱电间里的进出枢纽",
+      "category": "building",
+      "date": "2026-09-29",
+      "cover": "images/cover.png",
+      "file": "智能中控网关产品综述.md",
+      "readTime": 26,
+      "excerpt": "中控网关南向接入照明、暖通、门禁、能耗等各说各话的子系统和设备（Modbus、BACnet、KNX、Zigbee 等异构协议），北向以统一的 MQTT / HTTP / OPC UA 对接云平台，并在本地完成协议转换、边缘计算与断网自主联动。"
+    },
+    {
+      "slug": "network-video",
+      "title": "网络硬盘录像机（NVR）产品综述",
+      "category": "video",
+      "date": "2026-09-30",
+      "cover": "images/cover.png",
+      "file": "NVR产品资料.md",
+      "readTime": 20,
+      "excerpt": "NVR 是视频监控系统的中心节点——接入所有 IPC、管好每一路录像、交给任何一个查看端，工程选型就是给项目定「吞吐与存储的大脑」。"
+    },
+    {
+      "slug": "Intercom-system",
+      "title": "楼宇对讲系统技术综述",
+      "category": "access",
+      "date": "2026-09-30",
+      "cover": "assets/cover.png",
+      "file": "楼宇对讲系统技术综述.md",
+      "readTime": 19,
+      "excerpt": "楼宇对讲是单元入口到户内的最后一米身份核验与远程交互终端——把门口访客、户内终端、物业中心连成可视、可控、可留痕的通行与通讯链路。"
+    },
+    {
+      "slug": "lcd-video-wall",
+      "title": "LCD 液晶拼接屏产品综述",
+      "category": "display",
+      "date": "2026-10-01",
+      "cover": "images/cover.png",
+      "file": "LCD液晶拼接屏产品综述.md",
+      "readTime": 28,
+      "excerpt": "LCD 液晶拼接屏由多块工业级面板以极窄边拼接而成，配合拼接处理器实现整屏显示与任意开窗，是指挥中心、监控室与商业展示最常用的大屏方案。"
+    },
+    {
+      "slug": "led-indoor-display",
+      "title": "室内 LED 显示屏产品综述",
+      "category": "display",
+      "date": "2026-10-01",
+      "cover": "images/cover.png",
+      "file": "室内LED显示屏产品综述.md",
+      "readTime": 30,
+      "excerpt": "室内 LED 显示屏是以微小间距灯珠为像素单元的无缝拼接大屏，靠 R/G/B 三原色自发光实现高亮度与高对比度，是指挥中心与高端展示场景追求极致视觉效果的核心方案。"
+    },
+    {
+      "slug": "fbg-sensor",
+      "title": "光纤光栅传感器（FBG）产品综述",
+      "category": "fiber",
+      "date": "2026-10-01",
+      "cover": "images/cover.png",
+      "file": "光纤光栅传感器产品综述.md",
+      "readTime": 35,
+      "excerpt": "FBG 把温度、应变等物理量编码进光的波长里，一根光纤串接几十个高精度测点，全光无源、抗电磁干扰、长期稳定，是桥梁、电力、隧道等结构健康监测的高精度底座。"
+    },
+    {
+      "slug": "public-address-system",
+      "title": "公共广播系统（PA）产品综述",
+      "category": "building",
+      "date": "2026-10-01",
+      "cover": "images/cover.png",
+      "file": "公共广播系统产品综述.md",
+      "readTime": 31,
+      "excerpt": "公共广播系统集业务广播、背景音与消防应急广播于一体，是建筑内信息传递与紧急疏散的重要基础设施，平时服务、急时应急。"
+    },
+    {
+      "slug": "turnstile-gate",
+      "title": "人行通道闸（摆闸 / 翼闸 / 三辊闸）产品综述",
+      "category": "access",
+      "date": "2026-10-02",
+      "cover": "images/cover.png",
+      "file": "人行通道闸产品综述.md",
+      "readTime": 31,
+      "excerpt": "人行通道闸把识读身份、判定权限、开闸放行、检测通行、关闸留痕压缩进一秒之内。本文从四层架构、通道数选型公式、四层技术原理到两个落地案例，拆解摆闸、翼闸、三辊闸的工程选型与实施要点。"
+    },
+    {
+      "slug": "video-processor",
+      "title": "视频处理器产品综述",
+      "category": "display",
+      "date": "2026-10-03",
+      "cover": "images/cover.png",
+      "file": "视频处理器产品综述.md",
+      "readTime": 31,
+      "excerpt": "视频处理器站在信号源与大屏之间，把多源画面统一成屏体能懂的像素并按调度意图开窗上屏。本文从五层架构、带载核算公式、十二环节信号链路到三个落地案例，拆解 LED 视频处理器的工程选型与实施要点。"
+    },
+    {
+      "slug": "infrared-beam",
+      "title": "红外对射探测器产品综述：一道不可见光束，划出周界第一道警戒线",
+      "category": "perimeter",
+      "date": "2026-10-03",
+      "cover": "images/cover.png",
+      "file": "红外对射探测器产品综述.md",
+      "readTime": 29,
+      "excerpt": "红外对射用一对不可见的调制红外光束划出周界警戒线，遮断即报警。本文从四层架构、距离折减公式、人体遮挡模型到三个落地案例，拆解红外对射探测器的工程选型与实施要点。"
+    },
+    {
+      "slug": "tension-fence",
+      "title": "张力围栏产品综述：不带电的周界，靠一根钢索的拉力说话",
+      "category": "perimeter",
+      "date": "2026-10-03",
+      "cover": "images/cover.png",
+      "file": "张力围栏产品综述.md",
+      "readTime": 36,
+      "excerpt": "张力围栏把不锈钢索预紧到设定拉力，靠拉力变化判定攀爬、拉扯与剪断，前端无电无火花。本文从四层架构、GA/T 1032 参数核算、附属式与落地式安装几何到三个落地案例，拆解张力围栏的工程选型与实施要点。"
+    },
+    {
+      "slug": "microwave-wall",
+      "title": "微波对射探测器产品综述：一道纺锤形电磁墙，替周界挡住雨雾与黑夜",
+      "category": "perimeter",
+      "date": "2026-10-04",
+      "cover": "images/cover.png",
+      "file": "微波对射探测器产品综述.md",
+      "readTime": 35,
+      "excerpt": "微波对射用一束 10.525 GHz 的电磁波在两端之间撑起纺锤形立体探测区，穿透雨雾与黑夜，靠电平变化判定入侵。本文从四层架构、菲涅耳区净空核算、交叉布防到三个落地案例，拆解微波对射探测器的工程选型与实施要点。"
+    },
+    {
+      "slug": "parking-management",
+      "title": "停车场管理系统产品综述：以车牌为凭证，把一次通行压进两秒",
+      "category": "access",
+      "date": "2026-10-05",
+      "cover": "images/cover.png",
+      "file": "停车场管理系统产品综述.md",
+      "readTime": 38,
+      "excerpt": "停车场管理系统以车牌为凭证，把入口放行、场内引导、计费缴费与出口核销串成闭环。本文从五层架构、GA/T 761 参数核算、通行能力排队模型与相机几何，到三个案例的配置核算，拆解其工程选型与实施要点。"
+    },
+    {
+      "slug": "face-recognition-terminal",
+      "title": "人脸识别终端产品综述：把一张脸变成通行凭证",
+      "category": "access",
+      "date": "2026-10-06",
+      "cover": "images/cover.png",
+      "file": "人脸识别终端产品综述.md",
+      "readTime": 44,
+      "excerpt": "人脸识别终端在本地完成采集、活体判别与特征比对，把一张脸变成通行凭证。本文从六段流水架构、GA/T 1093-2023 性能条款、阈值-FAR/FRR 权衡、1:N 系统级误识累积到三个案例的配置核算，拆解其工程选型与实施要点。"
+    },
+    {
+      "slug": "bopda-sensor",
+      "title": "分布式光纤应变传感（BOTDA）产品综述：把一根光缆变成上万个测点的传感神经",
+      "category": "fiber",
+      "date": "2026-10-08",
+      "cover": "images/cover.png",
+      "file": "分布式光纤应变传感（BOTDA）产品综述.md",
+      "readTime": 36,
+      "excerpt": "BOTDA 用受激布里渊散射把一根几十公里光缆变成沿程连续的上万个应变与温度测点。从环路型架构、空间分辨率与精度的孪生权衡、温度解耦的 24 µε/℃ 这笔账，到三个案例的配置核算，给出工程端选型与落地判据。"
+    },
+    {
+      "slug": "video-decoder",
+      "title": "视频解码器产品综述：从码流到大屏，解码能力这笔账到底怎么算",
+      "category": "video",
+      "date": "2026-10-10",
+      "cover": "images/cover.png",
+      "file": "视频解码器产品综述.md",
+      "readTime": 36,
+      "excerpt": "视频解码器把网络压缩码流实时还原成大屏点对点画面，是监控上墙的最后一公里。本文以解码当量换算、HDMI 2.0 链路速率核算、GOP 起播等待与延迟六段分解六笔账，到三个案例的配置核算，给出工程端选型与落地判据。"
+    },
+    {
+      "slug": "video-management-platform",
+      "title": "视频监控管理平台（VMS）产品综述：把一万台摄像机管成一套系统，靠的不是路数",
+      "category": "video",
+      "date": "2026-10-12",
+      "cover": "images/cover.png",
+      "file": "视频监控管理平台（VMS）产品综述.md",
+      "readTime": 35,
+      "excerpt": "VMS 把成千上万台摄像机变成找得到、看得上、存得住、查得快的一套系统。本文以扇出复制、注册风暴、存储容量、回放 IO、级联收敛、时钟漂移、故障接管、网络组播八笔账，到三个案例的配置核算与 GB 35114 分级改造，给出工程端选型与落地判据。"
+    },
+    {
+      "slug": "building-automation-system",
+      "title": "楼宇自控系统（BAS）产品综述：法定门槛之上，拼的不是设备清单而是参数整定",
+      "category": "building",
+      "date": "2026-10-14",
+      "cover": "images/cover.png",
+      "file": "楼宇自控系统（BAS）产品综述.md",
+      "readTime": 53,
+      "excerpt": "BAS 的成败八成发生在通电之后。本文以单位风量耗功率反推余压上限、变频三次方定律的三层折扣、静压 Trim-and-Respond、冷冻水低温差综合征、MS/TP 令牌轮转与点表刷新预算、趋势采样与存储、最优启停时间常数反演、CO2 需求控制通风、最大需量控制十笔原创账，给出四层架构、三层时间尺度、六类功能验收与三个案例的完整推导。"
+    },
+    {
+      "slug": "smart-lighting",
+      "title": "智能照明控制系统产品综述：LPD 收紧之后，节能的重心从灯具转到了策略",
+      "category": "building",
+      "date": "2026-10-15",
+      "cover": "images/cover.png",
+      "file": "智能照明控制系统产品综述.md",
+      "readTime": 51,
+      "excerpt": "GB/T 50034-2024 把 LPD 目标值收紧到 6.5 W/m2 并首次写入智能照明控制系统章节。本文以 LPD-照度-光效三角约束反推灯具光效下限、调光的感知幂律与 droop 超线性、恒照度光反馈系数、节能四笔账与回收期敏感性矩阵、DALI 总线电流与轮询时延、PWM 频闪低风险下限、双色混白 Duv 偏差、PoE 线损账十二笔原创推导，给出四层架构、两条总线、六类功能验收与三个案例的完整方法。"
+    },
+    {
+      "slug": "energy-management",
+      "title": "能耗管理系统产品综述：计量只是入口，真正的节能发生在诊断之后",
+      "category": "building",
+      "date": "2026-10-19",
+      "cover": "images/cover.png",
+      "file": "能耗管理系统产品综述.md",
+      "readTime": 24,
+      "excerpt": "能耗管理系统对水、电、气、暖能耗数据进行分项计量、统计分析与节能诊断，帮助建筑实现精细化用能管理。本文以 EUI 归一化、度日数回归基线、CT 量程匹配、最大需量控制、碳排核算、数据存储、帕累托 ABC、负载率诊断、夜间基底检测、力率电费、三相不平衡损耗、折标煤口径十三个原创工程算例，给出三级计量、三层架构、六类功能与三个案例的完整方法。"
+    },
+    {
+      "slug": "conference-control-system",
+      "title": "会议中控系统产品综述：把十几个遥控器的逻辑，收进一块主机的时序里",
+      "category": "control",
+      "date": "2026-10-21",
+      "cover": "images/cover.png",
+      "file": "会议中控系统产品综述.md",
+      "readTime": 21,
+      "excerpt": "会议中控系统把投影、矩阵、灯光、窗帘、音量等设备集中到一台中央控制主机，一键切换会议场景。本文以串口预算、场景时序、继电器容量、状态回读等十二个原创工程算例，给出接口选型、场景状态机与联锁设计的完整方法。"
+    },
+    {
+      "slug": "knx-controller",
+      "title": "KNX 智能楼宇控制器产品综述：用一根安全特低压总线，把灯、帘、空调、地暖连成可互操作的系统",
+      "category": "control",
+      "date": "2026-10-21",
+      "cover": "images/cover.png",
+      "file": "KNX智能楼宇控制器产品综述.md",
+      "readTime": 21,
+      "excerpt": "KNX 用一根 SELV 总线把灯、帘、空调、地暖连成「按组地址广播、订阅者响应」的分布式系统。本文以组地址空间、总线电流、压降、隧道数、总线负载、调光兼容等 14 个原创算例，给出拓扑选型与组态落地的完整方法。"
+    },
+    {
+      "slug": "modbus-gateway",
+      "title": "Modbus 协议网关产品综述：把串口上的老设备，翻译成以太网能听懂的语言",
+      "category": "control",
+      "date": "2026-10-22",
+      "cover": "images/cover.png",
+      "file": "Modbus协议网关产品综述.md",
+      "readTime": 20,
+      "excerpt": "Modbus 协议网关把串口（RS-485）上的老设备翻译成以太网能听懂的语言。本文以单帧时长、轮询周期、波特-节点-距离三角、字节序四拼法、TCP 并发、变化上报等 14 个原创算例，给出南向选型与点表落地的完整方法。"
+    },
+    {
+      "slug": "plc-controller",
+      "title": "PLC 可编程逻辑控制器产品综述：用循环扫描的可编程内核，把继电器逻辑换成可随时改写的生产线大脑",
+      "category": "control",
+      "date": "2026-10-23",
+      "cover": "images/cover.png",
+      "file": "PLC可编程逻辑控制器产品综述.md",
+      "readTime": 20,
+      "excerpt": "PLC 用循环扫描的可编程内核替代继电器硬接线，是产线、泵站、设备的大脑。本文以扫描周期、I/O 余量、模拟量换算、背板电源、感性浪涌、PID 采样、热备切换等 14 个原创算例，给出工程选型与落地的完整方法。"
+    },
+    {
+      "slug": "elevator-intercom",
+      "title": "电梯五方对讲系统产品综述：用一条应急电源供电的总线，把轿厢、轿顶、底坑、机房与监控中心连成被困者的保命通道",
+      "category": "access",
+      "date": "2026-10-23",
+      "cover": "images/cover.png",
+      "file": "电梯五方对讲系统产品综述.md",
+      "readTime": 21,
+      "excerpt": "电梯五方对讲系统不是几部对讲机连成网，而是特种设备检验机构逐项查的强制应急救援保底通信部件。本文以总线负载、终端匹配、24 V 供电压降、语音带宽、应急续航、分支反射等 14 个原创算例，给出五方架构、总线型与 IP 型选型、安装与防雷的完整方法。"
+    },
+    {
+      "slug": "visitor-management",
+      "title": "访客管理系统产品综述：把身份核验、权限发放与轨迹留痕串成一条可追溯的临时通行链路",
+      "category": "access",
+      "date": "2026-10-27",
+      "cover": "images/cover.png",
+      "file": "访客管理系统产品综述.md",
+      "readTime": 13,
+      "excerpt": "访客管理系统的本质是把身份核验、权限发放、通行放行、轨迹记录与数据合规串成一条有时空边界的临时通行链路。本文以二维码有效期、人脸 1:N 误识累积、闸机吞吐、合规留存等 14 个原创算例，给出云-边-端架构、登记方式取舍与三类落地案例。"
+    },
+    {
+      "slug": "ups-power",
+      "title": "UPS 不间断电源产品综述：把市电的不可靠挡在关键负载之外",
+      "category": "power",
+      "date": "2026-10-28",
+      "cover": "images/cover.png",
+      "file": "UPS不间断电源产品综述.md",
+      "readTime": 15,
+      "excerpt": "UPS 的本质是把市电的中断、浪涌、谐波与频率漂移隔离在关键负载之外的一道电力护城河。本文以容量反推、后备时间高倍率折扣、效率损耗账、N+1 并机与可用度对比等 14 个原创算例，给出在线双变换选型、电池与发电机联动的完整工程方法。"
+    },
+    {
+      "slug": "led-outdoor-display",
+      "title": "户外 LED 显示屏产品综述：用高亮度、IP65 密封与抗风结构，把大屏立进日晒雨淋的户外环境",
+      "category": "display",
+      "date": "2026-10-29",
+      "cover": "images/cover.png",
+      "file": "户外LED显示屏产品综述.md",
+      "readTime": 11,
+      "excerpt": "户外 LED 显示屏的全部工程难点来自三个室内屏没有的敌人：强环境光、风雨尘土与太阳得热。本文以可视对比度、太阳得热温升、结温降额、风荷载、配电压降等 14 个原创算例，给出亮度选型、散热与结构设计的完整工程方法。"
+    },
+    {
+      "slug": "digital-matrix-switcher",
+      "title": "数字矩阵切换器产品综述：用交叉点硬件路由实现零解码、帧级切换，把多路 HDMI 源任意调度到多块屏",
+      "category": "display",
+      "date": "2026-10-30",
+      "cover": "images/cover.png",
+      "file": "数字矩阵切换器产品综述.md",
+      "readTime": 12,
+      "excerpt": "数字矩阵切换器的本质是不解码、只路由：把 N 路基带音视频在交叉点芯片里任意映射到 M 路输出。本文以链路带宽、切换延迟、布线节省、级联规模、EDID/HDCP 等14 个原创算例，给出矩阵选型与指挥大厅落地的完整工程方法。"
+    },
+    {
+      "slug": "digital-signage-terminal",
+      "title": "信息发布终端产品综述：工控播放器+显示屏+CMS 按排期自动播放，把营业厅/电梯厅/门店的屏幕纳入统一管控",
+      "category": "display",
+      "date": "2026-11-06",
+      "cover": "images/cover.png",
+      "file": "信息发布终端产品综述.md",
+      "readTime": 12,
+      "excerpt": "信息发布终端的本质是「能听指挥的屏」：一体机按 CMS 下发的排期自动播放图文视频，断网续播、心跳监播、哈希一致性可集中运维。本文以存储、带宽、亮度、温升、PoE 等 14 个原创算例，给出选型与多网点落地的完整工程方法。"
+    },
+    {
+      "slug": "leakage-cable-detector",
+      "title": "泄漏电缆入侵探测器产品综述：收发电缆间隐形电磁场扰动即报警，埋地或贴墙敷设的看不见周界",
+      "category": "perimeter",
+      "date": "2026-11-06",
+      "cover": "images/cover.png",
+      "file": "泄漏电缆入侵探测器产品综述.md",
+      "readTime": 10,
+      "excerpt": "泄漏电缆靠「空间中被泄漏出来的射频场」做周界：双缆沿线形成连续电磁灵敏区，人体尺度扰动经相关比对与持续时长判定后报警。本文以探测半宽、埋深衰减、射频长度预算、湿度漂移等 14 个原创算例，给出埋地与贴墙两种敷设的完整工程方法。"
+    },
+    {
+      "slug": "perimeter-security-radar",
+      "title": "周界警戒雷达产品综述：毫米波 FMCW 扇形扫描，主动解算距离/方位/速度并联动球机复核",
+      "category": "perimeter",
+      "date": "2026-11-11",
+      "cover": "images/cover.png",
+      "file": "周界警戒雷达产品综述.md",
+      "readTime": 10,
+      "excerpt": "周界警戒雷达以毫米波 FMCW 扇形扫描，主动解算目标距离、方位与速度并联动球机做二次复核，不挑天气与光照，单部覆盖数万平方米警戒带。本文以雷达方程、差频测距、CFAR 虚警、重叠布站等 14 个原创算例，给出长周界落地的完整工程方法。"
+    },
+    {
+      "slug": "fbg-demodulator",
+      "title": "光纤光栅解调仪产品综述：宽带光扫描光栅阵，1 pm 级解析布拉格波长漂移并换算温度与应变",
+      "category": "fiber",
+      "date": "2026-11-12",
+      "cover": "images/cover.png",
+      "file": "光纤光栅解调仪产品综述.md",
+      "readTime": 12,
+      "excerpt": "光纤光栅解调仪向光栅阵列发出宽带光并解析各光栅布拉格波长，以 1 pm 级分辨率把波长漂移换算为温度与应变，是 FBG 准分布式传感的采集与解算主机。本文以波长-应变与温度交叉敏感、单纤复用容量、峰值检测精度、源漂补偿等 14 个原创算例，给出选型与落地的完整工程方法。"
+    },
+    {
+      "slug": "otdr-tester",
+      "title": "光时域反射仪（OTDR）产品综述：单端测背向散射曲线，读出衰减、熔接损耗、宏弯与断点",
+      "category": "fiber",
+      "date": "2026-11-16",
+      "cover": "images/cover.png",
+      "file": "光时域反射仪产品综述.md",
+      "readTime": 16,
+      "excerpt": "OTDR 向光纤一端注入窄光脉冲，接收沿线返回的瑞利背向散射与菲涅尔反射，绘出功率—距离曲线，一次读出衰减系数、熔接与连接器事件损耗、宏弯与断点位置。本文以时域测距、脉宽盲区、动态范围、折射率误差、双端测试等 14 个原创算例，给出选型、设表与验收的完整工程方法。"
+    },
+    {
+      "slug": "ipc-camera",
+      "title": "网络摄像机（IPC）产品综述：前端完成取像、处理、编码与网络输出，视频监控取像第一环",
+      "category": "video",
+      "date": "2026-11-17",
+      "cover": "images/cover.png",
+      "file": "网络摄像机产品综述.md",
+      "readTime": 16,
+      "excerpt": "网络摄像机在前端把镜头捕获的光经 ISP 处理、压缩编码后输出为网络码流，是整个视频监控系统取像的第一环节。本文以 DORI 识别距离、分辨率贡献、码率与存储、带宽预算、PoE 线损、最低照度、红外夜视等 14 个原创算例，给出选型与落地的完整工程方法。"
+    },
+    {
+      "slug": "video-storage-server",
+      "title": "视频存储服务器产品综述：磁盘阵列承载大规模并发写入与长期留存，以冗余与可运维性撑起视频后端底座",
+      "category": "video",
+      "date": "2026-11-18",
+      "cover": "images/cover.png",
+      "file": "视频存储服务器产品综述.md",
+      "readTime": 20,
+      "excerpt": "视频存储服务器以机架式磁盘阵列和分布式资源池承载大规模、高并发、长期的视频码流写入与检索回放，与嵌入式 NVR 的区别在容量、冗余与可运维性。本文以容量折算、并发写入带宽、纠删码容错、冷热分层、在线扩容等 14 个原创算例，给出选型与落地的完整工程方法。"
+    },
+    {
+      "slug": "body-worn-camera-station",
+      "title": "执法记录仪与采集站产品综述：前端随身防篡改取证，归队自动上传校验充电归档，串起完整证据链",
+      "category": "video",
+      "date": "2026-11-19",
+      "cover": "images/cover.png",
+      "file": "执法记录仪与采集站产品综述.md",
+      "readTime": 19,
+      "excerpt": "执法记录仪在前端采集音视频并防篡改存储，回到采集站集中上传、充电与归档，形成完整证据链。本文以单班容量、续航、并发上传、归档留存与防篡改校验等 14 个原创算例，给出端—站—管选型与落地的完整工程方法。"
+    },
+    {
+      "slug": "elevator-access-control",
+      "title": "电梯楼层控制器产品综述：按权限开放指定楼层按键，把人员活动范围约束到授权区间",
+      "category": "access",
+      "date": "2026-11-20",
+      "cover": "images/cover.png",
+      "file": "电梯楼层控制器产品综述.md",
+      "readTime": 20,
+      "excerpt": "电梯楼层控制器在轿厢 COP 或厅外读凭证，按楼层、时段、群组三级授权开放指定楼层按键，是垂直方向的出入口控制。本文以授权位图容量、刷卡时延、消防强切、断网离线、楼层映射偏移等 14 个原创算例，给出管得住又不挡逃生的完整工程方法。"
+    },
+    {
+      "slug": "kvm-distributed-node",
+      "title": "分布式可视化坐席节点产品综述：把远端主机打包上局域网，实现跨楼层的一人多机与坐席协作",
+      "category": "control",
+      "date": "2026-11-23",
+      "cover": "images/cover.png",
+      "file": "分布式可视化坐席节点产品综述.md",
+      "readTime": 23,
+      "excerpt": "分布式坐席节点把远端主机的视频、音频与键鼠信号编码上局域网，实现跨楼层的一人多机、一机多屏与坐席协作。本文以未压缩裸流带宽、并发链路、组播放大、端到端延时、帧缓冲、色度采样、键鼠回路、P99 确定性、权限矩阵、PoE 预算、国密开销等 14 个原创算例，给出人怎么操控一堆主机的完整工程方法。"
+    },
+    {
+      "slug": "bacnet-controller",
+      "title": "BACnet 楼宇控制器产品综述：遵循国际互操作标准，让不同厂商的空调与机电设备在同一平台对话",
+      "category": "control",
+      "date": "2026-11-24",
+      "cover": "images/cover.png",
+      "file": "BACnet楼宇控制器产品综述.md",
+      "readTime": 24,
+      "excerpt": "BACnet 控制器把不同厂商的空调与机电设备抽象成统一的标准对象与服务，实现跨厂商互操作。本文以实例号编码、AHU 点数、MS/TP 令牌环、COV 流量、优先级仲裁、BBMD 广播、报警抑制、BACnet/SC 安全与 BIBB/PICS 覆盖率等 14 个原创算例，给出不被厂商锁死的楼控工程方法。"
+    },
+    {
+      "slug": "industrial-ethernet-switch",
+      "title": "工业以太网交换机产品综述：宽温、冗余电源与环网自愈，撑起现场机柜里断一处不瘫痪的网络骨干",
+      "category": "network",
+      "date": "2026-11-25",
+      "cover": "images/cover.png",
+      "file": "工业以太网交换机产品综述.md",
+      "readTime": 23,
+      "excerpt": "工业以太网交换机用宽温无风扇硬件、冗余电源与环网协议，在断链时快速自愈。本文以交换容量、包转发率、50ms倒换四段分解、业务恢复陷阱、PoE预算、光链路预算、组播治理、PTP精度与MTBF降额等14个原创算例，给出网络骨干的完整工程方法。"
+    },
+    {
+      "slug": "fiber-transceiver",
+      "title": "光纤收发器产品综述：在电信号与光信号之间做媒介转换，把铜缆的百米限制延伸到数公里光纤距离",
+      "category": "network",
+      "date": "2026-11-26",
+      "cover": "images/cover.png",
+      "file": "光纤收发器产品综述.md",
+      "readTime": 23,
+      "excerpt": "光纤收发器在电口与光口之间做透明媒介转换，把铜缆百米限制延伸到数公里乃至上百公里。本文以链路预算、单模双窗口、熔接损耗、温度漂移、BIDI波长配对、包转发线速、视频复合业务、传播时延与防雷接地等14个原创算例，给出算得通、配得对、验收得清的完整工程方法。"
+    },
+    {
+      "slug": "wireless-bridge",
+      "title": "无线网桥产品综述：以点对点微波链路替代光缆，解决跨路跨河与临时点位难以敷设线缆的接入问题",
+      "category": "network",
+      "date": "2026-11-27",
+      "cover": "images/cover.png",
+      "file": "无线网桥产品综述.md",
+      "readTime": 20,
+      "excerpt": "无线网桥用点对点或点对多点微波链路替代光缆，把没法拉缆的两端接起来。本文以自由空间损耗、链路预算、衰落余量、菲涅尔净空、地球曲率、天线增益与波束宽、指向偏差、极化失配、EIRP法规硬限、速率灵敏度阶梯等14个原创算例，给出算得清、配得对、合规可用的完整工程方法。"
+    },
+    {
+      "slug": "lorawan-gateway",
+      "title": "LoRaWAN物联网关产品综述：把分散电池供电的低功耗终端用LoRa扩频信号汇聚回传，在52号文红线内用最低空中时间接住海量小节点",
+      "category": "iot",
+      "date": "2026-11-30",
+      "cover": "images/cover.png",
+      "file": "LoRaWAN物联网关产品综述.md",
+      "readTime": 22,
+      "excerpt": "LoRaWAN网关把分散终端的LoRa上行经8路并行解调汇聚、再回传网络服务器。本文以自由空间损耗、链路预算、SF阶梯、空中时间、ALOHA容量、网关并发、处理增益、电池寿命、ADR、Class A/B/C、EIRP、宏分集、下行瓶颈与回传供电十四个原创算例，给出合规、算得清、配得对的完整工程方法。"
+    },
+    {
+      "slug": "environment-sensor-terminal",
+      "title": "环境传感器终端产品综述：把温湿度、CO2、PM2.5、甲醛与水浸等环境量测准并送到监控平台，在正确的点位用长期稳定的原理做环境数据入口",
+      "category": "iot",
+      "date": "2026-12-04",
+      "cover": "images/cover.png",
+      "file": "环境传感器终端产品综述.md",
+      "readTime": 22,
+      "excerpt": "环境传感器终端把温湿度、CO2、PM2.5、甲醛、水浸等环境量经调理标定数字化后送监控平台。本文以相对湿度温度敏感性、CO2质量平衡、NDIR朗伯-比尔、零点漂移与ABC、电化学寿命、光散射湿度虚高、机房测点、RS-485轮询、4-20mA分辨率、自热误差、T90告警延迟、存储容量、露点结露判据与PoE供电预算十四个原创算例，给出测准、布对点、常年在线的完整工程方法。"
+    },
+    {
+      "slug": "intrusion-alarm-host",
+      "title": "入侵报警主机产品综述：统一接入探测器防区并完成布撤防、联动与上报，是防盗报警系统的控制中枢",
+      "category": "alarm",
+      "date": "2026-12-07",
+      "cover": "images/cover.png",
+      "file": "入侵报警主机产品综述.md",
+      "readTime": 24,
+      "excerpt": "入侵报警主机统一接入探测器防区信号，完成布撤防、报警判定、防拆故障自检、联动与远程上报。本文以EOL四态判别、退出延时、2秒响应四段预算、总线轮询、24小时防区、备电续航、声压衰减、事件记录、防拆角度、互连验证、胁迫报警、防区划分与无线电池监督十四个原创算例，给出不漏报、误报可控、断线断电都能报的完整工程方法。"
+    },
+    {
+      "slug": "emergency-alarm-column",
+      "title": "紧急报警柱产品综述：一键触发视频联动与双向对讲，把公共区域求助直达监控中心与公安平台",
+      "category": "alarm",
+      "date": "2026-12-08",
+      "cover": "images/cover.png",
+      "file": "紧急报警柱产品综述.md",
+      "readTime": 22,
+      "excerpt": "紧急报警柱把求助按钮、摄像机、对讲机与警号集成在一根杆上。本文以端到端响应预算、SOS触发力与防误触发、EOL四态监督、双链路可用性、布点覆盖、声压衰减、备电续航、录像存储、对讲时延、防雷接地、IP65/IK10、太阳能、平台并发与耐久生命周期十四个原创算例，给出按下去秒级连通、断网断电依然在线的完整工程方法。"
+    },
+    {
+      "slug": "fire-alarm-system",
+      "title": "火灾自动报警系统产品综述：从自动识别、声光警报到消防设备联动，火情下的建筑总调度",
+      "category": "fire",
+      "date": "2026-12-14",
+      "cover": "images/cover.png",
+      "file": "火灾自动报警系统产品综述.md",
+      "readTime": 26,
+      "excerpt": "火灾自动报警系统由探测器、手报、主机与联动模块组成，完成火灾自动识别、声光警报与消防设备联动。本文以探测器数量、安装间距校核、走道布点、回路容量、感温感烟对比、联动时序、声压衰减、备电容量、总线压降、接警响应、原理选型、控制室位置、事件存储与标准换版十四个原创算例，给出设置范围、系统形式、点位容量、联动逻辑与维保闭环的完整工程方法。"
+    },
+    {
+      "slug": "electrical-fire-monitor",
+      "title": "电气火灾监控系统产品综述：在线监测剩余电流、线缆温度与故障电弧，在电弧成灾前把隐患暴露出来",
+      "category": "fire",
+      "date": "2026-12-18",
+      "cover": "images/cover.png",
+      "file": "电气火灾监控系统产品综述.md",
+      "readTime": 28,
+      "excerpt": "电气火灾监控系统由监控设备、剩余电流式、测温式与故障电弧探测器组成，只报警不跳闸，在电弧成灾前预警。本文以报警值整定、首端与下级设置、分布电容漏流、测温阈值、电弧半周期门限、线路分段、串联电弧盲区、限流式 I²t、监测点分界、互感器穿线、独立式点数、总线分段、测温探头数与端到端响应十四个原创算例，给出从设置范围、系统形式到实测整定的完整工程方法。"
+    },
+    {
+      "slug": "fire-door-monitor",
+      "title": "防火门监控器产品综述：实时掌握常开常闭防火门开闭状态，火灾时联动闭门并上报异常",
+      "category": "fire",
+      "date": "2026-12-18",
+      "cover": "images/cover.png",
+      "file": "防火门监控器产品综述.md",
+      "readTime": 28,
+      "excerpt": "防火门监控器由监控器、电磁释放器、门磁开关与电动闭门器组成，实时显示开闭与故障状态，火灾时关闭全部常开门并接收到位反馈。本文以门点数统计、分机配置、通信分段、末端压降、释放器吸力、闭门器力度分级、关门时间窗、故障声压衰减、端到端响应、备电容量、与逻辑误动作率、64点分界、完好率巡检、穿管填充率与双扇门顺序时序十四个原创算例，给出从门型判定、系统形式到验收实测的完整工程方法。"
+    }
+  ]
 }
