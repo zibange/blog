@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-24 08:22:40",
+ "generatedAt": "2026-12-24 12:16:24",
  "site": {
   "title": "硬见 · 智能硬件产品笔记",
   "subtitle": "一套面向工程端的产品拆解笔记：从原理、参数到落地案例",
@@ -493,6 +493,14 @@
    "category": "ai",
    "categoryName": "智能与算力",
    "url": "article.html?slug=video-structuring-server",
+   "chunks": 83
+  },
+  {
+   "slug": "precision-air-conditioner",
+   "title": "机房精密空调产品综述：以恒定温湿度与高显热比为目标，把机房热量稳定搬出去",
+   "category": "power",
+   "categoryName": "供电与环境",
+   "url": "article.html?slug=precision-air-conditioner",
    "chunks": 83
   }
  ],
@@ -38246,6 +38254,836 @@
    "section": "视频结构化分析服务器产品综述 › 九、附录 › 附录 D：关键公式汇总",
    "text": "本文依据现行国家标准与公开解读整理，算例参数为工程基准/演示估算，厂商能力以实测与检验报告为准。涉及具体项目选型与验收时，请以正式标准文本及现场测试为准。",
    "url": "article.html?slug=video-structuring-server"
+  },
+  {
+   "id": 3775,
+   "slug": "precision-air-conditioner",
+   "article": "机房精密空调产品综述：以恒定温湿度与高显热比为目标，把机房热量稳定搬出去",
+   "category": "power",
+   "categoryName": "供电与环境",
+   "section": "机房精密空调产品综述：以恒定温湿度与高显热比为目标，把机房热量稳定搬出去",
+   "text": "概念图：左侧是机柜列与冷通道地板送风口，中间的房间级机房精密空调机组依次完成过滤、表冷、加湿与再热、EC 风机加压，经 500 mm 防静电活动地板静压箱把冷风送入机柜进风侧；循环回风与上回风口回到机组，冷冻水/直膨冷源与加湿补水从下方接入；右侧动环监控平台实时采集温度、露点、压差、水阀开度、漏水与风机状态，红色虚线标出 N+X 冗余与双路冷源切换。示意图。",
+   "url": "article.html?slug=precision-air-conditioner"
+  },
+  {
+   "id": 3776,
+   "slug": "precision-air-conditioner",
+   "article": "机房精密空调产品综述：以恒定温湿度与高显热比为目标，把机房热量稳定搬出去",
+   "category": "power",
+   "categoryName": "供电与环境",
+   "section": "机房精密空调产品综述 › 〇 一句话定位",
+   "text": "机房精密空调（工程上常称「机房空调」「恒温恒湿空调」「机房专用空调」「数据中心空调机组」「CRAC / CRAH」「房间级精密空调」「列间空调」「行间制冷空调」）是 以恒定温湿度与高显热比为目标、全年不间断运行、为服务器与通信设备持续搬运显热的空气调节机组 ：它不供电（UPS 负责）、不测环境（动环传感器负责）、不做楼宇冷源站群控（BAS 负责）、也不做门禁与安防，只回答一个把 99% 以上的电力变成热的 IT 负载「怎么把热量稳定搬出机房、同时不结露、不积尘、不单点失效」的问题。它买的是三件事： 把机柜进风温度锁在规范窗口内 （GB 50174-2017 附录 A：冷通道或机柜进风区 18 27 ℃、露点 5.",
+   "url": "article.html?slug=precision-air-conditioner"
+  },
+  {
+   "id": 3777,
+   "slug": "precision-air-conditioner",
+   "article": "机房精密空调产品综述：以恒定温湿度与高显热比为目标，把机房热量稳定搬出去",
+   "category": "power",
+   "categoryName": "供电与环境",
+   "section": "机房精密空调产品综述 › 〇 一句话定位",
+   "text": "5 15 ℃ 且相对湿度不大于 60%）、 用高显热比与大风量避免局部热点 （GB/T 19413-2024 要求标准回风温度型显热比不低于 0.95、冷风比不大于 5.0 W/(m³/h)）、 按 A/B/C 等级做 N+X 冗余与全年能效兜底 （GB 50174-2017 附录 A 按「每个区域」配冗余，GB/T 19413-2024 引入 AEER / PAEER / EEC 评价全年与部分负荷）。它本质是机房基础设施里的一次 「显热搬运与湿度约束」的工程闭环 ：风量大、温差小、显热占比高、全年不停机，这四个词把它与舒适性空调彻底分开。",
+   "url": "article.html?slug=precision-air-conditioner"
+  },
+  {
+   "id": 3778,
+   "slug": "precision-air-conditioner",
+   "article": "机房精密空调产品综述：以恒定温湿度与高显热比为目标，把机房热量稳定搬出去",
+   "category": "power",
+   "categoryName": "供电与环境",
+   "section": "机房精密空调产品综述 › 〇 一句话定位",
+   "text": "本篇与 power 分类及相邻分类既有文章的明确分工 ：《UPS 不间断电源》主角是 市电的间断与质量 ，管的是供电连续性；《环境传感器终端》只采集温度、露点、压差与水浸， 只测不调 ；《楼宇自控系统（BAS）》管的是整栋楼的冷源、泵组、新风与末端群控，不是机房专用机组本体；《智能照明控制系统》管日常照明节能；《消防应急照明与疏散指示系统》管断电时的保命照明。本篇主角是 机房空调机组本体及其气流组织 ：从 IT 显热负荷反推送风量、从冷风比反推送回风温差、从静压箱有效面积反推地板高度、从冗余等级反推台数、从 AEER 与 PUE 反推全年电费。",
+   "url": "article.html?slug=precision-air-conditioner"
+  },
+  {
+   "id": 3779,
+   "slug": "precision-air-conditioner",
+   "article": "机房精密空调产品综述：以恒定温湿度与高显热比为目标，把机房热量稳定搬出去",
+   "category": "power",
+   "categoryName": "供电与环境",
+   "section": "机房精密空调产品综述 › 〇 一句话定位",
+   "text": "它与 UPS 是同一机房里的两条保底线—— UPS 保「不停电」，精密空调保「不过热」，缺任何一条，另一条的价值都归零 。",
+   "url": "article.html?slug=precision-air-conditioner"
+  },
+  {
+   "id": 3780,
+   "slug": "precision-air-conditioner",
+   "article": "机房精密空调产品综述：以恒定温湿度与高显热比为目标，把机房热量稳定搬出去",
+   "category": "power",
+   "categoryName": "供电与环境",
+   "section": "机房精密空调产品综述 › 〇 一句话定位",
+   "text": "反直觉点一：机房空调 90% 以上时间运行在干工况，铭牌制冷量根本不是选型瓶颈，显热比与冷风比才是。 舒适性空调为兼顾人体除湿，显热比（SHR）通常只有 0.60 0.70，即 30% 40% 的冷量花在凝结水蒸气上；而机房里几乎没有人、没有新风大换气，潜热占比常不足 3%。GB/T 19413-2024 第 5.7.4 / 5.7.5 条把「标准回风温度型显热比 ≥0.95、冷风比 ≤5.0 W/(m³/h)」写成产品门槛，低回风温度型更是 ≥0.90 / ≤4.0。算例 2 会从冷风比反推出一个几乎没人提的结论： 冷风比上限直接给送回风温差划了天花板 （低回温型 Δt ≤ 11.9 ℃，标准回温型 Δt ≤ 14.",
+   "url": "article.html?slug=precision-air-conditioner"
+  },
+  {
+   "id": 3781,
+   "slug": "precision-air-conditioner",
+   "article": "机房精密空调产品综述：以恒定温湿度与高显热比为目标，把机房热量稳定搬出去",
+   "category": "power",
+   "categoryName": "供电与环境",
+   "section": "机房精密空调产品综述 › 〇 一句话定位",
+   "text": "85 ℃），与 GB 50174-2017 第 7.3.1 条「送回风温差 8 15 ℃」相互印证。 拿舒适性空调凑机房冷量，冷量够、风量不够，照样出热点。",
+   "url": "article.html?slug=precision-air-conditioner"
+  },
+  {
+   "id": 3782,
+   "slug": "precision-air-conditioner",
+   "article": "机房精密空调产品综述：以恒定温湿度与高显热比为目标，把机房热量稳定搬出去",
+   "category": "power",
+   "categoryName": "供电与环境",
+   "section": "机房精密空调产品综述 › 〇 一句话定位",
+   "text": "反直觉点二：湿度控制对象不是相对湿度，而是露点；「再热除湿」是机房 PUE 的最大隐形黑洞。 相对湿度随温度跑，露点才直接对应空气含湿量——影响静电积累与粉尘潮解的是含湿量，所以 GB 50174-2017 第 5.1.1 条与附录 A 同时给「露点 5.5 15 ℃」和「RH ≤60%」两个约束，两者要 同时满足 ，而不是老机房习惯的「50%±5%」。更关键的是，为把湿度压住而把全部循环风冷到露点以下再电加热补回，是「先多余除湿再花钱加热」：算例 11 算出一笔 210 kW 的冷/热对冲账，相当于 IT 负荷的 1.75 倍。 控湿的正确姿势是新风单独除湿 + 露点控制 + 抬高冷冻水温度避免过冷，而不是让机组反复过山车。",
+   "url": "article.html?slug=precision-air-conditioner"
+  },
+  {
+   "id": 3783,
+   "slug": "precision-air-conditioner",
+   "article": "机房精密空调产品综述：以恒定温湿度与高显热比为目标，把机房热量稳定搬出去",
+   "category": "power",
+   "categoryName": "供电与环境",
+   "section": "机房精密空调产品综述 › 〇 一句话定位",
+   "text": "反直觉点三：按总冷量配风量一定出热点，地板 500 mm 不是装修偏好而是流体力学底线。 机房风量要按 显热 配，不是按总冷量配。算例 2 显示：一台按总冷量与冷风比 5.0 选出来的舒适型机组，风量比按显热与 11 ℃ 温差算出的需求少 24.4% 。而 GB 50174-2017 第 6.4.4 条规定活动地板兼作静压箱时高度不宜小于 500 mm、仅布线时不宜小于 250 mm；算例 4 把线槽与消防管线占用扣掉后，500 mm 档主送风截面风速 1.33 m/s，250 mm 档直接翻倍到 2.67 m/s、动压损失约 4 倍。 地板高度省下的 250 mm，会用局部热点和风机功耗加倍还回来。",
+   "url": "article.html?slug=precision-air-conditioner"
+  },
+  {
+   "id": 3784,
+   "slug": "precision-air-conditioner",
+   "article": "机房精密空调产品综述：以恒定温湿度与高显热比为目标，把机房热量稳定搬出去",
+   "category": "power",
+   "categoryName": "供电与环境",
+   "section": "机房精密空调产品综述 › 〇 一句话定位",
+   "text": "反直觉点四：产品标准刚换版，旧检测报告会废标；A 级冗余是按「每个区域」算，不是全场凑数。 GB/T 19413-2024《数据中心和通信机房用空气调节机组》于 2024-10-26 发布、 2025-05-01 实施 ，全部代替 GB/T 19413-2010；名称从「计算机和数据处理机房用单元式空气调节机」改为覆盖冷冻水型、复合制冷型的新标题，评价体系从「铭牌制冷量 + EER」升级为「AEER / PAEER / 显热全年能效比 + 冷风比 + EEC + 空气过滤 ≥C4 级 + 绝缘电阻 ≥2 MΩ + 室外部分 ≥IPX4」。泰尔认证中心已要求获证产品在 2026-06-30 前完成换版。",
+   "url": "article.html?slug=precision-air-conditioner"
+  },
+  {
+   "id": 3785,
+   "slug": "precision-air-conditioner",
+   "article": "机房精密空调产品综述：以恒定温湿度与高显热比为目标，把机房热量稳定搬出去",
+   "category": "power",
+   "categoryName": "供电与环境",
+   "section": "机房精密空调产品综述 › 〇 一句话定位",
+   "text": "与此同时，GB 50174-2017 附录 A 对 A 级机房专用空调的要求是「N+X 冗余（X=1 N）， 主机房中每个区域冗余 X 台 」——把全场机组凑够 N+X 却让某个区域零备份，在验收时是不合格的。算例 7 给出 B 级 5 台与 A 级分区 6 台的对比。 ---",
+   "url": "article.html?slug=precision-air-conditioner"
+  },
+  {
+   "id": 3786,
+   "slug": "precision-air-conditioner",
+   "article": "机房精密空调产品综述：以恒定温湿度与高显热比为目标，把机房热量稳定搬出去",
+   "category": "power",
+   "categoryName": "供电与环境",
+   "section": "机房精密空调产品综述 › 一、产品设计方案 › 1.1 一句话拆成四个工程约束",
+   "text": "把「恒定温湿度 + 高显热比」翻译成可验收的四个约束，整台机组的结构就顺理成章： 约束 规范口径 落到机组设计 温度窗口 GB 50174-2017 附录 A：冷通道/机柜进风区 18 27 ℃；温度变化率磁盘 <20 ℃/h、磁带 <5 ℃/h 出风温度控制（7.5.4），压缩机/水阀/EC 风机连续调节，避免启停过冲 湿度双约束 露点 5.5 15 ℃ 且 RH ≤60%，不得结露 表冷除湿 + 电极/电热/湿膜加湿 + 再热段；露点与相对湿度双闭环",
+   "url": "article.html?slug=precision-air-conditioner"
+  },
+  {
+   "id": 3787,
+   "slug": "precision-air-conditioner",
+   "article": "机房精密空调产品综述：以恒定温湿度与高显热比为目标，把机房热量稳定搬出去",
+   "category": "power",
+   "categoryName": "供电与环境",
+   "section": "机房精密空调产品综述 › 一、产品设计方案 › 1.1 一句话拆成四个工程约束",
+   "text": "洁净与正压 ≥0.5 μm 粒子 <1.76×10⁷ 粒/m³（8.7 级）；与走廊 ≥5 Pa、与室外 ≥10 Pa（7.4.4） 初效/中效过滤（GB/T 19413-2024 新增 ≥C4 级）；新风取每人 40 m³/h 与正压风量最大值（7.4.5） 全年可用 A 级 N+X、B 级 N+1、C 级 N；无备份时单台留 15% 20% 余量（7.5.3） N+X 模块化并联、故障自动轮值、双路供电/双冷源、漏水检测与挡水排水（12.1.2）",
+   "url": "article.html?slug=precision-air-conditioner"
+  },
+  {
+   "id": 3788,
+   "slug": "precision-air-conditioner",
+   "article": "机房精密空调产品综述：以恒定温湿度与高显热比为目标，把机房热量稳定搬出去",
+   "category": "power",
+   "categoryName": "供电与环境",
+   "section": "机房精密空调产品综述 › 一、产品设计方案 › 1.2 机组内部五段与三种冷源形态",
+   "text": "一台房间级机房精密空调沿气流方向依次是： 回风段（回风温湿度/露点传感器 + 初/中效过滤）→ 表冷段（冷冻水盘管或直接蒸发盘管，承担显热与必要的除湿）→ 加湿/再热段（加湿罐或湿膜 + 电再热或水再热，独立解耦温湿度）→ 风机段（EC 后倾离心风机，按机外余压选型）→ 送风段（下送风接静压箱或上送风接风道，配机外静压测点） 。压缩机、冷凝器、膨胀阀与视液镜属于冷源侧；冷冻水型机组则把表冷盘管接到机房外冷水机组，自身不含压缩机。 型式（GB/T 19413-2024 第 4.1 条） 冷量来源 适用 关键校核",
+   "url": "article.html?slug=precision-air-conditioner"
+  },
+  {
+   "id": 3789,
+   "slug": "precision-air-conditioner",
+   "article": "机房精密空调产品综述：以恒定温湿度与高显热比为目标，把机房热量稳定搬出去",
+   "category": "power",
+   "categoryName": "供电与环境",
+   "section": "机房精密空调产品综述 › 一、产品设计方案 › 1.2 机组内部五段与三种冷源形态",
+   "text": "压缩机制冷型（风冷 / 水冷 / 蒸发冷却） 机组自带压缩机 + 室外机 中小机房、无冷冻水条件 风冷 EER ≥3.20、AEER ≥4.60（标准回温型）；室外机噪声与距离（算例 14） 冷冻水型（盘管式 / 水冷热管式） 外部冷水机组供 7 21 ℃ / 12 27 ℃ 冷冻水 大型数据中心、A 级双供双回环形管网 EEC 限值：盘管式房间级 23 / 列间 27 / 机柜级 80（标准回温型）；水阻与防结露保温 复合制冷型（自然冷却Ⅰ/Ⅱ、乙二醇干冷器、氟泵双循环、热管复合） 机械制冷 + 室外低温自然冷源自动切换 全年能效与 PUE 敏感场景 自然冷却模式下的 SHR、冷风比、噪声、工作模式自动切换均纳入考核",
+   "url": "article.html?slug=precision-air-conditioner"
+  },
+  {
+   "id": 3790,
+   "slug": "precision-air-conditioner",
+   "article": "机房精密空调产品综述：以恒定温湿度与高显热比为目标，把机房热量稳定搬出去",
+   "category": "power",
+   "categoryName": "供电与环境",
+   "section": "机房精密空调产品综述 › 一、产品设计方案 › 1.2 机组内部五段与三种冷源形态",
+   "text": "另按 回风温度 分「标准回风温度型（名义回风 35 ℃/21 ℃）」与「低回风温度型（24 ℃/17 ℃）」；按 能力调节 分定频与变频。这两个分类直接决定能效档位：标准回温型风冷 EER 3.20 / AEER 4.60，低回温型 2.70 / 4.00（算例 6 给出送风温度决策账）。按 与服务器相对位置 还可分房间级、列间级、机柜级——越靠近热源，送风路径越短、所需机外余压越低，GB/T 19413-2024 给冷冻水型的 EEC 从 23 一路放宽到 80，正是对这一收益的量化承认。",
+   "url": "article.html?slug=precision-air-conditioner"
+  },
+  {
+   "id": 3791,
+   "slug": "precision-air-conditioner",
+   "article": "机房精密空调产品综述：以恒定温湿度与高显热比为目标，把机房热量稳定搬出去",
+   "category": "power",
+   "categoryName": "供电与环境",
+   "section": "机房精密空调产品综述 › 一、产品设计方案 › 1.3 送风与气流组织",
+   "text": "GB 50174-2017 第 7.3.1 / 7.3.2 条给了明确口径：下送上回、上送上回（或侧回）、侧送侧回三种形式； 送回风温差 8 15 ℃，且送风温度必须高于室内空气露点温度 （否则地板下或风口结露）；单台机柜发热量 4 kW 时宜采用活动地板下送风或行间制冷，并宜采取冷热通道隔离；气流组织应采用 CFD 模拟验证。新风系统应设初效+中效两级过滤，末级过滤装置宜设在正压端（7.4.6）。采用冷冻水系统时，与水管连接处须防漏、防结露、保温，风管保温与消声材料应为非燃烧或难燃 B1 级（7.4.2，GB 50462-2024 第 7 章）。",
+   "url": "article.html?slug=precision-air-conditioner"
+  },
+  {
+   "id": 3792,
+   "slug": "precision-air-conditioner",
+   "article": "机房精密空调产品综述：以恒定温湿度与高显热比为目标，把机房热量稳定搬出去",
+   "category": "power",
+   "categoryName": "供电与环境",
+   "section": "机房精密空调产品综述 › 一、产品设计方案 › 1.4 系统架构图",
+   "text": "图 1：机房精密空调系统架构 （热源侧 → 机组五段 → 地板静压箱与冷通道 → 回风闭环，以及动环监控与 N+X 冗余） ---",
+   "url": "article.html?slug=precision-air-conditioner"
+  },
+  {
+   "id": 3793,
+   "slug": "precision-air-conditioner",
+   "article": "机房精密空调产品综述：以恒定温湿度与高显热比为目标，把机房热量稳定搬出去",
+   "category": "power",
+   "categoryName": "供电与环境",
+   "section": "机房精密空调产品综述 › 二、核心参数与选型 › 2.1 关键参数清单（14 项）",
+   "text": "# 参数 标准/工程口径 工程含义与踩坑点 1 冷通道/机柜进风温度 GB 50174-2017 附录 A：18 27 ℃ 测点在冷通道或机柜进风区， 不是回风口、不是房间平均温度 2 露点温度与相对湿度 露点 5.5 15 ℃ 且 RH ≤60% 双约束同时满足；以露点为主控更稳定 3 显热比 SHR GB/T 19413-2024 5.7.4：低回温 ≥0.90 / 标准回温 ≥0.95 舒适性空调 0.6 0.7 直接出局；按显热配风量 4 冷风比 5.7.5：低回温 ≤4.0 / 标准回温 ≤5.0 W/(m³/h) 决定送风量下限与 Δt 上限（算例 2）",
+   "url": "article.html?slug=precision-air-conditioner"
+  },
+  {
+   "id": 3794,
+   "slug": "precision-air-conditioner",
+   "article": "机房精密空调产品综述：以恒定温湿度与高显热比为目标，把机房热量稳定搬出去",
+   "category": "power",
+   "categoryName": "供电与环境",
+   "section": "机房精密空调产品综述 › 二、核心参数与选型 › 2.1 关键参数清单（14 项）",
+   "text": "5 名义制冷量 / 消耗功率 ≥明示值 95% / ≤明示值 110% 铭牌不是选型依据，须查第三方检测报告 6 名义制冷 EER 风冷标准回温 ≥3.20、低回温 ≥2.70；水冷 3.60/3.20 名义工况单点值，不能替代全年电费测算 7 全年能效比 AEER 风冷定容标准回温 ≥4.60、低回温 ≥4.00 新增 PAEER、显热全年能效比；自然冷却价值在此体现 8 冷冻水型 EEC 盘管房间级 23/15，列间 27/23，机柜级 80/60 按「相对服务器位置」分档，越近越高效",
+   "url": "article.html?slug=precision-air-conditioner"
+  },
+  {
+   "id": 3795,
+   "slug": "precision-air-conditioner",
+   "article": "机房精密空调产品综述：以恒定温湿度与高显热比为目标，把机房热量稳定搬出去",
+   "category": "power",
+   "categoryName": "供电与环境",
+   "section": "机房精密空调产品综述 › 二、核心参数与选型 › 2.1 关键参数清单（14 项）",
+   "text": "9 送回风温差与送风温度 GB 50174 7.3.1：8 15 ℃，送风温度 室内露点 与冷风比上限联立后实际窗口约 8 11.9 ℃（低回温型） 10 机外余压 工程基准 50 150 Pa（下送风） 需覆盖静压箱 + 地板风口 + 路径损失；附录 B 统一测点 11 地板高度与有效送风面积 GB 50174 6.4.4：兼作静压箱 ≥500 mm，仅布线 ≥250 mm 按扣除线槽/消防管后的有效面积算风量（7.4.3 条文说明） 12 加湿量 / 再加热量 加湿实测 ≥明示值 95%；再热为明示值 95% 110% 加湿量按新风含湿量差算；再热能耗须单独核算（算例 11）",
+   "url": "article.html?slug=precision-air-conditioner"
+  },
+  {
+   "id": 3796,
+   "slug": "precision-air-conditioner",
+   "article": "机房精密空调产品综述：以恒定温湿度与高显热比为目标，把机房热量稳定搬出去",
+   "category": "power",
+   "categoryName": "供电与环境",
+   "section": "机房精密空调产品综述 › 二、核心参数与选型 › 2.1 关键参数清单（14 项）",
+   "text": "13 过滤、绝缘、防护与噪声 过滤 ≥C4 级；冷态绝缘 ≥2 MΩ；室外 ≥IPX4；噪声按表 15/16 分级且 ≤明示值+3 dB(A) 2024 版新增安全与耐久门槛；总控中心长期工作位 口径提醒 ：GB 50174-2017 中「68 dB(A) 主机房噪声」属于旧版行业习惯， 现行正文未给主机房统一噪声限值 ，只对总控中心长期固定工作位规定 50 kW 为 77 dB(A)；列间级 78/81 dB(A)）本文仅作测算示例， 以标准正式文本为准 。另：GB/T 14715-2017 是《信息技术设备用不间断电源通用规范》，属 UPS 标准， 不是空调标准 ，选型时勿张冠李戴；",
+   "url": "article.html?slug=precision-air-conditioner"
+  },
+  {
+   "id": 3797,
+   "slug": "precision-air-conditioner",
+   "article": "机房精密空调产品综述：以恒定温湿度与高显热比为目标，把机房热量稳定搬出去",
+   "category": "power",
+   "categoryName": "供电与环境",
+   "section": "机房精密空调产品综述 › 二、核心参数与选型 › 2.2 十四个原创工程算例",
+   "text": "统一基准机房：20 面 42U 机柜、每柜 IT 实际功耗 6 kW（合计 120 kW）、机房面积 200 m²、照明 12 W/m²、UPS 损耗率 4%、围护与新风显热合计 8 kW、新风量 400 m³/h、2 名运维人员。空气密度 $\\rho=1.2\\ \\mathrm{kg/m^3}$、定压比热 $c p=1.01\\ \\mathrm{kJ/(kg\\cdot K)}$、水汽化潜热 $h {fg}=2450\\ \\mathrm{kJ/kg}$。以下均为 工程基准/演示估算 ，用于展示推导链而非替代现场实测。",
+   "url": "article.html?slug=precision-air-conditioner"
+  },
+  {
+   "id": 3798,
+   "slug": "precision-air-conditioner",
+   "article": "机房精密空调产品综述：以恒定温湿度与高显热比为目标，把机房热量稳定搬出去",
+   "category": "power",
+   "categoryName": "供电与环境",
+   "section": "机房精密空调产品综述 › 二、核心参数与选型 › 2.2 十四个原创工程算例 › 【原创算例 1】显热负荷拆分与 SHR 反推：机房为什么不是「总冷量」的生意",
+   "text": "按 GB 50174-2017 第 7.2.1 条「电子信息设备和其他设备的散热量应根据设备实际用电量进行计算」，不再用老系数打折： $$ Q s=20\\times6+200\\times0.012+120\\times0.04+8=120+2.4+4.8+8=135.2\\ \\mathrm{kW} $$ 潜热主要来自新风：室内外含湿量差取 $\\Delta w=8\\ \\mathrm{g/kg}=0.008\\ \\mathrm{kg/kg}$， $$ Q {l,\\mathrm{fresh}}=\\frac{400\\times1.2}{3600}\\times0.008\\times2450=2.61\\ \\mathrm{kW} $$",
+   "url": "article.html?slug=precision-air-conditioner"
+  },
+  {
+   "id": 3799,
+   "slug": "precision-air-conditioner",
+   "article": "机房精密空调产品综述：以恒定温湿度与高显热比为目标，把机房热量稳定搬出去",
+   "category": "power",
+   "categoryName": "供电与环境",
+   "section": "机房精密空调产品综述 › 二、核心参数与选型 › 2.2 十四个原创工程算例 › 【原创算例 1】显热负荷拆分与 SHR 反推：机房为什么不是「总冷量」的生意",
+   "text": "加 2 人轻体力劳动潜热约 0.2 kW，总潜热 $Q l\\approx2.81\\ \\mathrm{kW}$，总冷量 $Q t=135.2+2.81=138.01\\ \\mathrm{kW}$，于是 $$ \\mathrm{SHR}=\\frac{Q s}{Q t}=\\frac{135.2}{138.01}=0.980 $$ 结论 ：显热占 98%，与 GB/T 19413-2024 标准回温型 ≥0.95 的门槛自洽。这意味着 用「总冷量 ÷ 3.517」估空调台数只是量级校核，真正决定风量和机外余压的是 135.2 kW 显热 ；任何把潜热当大头的舒适性空调选型逻辑在这里都会系统性偏小。",
+   "url": "article.html?slug=precision-air-conditioner"
+  },
+  {
+   "id": 3800,
+   "slug": "precision-air-conditioner",
+   "article": "机房精密空调产品综述：以恒定温湿度与高显热比为目标，把机房热量稳定搬出去",
+   "category": "power",
+   "categoryName": "供电与环境",
+   "section": "机房精密空调产品综述 › 二、核心参数与选型 › 2.2 十四个原创工程算例 › 【原创算例 2】从冷风比反推送回风温差上限——一条被忽视的联立约束",
+   "text": "送风量按显热与温差 $\\Delta t$ 计算： $$ L=\\frac{3600\\,Q s}{\\rho\\,c p\\,\\Delta t} $$ 而冷风比定义为显热与风量之比，把上式代进去，$\\Delta t$ 与冷风比的关系被直接钉死： $$ \\mathrm{AFR}=\\frac{Q s}{L}=\\frac{\\rho\\,c p\\,\\Delta t}{3600}\\approx0.3367\\,\\Delta t\\ \\mathrm{W/(m^3/h)} $$",
+   "url": "article.html?slug=precision-air-conditioner"
+  },
+  {
+   "id": 3801,
+   "slug": "precision-air-conditioner",
+   "article": "机房精密空调产品综述：以恒定温湿度与高显热比为目标，把机房热量稳定搬出去",
+   "category": "power",
+   "categoryName": "供电与环境",
+   "section": "机房精密空调产品综述 › 二、核心参数与选型 › 2.2 十四个原创工程算例 › 【原创算例 2】从冷风比反推送回风温差上限——一条被忽视的联立约束",
+   "text": "反解 GB/T 19413-2024 第 5.7.5 条的两道门槛： 低回温型 $\\mathrm{AFR}\\le4.0 \\Rightarrow \\Delta t\\le11.88\\ ^\\circ\\mathrm{C}$；标准回温型 $\\mathrm{AFR}\\le5.0 \\Rightarrow \\Delta t\\le14.85\\ ^\\circ\\mathrm{C}$ 。这与 GB 50174-2017 第 7.3.1 条「8 15 ℃」几乎严丝合缝，且解释了为什么标准回温型能贴到 15 ℃ 而低回温型不能。",
+   "url": "article.html?slug=precision-air-conditioner"
+  },
+  {
+   "id": 3802,
+   "slug": "precision-air-conditioner",
+   "article": "机房精密空调产品综述：以恒定温湿度与高显热比为目标，把机房热量稳定搬出去",
+   "category": "power",
+   "categoryName": "供电与环境",
+   "section": "机房精密空调产品综述 › 二、核心参数与选型 › 2.2 十四个原创工程算例 › 【原创算例 2】从冷风比反推送回风温差上限——一条被忽视的联立约束",
+   "text": "取 $\\Delta t=11\\ ^\\circ\\mathrm{C}$，得 $L=\\dfrac{3600\\times135.2}{1.2\\times1.01\\times11}=36\\,508\\ \\mathrm{m^3/h}$，校核冷风比 $135\\,200/36\\,508=3.70\\ \\mathrm{W/(m^3/h)}\\le4.0$，连低回温型门槛也满足。反过来，若按总冷量 138.01 kW 与舒适型机组冷风比上限 5.0 配风，$L=138\\,010/5.0=27\\,603\\ \\mathrm{m^3/h}$， 比显热需求少 24.4% ——这就是「冷量够、照样出热点」的算术根因。",
+   "url": "article.html?slug=precision-air-conditioner"
+  },
+  {
+   "id": 3803,
+   "slug": "precision-air-conditioner",
+   "article": "机房精密空调产品综述：以恒定温湿度与高显热比为目标，把机房热量稳定搬出去",
+   "category": "power",
+   "categoryName": "供电与环境",
+   "section": "机房精密空调产品综述 › 二、核心参数与选型 › 2.2 十四个原创工程算例 › 【原创算例 3】冬季加湿量与加湿电耗账",
+   "text": "北方冬季新风 1000 m³/h、室外含湿量 2 g/kg、机房目标露点对应 8 g/kg，所需加湿量： $$ H m=L {\\mathrm{fresh}}\\,\\rho\\,(w {\\mathrm{in}}-w {\\mathrm{out}})=1000\\times1.2\\times(0.008-0.002)=7.20\\ \\mathrm{kg/h} $$",
+   "url": "article.html?slug=precision-air-conditioner"
+  },
+  {
+   "id": 3804,
+   "slug": "precision-air-conditioner",
+   "article": "机房精密空调产品综述：以恒定温湿度与高显热比为目标，把机房热量稳定搬出去",
+   "category": "power",
+   "categoryName": "供电与环境",
+   "section": "机房精密空调产品综述 › 二、核心参数与选型 › 2.2 十四个原创工程算例 › 【原创算例 3】冬季加湿量与加湿电耗账",
+   "text": "GB/T 19413-2024 要求实测加湿量 ≥明示值 95%，因此机组明示值至少应 ≥7.58 kg/h（按 0.25 kg/h 整数倍取 7.75 或 8.0 kg/h）。电极加湿按 0.75 kW·h/kg 折算，加湿电耗 $7.20\\times0.75=5.40\\ \\mathrm{kW}$，约占 IT 负荷 4.5%。 北方机房冬季 PUE 变差，加湿与再热是主因，不能只盯压缩机。",
+   "url": "article.html?slug=precision-air-conditioner"
+  },
+  {
+   "id": 3805,
+   "slug": "precision-air-conditioner",
+   "article": "机房精密空调产品综述：以恒定温湿度与高显热比为目标，把机房热量稳定搬出去",
+   "category": "power",
+   "categoryName": "供电与环境",
+   "section": "机房精密空调产品综述 › 二、核心参数与选型 › 2.2 十四个原创工程算例 › 【原创算例 4】地板静压箱有效面积与 500 mm 高度的流体力学依据",
+   "text": "机房 200 m²、宽 20 m，地板高 500 mm；线槽桥架占 18%、消防管线占 6%，有效高度系数 0.76。沿主送风方向的有效截面： $$ A {\\mathrm{eff}}=20\\times0.5\\times0.76=7.60\\ \\mathrm{m^2},\\qquad v=\\frac{L/3600}{A {\\mathrm{eff}}}=\\frac{36\\,508/3600}{7.60}=1.33\\ \\mathrm{m/s} $$",
+   "url": "article.html?slug=precision-air-conditioner"
+  },
+  {
+   "id": 3806,
+   "slug": "precision-air-conditioner",
+   "article": "机房精密空调产品综述：以恒定温湿度与高显热比为目标，把机房热量稳定搬出去",
+   "category": "power",
+   "categoryName": "供电与环境",
+   "section": "机房精密空调产品综述 › 二、核心参数与选型 › 2.2 十四个原创工程算例 › 【原创算例 4】地板静压箱有效面积与 500 mm 高度的流体力学依据",
+   "text": "若按「只布线」档 250 mm 铺设，$A {\\mathrm{eff}}=3.80\\ \\mathrm{m^2}$，$v=2.67\\ \\mathrm{m/s}$，按动压 $p d=\\rho v^2/2$ 计算，动压由 1.06 Pa 升到 4.28 Pa（ 约 4 倍 ），叠加地板格栅阻力后各出风口风量分配严重不均。再校核地板出风口：假设带调节阀格栅开孔率 35%，有效出风面积 $200\\times0.76\\times0.35=53.2\\ \\mathrm{m^2}$，面风速仅 0.19 m/s，不会吹感明显。 GB 50174-2017 第 6.4.4 条的 500 mm 是流体力学底线，不是装修余量。",
+   "url": "article.html?slug=precision-air-conditioner"
+  },
+  {
+   "id": 3807,
+   "slug": "precision-air-conditioner",
+   "article": "机房精密空调产品综述：以恒定温湿度与高显热比为目标，把机房热量稳定搬出去",
+   "category": "power",
+   "categoryName": "供电与环境",
+   "section": "机房精密空调产品综述 › 二、核心参数与选型 › 2.2 十四个原创工程算例 › 【原创算例 5】机外余压与 EC 风机变频的年度电费",
+   "text": "下送风机组机外余压取 100 Pa（覆盖静压箱、地板风口调节阀与路径损失），空气功率： $$ P {\\mathrm{air}}=\\frac{L\\,\\Delta p}{3600}=\\frac{36\\,508\\times100}{3600}=1014\\ \\mathrm{W} $$",
+   "url": "article.html?slug=precision-air-conditioner"
+  },
+  {
+   "id": 3808,
+   "slug": "precision-air-conditioner",
+   "article": "机房精密空调产品综述：以恒定温湿度与高显热比为目标，把机房热量稳定搬出去",
+   "category": "power",
+   "categoryName": "供电与环境",
+   "section": "机房精密空调产品综述 › 二、核心参数与选型 › 2.2 十四个原创工程算例 › 【原创算例 5】机外余压与 EC 风机变频的年度电费",
+   "text": "风机总效率 0.55，轴功率 $P {\\mathrm{shaft}}=1014/0.55=1.84\\ \\mathrm{kW}$。4 台机、全年 8760 h、平均风量比 70%，按风机相似律 $P\\propto n^3$：定频机全年 $4\\times1.844\\times8760=64.6\\ \\mathrm{MWh}$；EC 变频机若 30% 时间满载、70% 时间在 70% 风量（功率系数 $0.7^3=0.343$），全年 $4\\times1.844\\times(0.30+0.70\\times0.343)\\times8760=37.0\\ \\mathrm{MWh}$， 年省 27.6 MWh，按 0.8 元/kWh 约 2.",
+   "url": "article.html?slug=precision-air-conditioner"
+  },
+  {
+   "id": 3809,
+   "slug": "precision-air-conditioner",
+   "article": "机房精密空调产品综述：以恒定温湿度与高显热比为目标，把机房热量稳定搬出去",
+   "category": "power",
+   "categoryName": "供电与环境",
+   "section": "机房精密空调产品综述 › 二、核心参数与选型 › 2.2 十四个原创工程算例 › 【原创算例 6】把送风温度从 18 ℃ 提到 24 ℃，白拿 15%~18% 能效",
+   "text": "GB 50174-2017 附录 A 冷通道窗口是 18 27 ℃。如果按 18 ℃ 送风、$\\Delta t=11\\ ^\\circ\\mathrm{C}$，回风 29 ℃，机组应按 低回风温度型 （名义 24 ℃/17 ℃）选型；若把送风温度提到 24 ℃、$\\Delta t=11\\ ^\\circ\\mathrm{C}$，回风 35 ℃，正好落入 标准回风温度型 （名义 35 ℃/21 ℃）工况。按 GB/T 19413-2024 表 9、表 12，风冷标准回温型 vs 低回温型：EER 3.20 vs 2.70（ 高 18.5% ），AEER 4.60 vs 4.00（ 高 15.0% ）。",
+   "url": "article.html?slug=precision-air-conditioner"
+  },
+  {
+   "id": 3810,
+   "slug": "precision-air-conditioner",
+   "article": "机房精密空调产品综述：以恒定温湿度与高显热比为目标，把机房热量稳定搬出去",
+   "category": "power",
+   "categoryName": "供电与环境",
+   "section": "机房精密空调产品综述 › 二、核心参数与选型 › 2.2 十四个原创工程算例 › 【原创算例 6】把送风温度从 18 ℃ 提到 24 ℃，白拿 15%~18% 能效",
+   "text": " 在规范允许窗口内抬高送风温度，是唯一不增加投资就换来的能效红利 ——前提是做了冷热通道隔离与 CFD 验证，确保最热机柜进风不超 27 ℃。",
+   "url": "article.html?slug=precision-air-conditioner"
+  },
+  {
+   "id": 3811,
+   "slug": "precision-air-conditioner",
+   "article": "机房精密空调产品综述：以恒定温湿度与高显热比为目标，把机房热量稳定搬出去",
+   "category": "power",
+   "categoryName": "供电与环境",
+   "section": "机房精密空调产品综述 › 二、核心参数与选型 › 2.2 十四个原创工程算例 › 【原创算例 7】N+X 冗余与 15%~20% 余量：为什么 A 级比 B 级多两台",
+   "text": "单台 50 kW 名义制冷量、按 SHR 0.95 折算有效显热 $C=50\\times0.95=47.5\\ \\mathrm{kW}$。 无备份（C 级基准，7.5.3） ：需 $Q s\\times1.20=135.2\\times1.2=162.2\\ \\mathrm{kW}$，配 4 台得 190 kW，满足 15% 20% 余量。 B 级 N+1（附录 A：每个区域冗备 1 台） ：按允许 80% 负载率反推 $N=\\lceil135.2/(0.8\\times47.5)\\rceil=\\lceil3.56\\rceil=4$，配 5 台 。",
+   "url": "article.html?slug=precision-air-conditioner"
+  },
+  {
+   "id": 3812,
+   "slug": "precision-air-conditioner",
+   "article": "机房精密空调产品综述：以恒定温湿度与高显热比为目标，把机房热量稳定搬出去",
+   "category": "power",
+   "categoryName": "供电与环境",
+   "section": "机房精密空调产品综述 › 二、核心参数与选型 › 2.2 十四个原创工程算例 › 【原创算例 7】N+X 冗余与 15%~20% 余量：为什么 A 级比 B 级多两台",
+   "text": "A 级 N+X（每区冗余 X 台） ：把主机房分成 2 个区域，每区显热 67.6 kW，每区 $N=\\lceil67.6/(0.8\\times47.5)\\rceil=2$、取 $X=1$，每区 3 台，全场 6 台 。",
+   "url": "article.html?slug=precision-air-conditioner"
+  },
+  {
+   "id": 3813,
+   "slug": "precision-air-conditioner",
+   "article": "机房精密空调产品综述：以恒定温湿度与高显热比为目标，把机房热量稳定搬出去",
+   "category": "power",
+   "categoryName": "供电与环境",
+   "section": "机房精密空调产品综述 › 二、核心参数与选型 › 2.2 十四个原创工程算例 › 【原创算例 7】N+X 冗余与 15%~20% 余量：为什么 A 级比 B 级多两台",
+   "text": "B 级单台故障后剩 4 台提供 $4\\times47.5=190\\ \\mathrm{kW}$，对 135.2 kW 仍有 40.5% 余量 ；A 级单区故障后剩 2 台提供 95 kW，对 67.6 kW 余量同样是 40.5%。 关键点在「每区」二字 ：全场凑够 N+1 却把某区域做成零备份，不满足附录 A。 别忘记 A 级末端冷冻水泵、空调末端风机与控制系统须由 UPS 供电，且采用冷冻水系统时宜设蓄冷，蓄冷时间不小于 UPS 供电时间。",
+   "url": "article.html?slug=precision-air-conditioner"
+  },
+  {
+   "id": 3814,
+   "slug": "precision-air-conditioner",
+   "article": "机房精密空调产品综述：以恒定温湿度与高显热比为目标，把机房热量稳定搬出去",
+   "category": "power",
+   "categoryName": "供电与环境",
+   "section": "机房精密空调产品综述 › 二、核心参数与选型 › 2.2 十四个原创工程算例 › 【原创算例 8】冷冻水供回水温差、流量与高温冷冻水收益",
+   "text": "GB 50174-2017 附录 A 推荐冷冻水供/回水 7 21 ℃ / 12 27 ℃。按 7/12 ℃（$\\Delta T=5\\ \\mathrm{K}$），水流量： $$ G=\\frac{Q s}{c {p,w}\\,\\rho w\\,\\Delta T}=\\frac{135.2}{4.186\\times1000\\times5/3600}=23.25\\ \\mathrm{m^3/h} $$",
+   "url": "article.html?slug=precision-air-conditioner"
+  },
+  {
+   "id": 3815,
+   "slug": "precision-air-conditioner",
+   "article": "机房精密空调产品综述：以恒定温湿度与高显热比为目标，把机房热量稳定搬出去",
+   "category": "power",
+   "categoryName": "供电与环境",
+   "section": "机房精密空调产品综述 › 二、核心参数与选型 › 2.2 十四个原创工程算例 › 【原创算例 8】冷冻水供回水温差、流量与高温冷冻水收益",
+   "text": "若按高温侧 21/27 ℃（$\\Delta T=6\\ \\mathrm{K}$），$G=19.38\\ \\mathrm{m^3/h}$，输配流量降 16.6%，变频泵功耗近似同比例下降；同时冷水机组蒸发温度抬高，按工程经验每提高 1 ℃ 供水温度 COP 约提升 2% 3%（ 演示估算，视机型与企业工况而定 ）。需注意高温冷冻水对末端盘管面积与除湿能力提出更高要求，须与算例 11 联立校核，不能只顾冷机 COP。",
+   "url": "article.html?slug=precision-air-conditioner"
+  },
+  {
+   "id": 3816,
+   "slug": "precision-air-conditioner",
+   "article": "机房精密空调产品综述：以恒定温湿度与高显热比为目标，把机房热量稳定搬出去",
+   "category": "power",
+   "categoryName": "供电与环境",
+   "section": "机房精密空调产品综述 › 二、核心参数与选型 › 2.2 十四个原创工程算例 › 【原创算例 9】为什么冷冻水型改用 EEC 而不用 EER",
+   "text": "算例 5 算出单台风机轴功率 1.84 kW；而同等 135.2 kW 显热若用风冷标准回温型（EER 3.20），整机耗电 $135.2/3.20=42.3\\ \\mathrm{kW}$，风机仅占 4.4% ——压缩机是绝对大头。冷冻水型机组没有压缩机，自身耗电几乎只剩风机、加湿与再热，所以 GB/T 19413-2024 第 5.7.3 条改用「能效系数 EEC」考核，不再套 EER。EEC 随位置由房间级 23 → 列间 27 → 机柜级 80 跳升，本质是 送风路径越短、所需机外余压越低、风机占整机能耗的比例越小 。 所以评估冷冻水末端时，「离服务器多近」比「铭牌冷量多大」更能决定全年电费。",
+   "url": "article.html?slug=precision-air-conditioner"
+  },
+  {
+   "id": 3817,
+   "slug": "precision-air-conditioner",
+   "article": "机房精密空调产品综述：以恒定温湿度与高显热比为目标，把机房热量稳定搬出去",
+   "category": "power",
+   "categoryName": "供电与环境",
+   "section": "机房精密空调产品综述 › 二、核心参数与选型 › 2.2 十四个原创工程算例 › 【原创算例 10】自然冷却小时数与 AEER 的真实含义",
+   "text": "以北方某气象年作演示估算：假设全年 30% 小时室外冷源温度足够进入自然冷却模式、该模式能耗为机械制冷的 15%，则全年制冷能耗相对「全机械制冷基准」为 $$ E {\\mathrm{ratio}}=0.70\\times1+0.30\\times0.15=0.745,\\qquad E {\\mathrm{save}}=1-E {\\mathrm{ratio}}=25.5\\% $$",
+   "url": "article.html?slug=precision-air-conditioner"
+  },
+  {
+   "id": 3818,
+   "slug": "precision-air-conditioner",
+   "article": "机房精密空调产品综述：以恒定温湿度与高显热比为目标，把机房热量稳定搬出去",
+   "category": "power",
+   "categoryName": "供电与环境",
+   "section": "机房精密空调产品综述 › 二、核心参数与选型 › 2.2 十四个原创工程算例 › 【原创算例 10】自然冷却小时数与 AEER 的真实含义",
+   "text": "即相对全机械制冷基准节能 25.5%。GB/T 19413-2024 给风冷定容标准回温型规定 AEER ≥4.60、EER ≥3.20，两者相差 43.75%，正是「全年部分负荷 + 自然冷却」相对「名义单点工况」的收益空间。 采购时若只拿 EER 3.20 折算全年电费，会系统性高估 20% 以上；AEER / PAEER 才是年度预算的正确口径。 选用复合制冷型机组前，应按当地逐时气象数据核算自然冷却小时数，不能照搬厂家样本。",
+   "url": "article.html?slug=precision-air-conditioner"
+  },
+  {
+   "id": 3819,
+   "slug": "precision-air-conditioner",
+   "article": "机房精密空调产品综述：以恒定温湿度与高显热比为目标，把机房热量稳定搬出去",
+   "category": "power",
+   "categoryName": "供电与环境",
+   "section": "机房精密空调产品综述 › 二、核心参数与选型 › 2.2 十四个原创工程算例 › 【原创算例 11】「再热除湿」的 210 kW 冷/热对冲账",
+   "text": "假设相对湿度控制失当，把全部循环风从露点 12 ℃（含湿量约 8.8 g/kg）冷到 8 ℃（约 6.7 g/kg）除湿，再电加热回 20 ℃。每千克干空气的额外代价： $$ e=w\\,\\Delta w\\cdot h {fg}+c p\\,\\Delta T=0.0021\\times2450+1.01\\times12=5.15+12.12=17.27\\ \\mathrm{kJ/kg} $$",
+   "url": "article.html?slug=precision-air-conditioner"
+  },
+  {
+   "id": 3820,
+   "slug": "precision-air-conditioner",
+   "article": "机房精密空调产品综述：以恒定温湿度与高显热比为目标，把机房热量稳定搬出去",
+   "category": "power",
+   "categoryName": "供电与环境",
+   "section": "机房精密空调产品综述 › 二、核心参数与选型 › 2.2 十四个原创工程算例 › 【原创算例 11】「再热除湿」的 210 kW 冷/热对冲账",
+   "text": "循环风质量流量 $\\dot m=L\\rho/3600=36\\,508\\times1.2/3600=12.17\\ \\mathrm{kg/s}$，对冲功率 $P=17.27\\times12.17=210.1\\ \\mathrm{kW}$， 相当于 IT 负荷 120 kW 的 175.1% 。其中 12.12 kJ/kg 是纯粹的「先冷后热」浪费。 结论写进设计说明：主机房严禁以全循环风深度除湿 + 电再热作为常规湿度控制手段；应改为新风单独除湿、按露点控制、抬高冷冻水供水温度，并把加湿器纳入漏水监测。",
+   "url": "article.html?slug=precision-air-conditioner"
+  },
+  {
+   "id": 3821,
+   "slug": "precision-air-conditioner",
+   "article": "机房精密空调产品综述：以恒定温湿度与高显热比为目标，把机房热量稳定搬出去",
+   "category": "power",
+   "categoryName": "供电与环境",
+   "section": "机房精密空调产品综述 › 二、核心参数与选型 › 2.2 十四个原创工程算例 › 【原创算例 12】PUE 账：选对机组与选错机组的年电费差",
+   "text": "按 GB 50174-2017 第 2.1.34 条 $\\mathrm{PUE}=E {\\mathrm{total}}/E {\\mathrm{IT}}$，IT 120 kW，UPS 损耗 4.8 kW、照明 2.4 kW、配电及其他 2 kW。 选 GB/T 19413-2024 合规机组，按 AEER 4.60 估算全年平均空调耗电 $135.2/4.60=29.4\\ \\mathrm{kW}$：$\\mathrm{PUE}=(120+29.4+4.8+2.4+2)/120=1.322$。",
+   "url": "article.html?slug=precision-air-conditioner"
+  },
+  {
+   "id": 3822,
+   "slug": "precision-air-conditioner",
+   "article": "机房精密空调产品综述：以恒定温湿度与高显热比为目标，把机房热量稳定搬出去",
+   "category": "power",
+   "categoryName": "供电与环境",
+   "section": "机房精密空调产品综述 › 二、核心参数与选型 › 2.2 十四个原创工程算例 › 【原创算例 12】PUE 账：选对机组与选错机组的年电费差",
+   "text": "选旧能效机组（按 EER 2.8 且无自然冷却）：$135.2/2.8=48.3\\ \\mathrm{kW}$：$\\mathrm{PUE}=(120+48.3+9.2)/120=1.479$。 两者差 0.157，年电费差 $(48.3-29.4)\\times8760\\times0.8/10^4\\approx13.2$ 万元（按 0.8 元/kWh 计）。 设备初投资差价通常一两年内即可由电费收回，这正是 GB/T 19413-2024 提高 AEER 门槛的经济学基础。",
+   "url": "article.html?slug=precision-air-conditioner"
+  },
+  {
+   "id": 3823,
+   "slug": "precision-air-conditioner",
+   "article": "机房精密空调产品综述：以恒定温湿度与高显热比为目标，把机房热量稳定搬出去",
+   "category": "power",
+   "categoryName": "供电与环境",
+   "section": "机房精密空调产品综述 › 二、核心参数与选型 › 2.2 十四个原创工程算例 › 【原创算例 13】正压与新风量：1.2% 的风量扛着 5.6% 的负荷",
+   "text": "按 GB 50174-2017 第 7.4.4 / 7.4.5 条，主机房对走廊 ≥5 Pa、对室外 ≥10 Pa，新风量取「每人 40 m³/h」与「维持正压所需风量」的最大值。2 人仅 80 m³/h；按 2 樘门、总门缝周长 10 m、等效缝隙 0.005 m（缝隙面积 $A g=0.05\\ \\mathrm{m^2}$）、流量系数 $C d=0.6$ 估算室外压差 10 Pa 下的渗透风量： $$ Q {\\mathrm{inf}}=C d\\,A g\\sqrt{\\frac{2\\Delta p}{\\rho}}\\times3600",
+   "url": "article.html?slug=precision-air-conditioner"
+  },
+  {
+   "id": 3824,
+   "slug": "precision-air-conditioner",
+   "article": "机房精密空调产品综述：以恒定温湿度与高显热比为目标，把机房热量稳定搬出去",
+   "category": "power",
+   "categoryName": "供电与环境",
+   "section": "机房精密空调产品综述 › 二、核心参数与选型 › 2.2 十四个原创工程算例 › 【原创算例 13】正压与新风量：1.2% 的风量扛着 5.6% 的负荷",
+   "text": "=0.6\\times0.05\\times\\sqrt{\\frac{2\\times10}{1.2}}\\times3600\\approx441\\ \\mathrm{m^3/h} $$ 故新风取 $\\max(80,441)=441\\ \\mathrm{m^3/h}$，占送风量 36 508 m³/h 的 1.2% ；但算例 1 中新风带来的冷/热/加湿负荷约 7.8 kW（含显热与潜热），占总冷量 138.01 kW 的 5.6% 。 新风风量小、单位负荷高，既不能按 1.2% 直接忽略，也不能盲目加大——过高的正压会让开门费力、门缝泄漏反而上升。",
+   "url": "article.html?slug=precision-air-conditioner"
+  },
+  {
+   "id": 3825,
+   "slug": "precision-air-conditioner",
+   "article": "机房精密空调产品综述：以恒定温湿度与高显热比为目标，把机房热量稳定搬出去",
+   "category": "power",
+   "categoryName": "供电与环境",
+   "section": "机房精密空调产品综述 › 二、核心参数与选型 › 2.2 十四个原创工程算例 › 【原创算例 14】噪声叠加与总控中心 60 dB(A) 红线",
+   "text": "按 GB 50174-2017 第 5.2.1 条，总控中心长期固定工作位噪声 <60 dB(A)。以第三方解读给出的房间级 ≤50 kW 机组 74 dB(A) 作演示估算（ 以标准正式文本为准 ），点声源距离衰减取 $20\\lg(r/r 0)$：距工作位 8 m 时单台 $74-20\\lg8=55.9\\ \\mathrm{dB(A)}$，两台同距运行叠加 $+3\\ \\mathrm{dB}$ 得 58.9 dB(A)，仍达标但已逼近红线；若机组摆在 3 m 外，两台叠加 $74-20\\lg3+3=67.5\\ \\mathrm{dB(A)}$， 超标 7.5 dB 。室外机噪声、频率叠加与建筑反射还会更糟。",
+   "url": "article.html?slug=precision-air-conditioner"
+  },
+  {
+   "id": 3826,
+   "slug": "precision-air-conditioner",
+   "article": "机房精密空调产品综述：以恒定温湿度与高显热比为目标，把机房热量稳定搬出去",
+   "category": "power",
+   "categoryName": "供电与环境",
+   "section": "机房精密空调产品综述 › 二、核心参数与选型 › 2.2 十四个原创工程算例 › 【原创算例 14】噪声叠加与总控中心 60 dB(A) 红线",
+   "text": "机房空调与总控中心的间距必须按 N 台同时运行的叠加声压级校核，而不是按单台铭牌值。 ---",
+   "url": "article.html?slug=precision-air-conditioner"
+  },
+  {
+   "id": 3827,
+   "slug": "precision-air-conditioner",
+   "article": "机房精密空调产品综述：以恒定温湿度与高显热比为目标，把机房热量稳定搬出去",
+   "category": "power",
+   "categoryName": "供电与环境",
+   "section": "机房精密空调产品综述 › 三、核心技术原理 › 3.1 显热搬运：为什么大风量、小温差是物理必然",
+   "text": "服务器电能几乎 100% 转成热，且几乎没有可变潜热，因此机房空调面对的是一个「显热密度极高、湿负荷极低」的换热器工况。传热方程 $Q s=L\\rho c p\\Delta t/3600$ 里，若想减小风量 $L$ 就只能拉大 $\\Delta t$，但 $\\Delta t$ 上沿被冷风比与 GB 50174 的 15 ℃ 同时卡住（算例 2），下沿又受风机能耗与送风感制约，于是工程窗口收敛到 8 12 ℃。在这个窗口内，单位显热需要的风量约 $3.0\\sim3.5\\ \\mathrm{m^3/(h\\cdot W)}$，是舒适性空调的 1.5 2 倍。 大风量不是浪费，而是低温差搬运高显热的必然结果。",
+   "url": "article.html?slug=precision-air-conditioner"
+  },
+  {
+   "id": 3828,
+   "slug": "precision-air-conditioner",
+   "article": "机房精密空调产品综述：以恒定温湿度与高显热比为目标，把机房热量稳定搬出去",
+   "category": "power",
+   "categoryName": "供电与环境",
+   "section": "机房精密空调产品综述 › 三、核心技术原理 › 3.2 温湿度解耦：表冷、加湿、再热三段各管什么",
+   "text": "温度的调节手段是表冷量（冷冻水阀开度或压缩机负荷），湿度的调节手段是 空气含湿量 ，两者耦合在表冷盘管的「析湿」上：当盘管表面温度低于空气露点，就会同时降温与除湿。若只用表冷控温，冬季或低负荷时极易过冷除湿，导致湿度掉出露点 5.5 ℃ 下限 → 必须加湿或再热补回（算例 11 的 210 kW 教训）。因此精密空调把加湿段与再热段做成独立执行器，控制上以 出风温度为主回路、露点为副回路 ，并引入前馈（新风含湿量、IT 负荷变化）避免超调。GB 50174-2017 第 7.5.4 条明确「机房专用空调、行间制冷空调宜采用出风温度控制」，正是为了让被控量贴近机柜进风而非回风平均值。",
+   "url": "article.html?slug=precision-air-conditioner"
+  },
+  {
+   "id": 3829,
+   "slug": "precision-air-conditioner",
+   "article": "机房精密空调产品综述：以恒定温湿度与高显热比为目标，把机房热量稳定搬出去",
+   "category": "power",
+   "categoryName": "供电与环境",
+   "section": "机房精密空调产品综述 › 三、核心技术原理 › 3.3 自然冷却与全年能效模型",
+   "text": "当室外干球/湿球温度足够低，可通过板换、乙二醇干冷器、间接蒸发冷却、氟泵双循环或回路热管把机房热量直接排到室外，压缩包机运行时间。GB/T 19413-2024 把这类机型归入「复合制冷型」，新增自然冷却Ⅰ/Ⅱ模式，并要求在自然冷却Ⅱ模式下同样考核 SHR、冷风比与噪声；同时新增 PAEER（部分负荷全年能效比）和显热全年能效比，把「一年里大部分时间不满负荷」这个真实工况纳入评价。对应到 GB 50174-2017 第 7.4.10 条：应充分利用自然冷源，大型数据中心宜水冷冷水机组，风冷冷水应设自然冷却，且应分别计算自然冷却与余热回收的经济效益并取优者。",
+   "url": "article.html?slug=precision-air-conditioner"
+  },
+  {
+   "id": 3830,
+   "slug": "precision-air-conditioner",
+   "article": "机房精密空调产品综述：以恒定温湿度与高显热比为目标，把机房热量稳定搬出去",
+   "category": "power",
+   "categoryName": "供电与环境",
+   "section": "机房精密空调产品综述 › 三、核心技术原理 › 3.4 显热比—冷风比—温差三角与冗余边界",
+   "text": "图 2：冷风比决定的温差天花板与 B 级 / A 级冗余对照 把算例 2 与算例 7 的结论并排看，选型其实只有两个硬三角：左侧是 热工三角 ——显热负荷 $Q s$、允许温差 $\\Delta t$、冷风比门槛 $\\mathrm{AFR}$ 三者互相锁定，定下任意两个，第三个没有自由空间；右侧是 可用率三角 ——等级（A/B/C）、每区冗余台数、单台有效显热共同决定总台数，且冗余必须按「每个区域」分别核算。任何跳过这两张账直接抄「多少 kW 配几台」的做法，都会在系统集成阶段暴露为热点或验收不通过。 ---",
+   "url": "article.html?slug=precision-air-conditioner"
+  },
+  {
+   "id": 3831,
+   "slug": "precision-air-conditioner",
+   "article": "机房精密空调产品综述：以恒定温湿度与高显热比为目标，把机房热量稳定搬出去",
+   "category": "power",
+   "categoryName": "供电与环境",
+   "section": "机房精密空调产品综述 › 四、产品功能与差异化 › 4.1 功能清单（工程验收视角）",
+   "text": "功能域 必备能力 依据 制冷与调节 出风温度控制、变频/能量调节、名义工况制冷量 ≥明示值 95%、消耗功率 ≤明示值 110% GB 50174 7.5.4；GB/T 19413-2024 5.7 湿度控制 加湿量 ≥明示值 95%、再加热量在明示值 95% 110%；露点与 RH 双约束；加湿器挡水与排水 GB/T 19413-2024 5.7；GB 50174 12.1.2 空气洁净与正压 过滤性能 ≥C4 级、初/中效配置、正压 5 Pa / 10 Pa、新风两级过滤 GB/T 19413-2024；GB 50174 5.1.2、7.4.4 7.4.6",
+   "url": "article.html?slug=precision-air-conditioner"
+  },
+  {
+   "id": 3832,
+   "slug": "precision-air-conditioner",
+   "article": "机房精密空调产品综述：以恒定温湿度与高显热比为目标，把机房热量稳定搬出去",
+   "category": "power",
+   "categoryName": "供电与环境",
+   "section": "机房精密空调产品综述 › 四、产品功能与差异化 › 4.1 功能清单（工程验收视角）",
+   "text": "安全与耐久 冷态绝缘 ≥2 MΩ、泄漏电流限值、室外部分 ≥IPX4、凝露无滴水、工作模式自动切换 GB/T 19413-2024 新增项 监控与通信 通信接口接入动环；状态参数 + 报警参数全量上传；漏水感应器与强制排水状态监测 GB 50174 7.5.4、附录 A 冗余与切换 A 级每区 N+X、B 级 N+1；末端风机/水泵/控制由 UPS 供电；A 级冷冻水环形或双供双回管网 GB 50174 附录 A、7.4.1",
+   "url": "article.html?slug=precision-air-conditioner"
+  },
+  {
+   "id": 3833,
+   "slug": "precision-air-conditioner",
+   "article": "机房精密空调产品综述：以恒定温湿度与高显热比为目标，把机房热量稳定搬出去",
+   "category": "power",
+   "categoryName": "供电与环境",
+   "section": "机房精密空调产品综述 › 四、产品功能与差异化 › 4.2 与相邻产品的分工对照",
+   "text": "产品 管什么 不管什么 与精密空调的关系 UPS 不间断电源 市电中断/波动时的供电连续性 不搬运热量（自身损耗还要空调带走） 与空调同为机房双保底；UPS 电池室另需 20 30 ℃ 降温（GB 50174 附录 A） 环境传感器终端 温度、露点、压差、漏水采集上报 只测不调 给空调提供冷通道测点与闭环反馈 楼宇自控系统 BAS 冷源站、冷却塔、泵组与楼宇末端群控 不做机房高显热比专用机组 冷冻水型机房空调的上游冷源由 BAS/冷站供给 智能照明控制系统 日常照明节能与调光 不承担机房温控 照明功率计入机房显热（算例 1）",
+   "url": "article.html?slug=precision-air-conditioner"
+  },
+  {
+   "id": 3834,
+   "slug": "precision-air-conditioner",
+   "article": "机房精密空调产品综述：以恒定温湿度与高显热比为目标，把机房热量稳定搬出去",
+   "category": "power",
+   "categoryName": "供电与环境",
+   "section": "机房精密空调产品综述 › 四、产品功能与差异化 › 4.2 与相邻产品的分工对照",
+   "text": "消防应急照明与疏散指示 断电时疏散照明与方向指示 不承担 IT 散热 与机房空调配电同属应急保障体系，互不替代",
+   "url": "article.html?slug=precision-air-conditioner"
+  },
+  {
+   "id": 3835,
+   "slug": "precision-air-conditioner",
+   "article": "机房精密空调产品综述：以恒定温湿度与高显热比为目标，把机房热量稳定搬出去",
+   "category": "power",
+   "categoryName": "供电与环境",
+   "section": "机房精密空调产品综述 › 四、产品功能与差异化 › 4.3 选型红线（六条）",
+   "text": "要 GB/T 19413-2024 检测报告 ，不要只收 2010 版报告；重点核对 SHR、冷风比、AEER/PAEER、EEC、过滤等级、绝缘与 IPX4。 按显热配风量 ，用冷风比上限反核 $\\Delta t$，再校核地板静压箱有效面积与机外余压（算例 2、4、5）。 温度测点在冷通道/机柜进风区 ，湿度以露点为主控、RH ≤60% 为副约束（算例 11）。 冗余按「每个区域」分别算 ，A 级别拿全场合计数糊弄；末端风机、水泵与控制系统接 UPS（算例 7）。 施工验收按 GB 50462-2024 ：水管接口防漏防结露保温，风管按压力分级做漏风检测，综合测试含温湿度、粒子浓度、噪声与设计负荷测试（第 7、14 章）。",
+   "url": "article.html?slug=precision-air-conditioner"
+  },
+  {
+   "id": 3836,
+   "slug": "precision-air-conditioner",
+   "article": "机房精密空调产品综述：以恒定温湿度与高显热比为目标，把机房热量稳定搬出去",
+   "category": "power",
+   "categoryName": "供电与环境",
+   "section": "机房精密空调产品综述 › 四、产品功能与差异化 › 4.3 选型红线（六条）",
+   "text": "噪声按 N 台叠加校核总控中心 <60 dB(A) ，机房空调不宜贴着长期工作位摆放（算例 14）。 ---",
+   "url": "article.html?slug=precision-air-conditioner"
+  },
+  {
+   "id": 3837,
+   "slug": "precision-air-conditioner",
+   "article": "机房精密空调产品综述：以恒定温湿度与高显热比为目标，把机房热量稳定搬出去",
+   "category": "power",
+   "categoryName": "供电与环境",
+   "section": "机房精密空调产品综述 › 五、应用场景",
+   "text": "图 3：五类典型场景的「痛点 → 配置 → 价值」共用骨架 场景 核心痛点 配置要点 交付价值 企业自建机房（C/B 级，20 80 kW） 舒适空调凑冷量、热点与冷凝水 风冷标准回温型房间级机组 + 冷热通道隔离 + 500 mm 静压箱 消除局部热点，制冷能效从 EER 2.8 级升至 3.20 以上 运营商/金融 A 级主机房 单点故障不可接受、全年不停机 分区 N+X 冷冻水型 + 双供双回环形管网 + 蓄冷 + 末端 UPS 单区单机故障不掉温，满足附录 A 容错要求",
+   "url": "article.html?slug=precision-air-conditioner"
+  },
+  {
+   "id": 3838,
+   "slug": "precision-air-conditioner",
+   "article": "机房精密空调产品综述：以恒定温湿度与高显热比为目标，把机房热量稳定搬出去",
+   "category": "power",
+   "categoryName": "供电与环境",
+   "section": "机房精密空调产品综述 › 五、应用场景",
+   "text": "高密度 AI/算力机房（单柜 4 kW） 风冷房间级送风路径长、风阻大 列间/机柜级末端（EEC 27/80）+ 封闭冷通道 + 高回风温度 缩短送风路径，风机占比下降、PUE 显著改善 北方/西北干冷地区 冬季加湿与再热电费高 复合制冷型自然冷却 + 新风单独除湿 + 露点控制 自然冷却小时数变现，避开 210 kW 再热对冲（算例 11） 边缘/通信基站机房 无人值守、市电不稳、环境粉尘大 小型风冷/复合型 + 远程监控 + ≥C4 过滤 + 宽温运行 少巡检、少故障，动环告警直达运维 ---",
+   "url": "article.html?slug=precision-air-conditioner"
+  },
+  {
+   "id": 3839,
+   "slug": "precision-air-conditioner",
+   "article": "机房精密空调产品综述：以恒定温湿度与高显热比为目标，把机房热量稳定搬出去",
+   "category": "power",
+   "categoryName": "供电与环境",
+   "section": "机房精密空调产品综述 › 六、实际案例与设计方案 › 案例一：200 m² 企业机房改造（120 kW IT，B 级 N+1）",
+   "text": "需求 ：20 面 6 kW 机柜出现 3 处热点，原有舒适性空调夏季回风 26 ℃ 但机柜进风局部超 32 ℃，地面曾出现冷凝水。按算例 1 5 核算：显热 135.2 kW、需风量 36 508 m³/h、冷风比 3.70 W/(m³/h)。 方案 ：选 5 台 50 kW 风冷标准回风温度型（N=4+1），SHR ≥0.95、冷风比 ≤5.0、AEER ≥4.60；活动地板由 250 mm 抬至 500 mm，线槽改走侧墙并扣除占用后校核有效截面；封闭冷通道、地板风口带调节阀；出风温度控制接入动环，冷通道布温湿度与露点传感器；加湿器加装漏水感应绳与挡水排水。",
+   "url": "article.html?slug=precision-air-conditioner"
+  },
+  {
+   "id": 3840,
+   "slug": "precision-air-conditioner",
+   "article": "机房精密空调产品综述：以恒定温湿度与高显热比为目标，把机房热量稳定搬出去",
+   "category": "power",
+   "categoryName": "供电与环境",
+   "section": "机房精密空调产品综述 › 六、实际案例与设计方案 › 案例一：200 m² 企业机房改造（120 kW IT，B 级 N+1）",
+   "text": "核算与价值 ：单台故障后 4×47.5=190 kW ≥135.2 kW，余量 40.5%；送风温度取 24 ℃、回风 35 ℃，落入标准回温型工况白拿 15% 18% 能效（算例 6）；改造后 PUE 估算由 1.479 降至 1.322，年电费约省 13.2 万元（算例 12）。",
+   "url": "article.html?slug=precision-air-conditioner"
+  },
+  {
+   "id": 3841,
+   "slug": "precision-air-conditioner",
+   "article": "机房精密空调产品综述：以恒定温湿度与高显热比为目标，把机房热量稳定搬出去",
+   "category": "power",
+   "categoryName": "供电与环境",
+   "section": "机房精密空调产品综述 › 六、实际案例与设计方案 › 案例二：A 级数据中心双区域冷冻水末端（270 kW IT）",
+   "text": "需求 ：两个主机房区域各 10 面 6 kW 机柜，每区显热约 67.6 kW，要求 A 级容错、冷冻水双供双回。 方案 ：按算例 7 每区配「2 用 1 备」共 3 台冷冻水型房间级机组（全场 6 台，EEC ≥23）；冷水机组侧 7 21 ℃ / 12 27 ℃ 供水，环形管网 + 蓄冷，末端风机、水泵与控制由 UPS 供电；管道接口按 GB 50462-2024 做防漏、防结露与保温；按 GB 50174 附录 A 监测水阀开度、水流量、加湿器水位与风量。",
+   "url": "article.html?slug=precision-air-conditioner"
+  },
+  {
+   "id": 3842,
+   "slug": "precision-air-conditioner",
+   "article": "机房精密空调产品综述：以恒定温湿度与高显热比为目标，把机房热量稳定搬出去",
+   "category": "power",
+   "categoryName": "供电与环境",
+   "section": "机房精密空调产品综述 › 六、实际案例与设计方案 › 案例二：A 级数据中心双区域冷冻水末端（270 kW IT）",
+   "text": "核算与价值 ：单区单机故障后剩余 2×47.5=95 kW 对 67.6 kW 余量 40.5%，且 另一区域不受影响 ；高温冷冻水方案使末端流量由 23.25 m³/h 降至 19.38 m³/h（单区口径按 67.6 kW 等比例折算），输配能耗与冷机能耗双降（算例 8）。",
+   "url": "article.html?slug=precision-air-conditioner"
+  },
+  {
+   "id": 3843,
+   "slug": "precision-air-conditioner",
+   "article": "机房精密空调产品综述：以恒定温湿度与高显热比为目标，把机房热量稳定搬出去",
+   "category": "power",
+   "categoryName": "供电与环境",
+   "section": "机房精密空调产品综述 › 六、实际案例与设计方案 › 案例三：北方气象站边缘机房（无人值守、冬季干燥）",
+   "text": "需求 ：冬季室外含湿量低，原机组加湿能力不足且频繁「过冷除湿 + 电再热」，冬季电费是夏季的 1.6 倍。 方案 ：改用复合制冷型（自然冷却 + 压缩机制冷），新风单独预处理（除湿/加湿），露点主控（目标 8 ℃）+ RH ≤60% 副控，禁止全循环风深度除湿；明示加湿量按算例 3 放大至 ≥8 kg/h，加湿器纳入漏水告警；动环远程监控温度、露点、压差与滤网压差。 核算与价值 ：按 30% 自然冷却小时数估算全年制冷能耗降 25.5%（算例 10）；消除算例 11 中 210 kW 量级的冷/热对冲（该值为 200 m² 基准机房演示，边缘机房按风量等比缩小），冬季电费回到合理区间。 ---",
+   "url": "article.html?slug=precision-air-conditioner"
+  },
+  {
+   "id": 3844,
+   "slug": "precision-air-conditioner",
+   "article": "机房精密空调产品综述：以恒定温湿度与高显热比为目标，把机房热量稳定搬出去",
+   "category": "power",
+   "categoryName": "供电与环境",
+   "section": "机房精密空调产品综述 › 七、市场背景与竞争格局",
+   "text": "机房空调是数据中心基础设施里「离 IT 最近、最不能停」的温控环节。需求侧由两股力量推动：一是单机柜功率密度从传统 2 4 kW 向 6 15 kW 乃至更高演进，GB 50174-2017 第 7.3.2 条以 4 kW 为界把行间制冷与冷热通道隔离推上台面；二是双碳与 PUE 考核，使采购口径从「铭牌冷量 + 初投资」转向「AEER/PAEER + 自然冷却 + 全生命周期电费」。供给侧则形成房间级、列间级、机柜级与冷冻水/复合制冷的立体分层，传统机房专用空调厂商、冷水机组厂商与暖通集成商在同一项目里既竞争又配套。",
+   "url": "article.html?slug=precision-air-conditioner"
+  },
+  {
+   "id": 3845,
+   "slug": "precision-air-conditioner",
+   "article": "机房精密空调产品综述：以恒定温湿度与高显热比为目标，把机房热量稳定搬出去",
+   "category": "power",
+   "categoryName": "供电与环境",
+   "section": "机房精密空调产品综述 › 七、市场背景与竞争格局",
+   "text": "标准换版是近两年最硬的外部变量：GB/T 19413-2024 于 2025-05-01 实施，泰尔认证中心要求 2026-06-30 前完成认证换版；GB 50462-2024 于 2024-09-01 实施，把施工验收口径一并更新。对工程端而言， 旧型号库存、旧检测报告与旧验收表格是 2026 年项目最现实的风险 ，投标与验收文件必须按新标准逐条对账。 ---",
+   "url": "article.html?slug=precision-air-conditioner"
+  },
+  {
+   "id": 3846,
+   "slug": "precision-air-conditioner",
+   "article": "机房精密空调产品综述：以恒定温湿度与高显热比为目标，把机房热量稳定搬出去",
+   "category": "power",
+   "categoryName": "供电与环境",
+   "section": "机房精密空调产品综述 › 八、商业模式与趋势",
+   "text": "趋势 技术表现 对工程端的影响 从 EER 到 AEER/PAEER 全年与部分负荷评价成为主口径 选型必须输入当地气象与负荷曲线，不能只比铭牌 冷源复合化 自然冷却、氟泵双循环、回路热管、间接蒸发冷却 A 级与高 PUE 要求项目优先复合制冷型 末端贴近化 列间级/机柜级 EEC 限值 27/80 高于房间级 23 高密度机柜改行间制冷，冷冻水管路进入机柜列 温控与动环一体化 出风温度控制 + 露点/压差/漏水全量接入监控 空调选型与动环、BA、蓄冷联调成为交付标配 液冷协同 高密机柜部分热量由液冷带走，风冷承担剩余显热 风侧容量与除湿能力需按「液冷后剩余负荷」重算",
+   "url": "article.html?slug=precision-air-conditioner"
+  },
+  {
+   "id": 3847,
+   "slug": "precision-air-conditioner",
+   "article": "机房精密空调产品综述：以恒定温湿度与高显热比为目标，把机房热量稳定搬出去",
+   "category": "power",
+   "categoryName": "供电与环境",
+   "section": "机房精密空调产品综述 › 八、商业模式与趋势",
+   "text": "商业模式上，机房空调正从「卖机组」转向「卖可用率 + 卖 PUE」：合同能源管理、按实际节能量分成、含备件与巡检的全包维保逐步普及。对工程团队来说，把算例 1 14 做成可复算的选型表，比记住任何厂商型号都更保值。 ---",
+   "url": "article.html?slug=precision-air-conditioner"
+  },
+  {
+   "id": 3848,
+   "slug": "precision-air-conditioner",
+   "article": "机房精密空调产品综述：以恒定温湿度与高显热比为目标，把机房热量稳定搬出去",
+   "category": "power",
+   "categoryName": "供电与环境",
+   "section": "机房精密空调产品综述 › 九、附录 › 附录 A：标准条款速查表",
+   "text": "标准 关键条款 / 数值 工程用途 GB/T 19413-2024 《数据中心和通信机房用空气调节机组》 2024-10-26 发布 / 2025-05-01 实施 ，替代 2010 版；5.7.4 SHR ≥0.90/≥0.95；5.7.5 冷风比 ≤4.0/≤5.0；表 9 EER 风冷 3.20/2.70；表 11 EEC 房间级 23/15、列间 27/23、机柜级 80/60；表 12 AEER 风冷 4.60/4.00；过滤 ≥C4、绝缘 ≥2 MΩ、室外 ≥IPX4；附录 B 下送风连接风道尺寸与静压测点 产品准入与检测报告核对、全年能效测算",
+   "url": "article.html?slug=precision-air-conditioner"
+  },
+  {
+   "id": 3849,
+   "slug": "precision-air-conditioner",
+   "article": "机房精密空调产品综述：以恒定温湿度与高显热比为目标，把机房热量稳定搬出去",
+   "category": "power",
+   "categoryName": "供电与环境",
+   "section": "机房精密空调产品综述 › 九、附录 › 附录 A：标准条款速查表",
+   "text": "GB 50174-2017 《数据中心设计规范》 2017-05-04 发布 / 2018-01-01 实施 （住建部公告第 1541 号）；5.1.1/附录 A 冷通道 18 27 ℃、露点 5.5 15 ℃、RH ≤60%；5.1.2 ≥0.5 μm 粒子 4 kW 宜下送风/行间+通道隔离；7.4.3 7.4.6 静压箱有效面积、正压 5/10 Pa、新风 40 m³/h·人、两级过滤；7.4.10 节能与自然冷源；7.5.3 无备份留 15% 20% 余量；7.5.4 出风温度控制+通信接口；12.1.2 挡水排水；2.1.34 PUE 定义；",
+   "url": "article.html?slug=precision-air-conditioner"
+  },
+  {
+   "id": 3850,
+   "slug": "precision-air-conditioner",
+   "article": "机房精密空调产品综述：以恒定温湿度与高显热比为目标，把机房热量稳定搬出去",
+   "category": "power",
+   "categoryName": "供电与环境",
+   "section": "机房精密空调产品综述 › 九、附录 › 附录 A：标准条款速查表",
+   "text": "附录 A A/B/C 冗余与 7 21/12 27 ℃ 冷冻水 系统设计、定级、气流组织、冗余与验收 GB 50462-2024 《数据中心基础设施施工及验收标准》 2024-05-08 公告 / 2024-09-01 实施 （住建部公告 2024 年第 82 号），强条 5.2.10/5.2.11；第 7 章空调系统（新增专用空调机组安装、防漏防结露保温、风管压力分级漏风检测）；第 14 章综合测试（温湿度、粒子浓度、噪声、设计负荷测试） 施工与竣工验收 GB/T 2887-2011《计算机场地通用规范》 计算机场地温湿度、尘埃、照明、噪声、电磁场分级限值 场地通用环境补充口径",
+   "url": "article.html?slug=precision-air-conditioner"
+  },
+  {
+   "id": 3851,
+   "slug": "precision-air-conditioner",
+   "article": "机房精密空调产品综述：以恒定温湿度与高显热比为目标，把机房热量稳定搬出去",
+   "category": "power",
+   "categoryName": "供电与环境",
+   "section": "机房精密空调产品综述 › 九、附录 › 附录 A：标准条款速查表",
+   "text": "GB 50189 / GB 50736 / GB 50073 / GB/T 4208 / GB/T 17758 围护结构节能、暖通设计、洁净度分级、IP 防护、单元式空调试验方法 负荷、洁净、防护与试验引用 JB/T 14641 / 14643 / 14069 / 11530 间接蒸发冷却、露点间接蒸发冷却、氟泵双循环、闭式冷却塔 GB/T 19413-2024 附录 A 冷却设备产品体系 不适用场景提醒 ：GB/T 14715-2017 是 UPS 通用规范，不是空调标准；GB 50174-2017 正文未规定主机房统一 68 dB(A) 限值。",
+   "url": "article.html?slug=precision-air-conditioner"
+  },
+  {
+   "id": 3852,
+   "slug": "precision-air-conditioner",
+   "article": "机房精密空调产品综述：以恒定温湿度与高显热比为目标，把机房热量稳定搬出去",
+   "category": "power",
+   "categoryName": "供电与环境",
+   "section": "机房精密空调产品综述 › 九、附录 › 附录 B：验收对账清单",
+   "text": "[ ] 索取按 GB/T 19413-2024 出具的第三方检测报告，逐项核对 SHR、冷风比、EER/AEER 或 EEC、加湿/再热、过滤 ≥C4、绝缘 ≥2 MΩ、室外 ≥IPX4 [ ] 按实际用电量重算 IT 显热与总冷量，SHR 与风量按显热校核（算例 1、2） [ ] 送回风温差 8 15 ℃ 且满足冷风比对应的 Δt 上限；送风温度高于室内露点（算例 2） [ ] 冷通道或机柜进风区布点，温度 18 27 ℃、露点 5.5 15 ℃ 且 RH ≤60% 同时满足；CFD 验证报告齐备 [ ] 活动地板兼作静压箱高度 ≥500 mm，按扣除线槽/消防管后的有效面积核算风速与机外余压（算例 4、5）",
+   "url": "article.html?slug=precision-air-conditioner"
+  },
+  {
+   "id": 3853,
+   "slug": "precision-air-conditioner",
+   "article": "机房精密空调产品综述：以恒定温湿度与高显热比为目标，把机房热量稳定搬出去",
+   "category": "power",
+   "categoryName": "供电与环境",
+   "section": "机房精密空调产品综述 › 九、附录 › 附录 B：验收对账清单",
+   "text": "[ ] 主机房对走廊 ≥5 Pa、对室外 ≥10 Pa；新风取 40 m³/h·人与正压风量最大值，新风系统初效+中效两级过滤（算例 13） [ ] 按 A/B/C 等级逐区核对 N+X / N+1 / N 冗余；无备份时单台留 15% 20% 余量；A 级末端风机、水泵、控制由 UPS 供电（算例 7） [ ] 加湿器挡水与排水、漏水感应器、强制排水状态接入动环；空调状态与报警参数全量上传（GB 50174 附录 A） [ ] 噪声按 N 台叠加校核总控中心长期工作位 <60 dB(A)（算例 14） [ ] 按 GB 50462-2024 第 7、14 章完成风管漏风检测、管道防结露保温、温湿度/粒子浓度/噪声/设计负荷综合测试",
+   "url": "article.html?slug=precision-air-conditioner"
+  },
+  {
+   "id": 3854,
+   "slug": "precision-air-conditioner",
+   "article": "机房精密空调产品综述：以恒定温湿度与高显热比为目标，把机房热量稳定搬出去",
+   "category": "power",
+   "categoryName": "供电与环境",
+   "section": "机房精密空调产品综述 › 九、附录 › 附录 C：术语与缩略语",
+   "text": "缩写 / 术语 含义 CRAC / CRAH 机房专用空调（Computer Room Air Conditioner，直膨型）/ 机房空气处理机组（冷冻水型） SHR 显热比，$\\mathrm{SHR}=Q s/Q t$ AFR 冷风比，显热与送风量之比，$\\mathrm{W/(m^3/h)}$ EER / AEER / PAEER 名义制冷能效比 / 全年能效比 / 部分负荷全年能效比 EEC 冷冻水型机房空调能效系数（GB/T 19413-2024 表 11） N+X / N+1 满足基本需求的 N 台之外，每区再冗余 X 台 / 1 台 PUE / WUE 数据中心总电能 / 电子信息设备电能；总用水量 / 电子信息设备电能",
+   "url": "article.html?slug=precision-air-conditioner"
+  },
+  {
+   "id": 3855,
+   "slug": "precision-air-conditioner",
+   "article": "机房精密空调产品综述：以恒定温湿度与高显热比为目标，把机房热量稳定搬出去",
+   "category": "power",
+   "categoryName": "供电与环境",
+   "section": "机房精密空调产品综述 › 九、附录 › 附录 D：关键公式汇总",
+   "text": "$$ Q t=Q s+Q l,\\qquad \\mathrm{SHR}=\\frac{Q s}{Q t},\\qquad L=\\frac{3600\\,Q s}{\\rho\\,c p\\,\\Delta t},\\qquad \\mathrm{AFR}=\\frac{Q s}{L}=\\frac{\\rho\\,c p\\,\\Delta t}{3600} $$ $$ H m=L {\\mathrm{fresh}}\\,\\rho\\,(w {\\mathrm{in}}-w {\\mathrm{out}}),\\qquad A {\\mathrm{eff}}=W\\,h\\,(1-\\alpha {\\mathrm{tray}}),\\qquad",
+   "url": "article.html?slug=precision-air-conditioner"
+  },
+  {
+   "id": 3856,
+   "slug": "precision-air-conditioner",
+   "article": "机房精密空调产品综述：以恒定温湿度与高显热比为目标，把机房热量稳定搬出去",
+   "category": "power",
+   "categoryName": "供电与环境",
+   "section": "机房精密空调产品综述 › 九、附录 › 附录 D：关键公式汇总",
+   "text": "P {\\mathrm{shaft}}=\\frac{L\\,\\Delta p}{3600\\,\\eta f} $$ $$ G=\\frac{Q s}{c {p,w}\\,\\rho w\\,\\Delta T},\\qquad Q {\\mathrm{inf}}=C d\\,A g\\sqrt{\\frac{2\\Delta p}{\\rho}}\\times3600,\\qquad \\mathrm{PUE}=\\frac{E {\\mathrm{total}}}{E {\\mathrm{IT}}} $$ ---",
+   "url": "article.html?slug=precision-air-conditioner"
+  },
+  {
+   "id": 3857,
+   "slug": "precision-air-conditioner",
+   "article": "机房精密空调产品综述：以恒定温湿度与高显热比为目标，把机房热量稳定搬出去",
+   "category": "power",
+   "categoryName": "供电与环境",
+   "section": "机房精密空调产品综述 › 九、附录 › 附录 D：关键公式汇总",
+   "text": "本文依据现行国家标准与公开解读整理，算例参数为工程基准/演示估算，厂商能力以实测与检验报告为准；GB/T 19413-2024 表 15/16 噪声分级值引自第三方解读，具体以正式标准文本为准。涉及具体项目选型与验收时，请以正式标准文本及现场测试为准。",
+   "url": "article.html?slug=precision-air-conditioner"
   }
  ]
 }
