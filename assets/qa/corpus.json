@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-29 11:56:59",
+ "generatedAt": "2026-12-29 12:17:48",
  "site": {
   "title": "硬见 · 智能硬件产品笔记",
   "subtitle": "一套面向工程端的产品拆解笔记：从原理、参数到落地案例",
@@ -518,6 +518,14 @@
    "categoryName": "网络与传输",
    "url": "article.html?slug=poe-switch",
    "chunks": 68
+  },
+  {
+   "slug": "industrial-router",
+   "title": "工业路由器产品综述：宽温宽压与冗余蜂窝回传，从链路预算与上行有效吞吐到双SIM切换与VPN边界",
+   "category": "network",
+   "categoryName": "网络与传输",
+   "url": "article.html?slug=industrial-router",
+   "chunks": 86
   }
  ],
  "chunks": [
@@ -40700,6 +40708,866 @@
    "section": "PoE 交换机产品综述 › 附录 D：关键公式汇总",
    "text": "双电源可用度 $A {\\mathrm{dual}}=1-(1-A {\\mathrm{psu}})^2$，$A {\\mathrm{psu}}=\\mathrm{MTBF}/(\\mathrm{MTBF}+\\mathrm{MTTR})$",
    "url": "article.html?slug=poe-switch"
+  },
+  {
+   "id": 4018,
+   "slug": "industrial-router",
+   "article": "工业路由器产品综述：宽温宽压与冗余蜂窝回传，从链路预算与上行有效吞吐到双SIM切换与VPN边界",
+   "category": "network",
+   "categoryName": "网络与传输",
+   "section": "工业路由器产品综述：宽温宽压与冗余蜂窝回传，从链路预算与上行有效吞吐到双SIM切换与VPN边界",
+   "text": "概念图：左侧是分散的现场点位——配电箱、PLC、摄像机、串口仪表与传感器，经以太网或 RS-485 汇聚到导轨式工业路由器；中部是路由器本体的双 SIM / 4G+5G 双链路、IPsec/WireGuard 加密隧道与宽压宽温金属外壳，橙色虚线标出「空口峰值 ≠ 有效吞吐」与「切换 20 28 s ≠ 不中断」两条工程红线；右侧是运营商蜂窝网与监控中心/云平台，绿色为主动发起的加密回传，紫色为远程运维与配置下发。示意图。",
+   "url": "article.html?slug=industrial-router"
+  },
+  {
+   "id": 4019,
+   "slug": "industrial-router",
+   "article": "工业路由器产品综述：宽温宽压与冗余蜂窝回传，从链路预算与上行有效吞吐到双SIM切换与VPN边界",
+   "category": "network",
+   "categoryName": "网络与传输",
+   "section": "工业路由器产品综述 › 〇 一句话定位",
+   "text": "工业路由器（工程上常称「工业 4G/5G 路由器」「工业无线网关」「蜂窝工业网关」「边缘回传网关」）是 以宽温、宽压、无风扇金属外壳与冗余蜂窝链路，把分散在野外、厂区和移动载体上的现场设备接入广域网的出口设备 ：它把蜂窝模组、SIM/APN 管理、多链路 failover、VPN 加密隧道、串口/以太网协议转换与远程运维收进一台导轨或壁挂机箱，让 PLC、仪表、摄像机与边缘盒不必各自拉专线就能把数据送回监控中心。它不替代《工业以太网交换机》（管的是站内/厂内有线环网与二层冗余），也不替代《无线网桥》（管的是视距点对点/点对多点微波回传），更不替代《PoE 交换机》（管的是 100 m 铜缆内的数据与供电）；",
+   "url": "article.html?slug=industrial-router"
+  },
+  {
+   "id": 4020,
+   "slug": "industrial-router",
+   "article": "工业路由器产品综述：宽温宽压与冗余蜂窝回传，从链路预算与上行有效吞吐到双SIM切换与VPN边界",
+   "category": "network",
+   "categoryName": "网络与传输",
+   "section": "工业路由器产品综述 › 〇 一句话定位",
+   "text": "它只回答一个极具体的问题： 在没有有线专线、点位分散且环境恶劣的地方，怎么让现场数据以可算的时延、可用的吞吐和可验证的安全边界持续回传，并且坏了能被发现、能被远程救回来。",
+   "url": "article.html?slug=industrial-router"
+  },
+  {
+   "id": 4021,
+   "slug": "industrial-router",
+   "article": "工业路由器产品综述：宽温宽压与冗余蜂窝回传，从链路预算与上行有效吞吐到双SIM切换与VPN边界",
+   "category": "network",
+   "categoryName": "网络与传输",
+   "section": "工业路由器产品综述 › 〇 一句话定位",
+   "text": "本篇与 network 分类及相邻分类既有文章的明确分工 ：《工业以太网交换机》主打宽温、导轨、ERPS/MRP 环网与 EMC，网络边界止于站内；《PoE 交换机》只写供电侧 PSE 功率口径；《光纤收发器》与《无线网桥》解决传输介质与超距问题，不涉及蜂窝核心网与 SIM 运营；《AI 边缘计算终端》在摄像机侧做就地推理，本篇只管它 之后那一段广域回传 。本篇聚焦路由器本体：射频链路预算、空口峰值与有效吞吐的落差、双链路切换与生存时间、宽压宽温与散热降额、VPN 边界安全与大规模运维。",
+   "url": "article.html?slug=industrial-router"
+  },
+  {
+   "id": 4022,
+   "slug": "industrial-router",
+   "article": "工业路由器产品综述：宽温宽压与冗余蜂窝回传，从链路预算与上行有效吞吐到双SIM切换与VPN边界",
+   "category": "network",
+   "categoryName": "网络与传输",
+   "section": "工业路由器产品综述 › 〇 一句话定位",
+   "text": "反直觉点一：规格书上的「Cat.4 150 Mbps / 5G 1 Gbps」既不是下行实测值，更不是上行可用值。 厂商给的是物理层峰值速率，且上行往往只有下行的 1/3（Cat.4 为 150/50 Mbps）。再扣掉空口效率、TCP/IP 开销、IPsec 封装与小包比例，真正能用于业务的吞吐会再打折（算例 3、4）。现场部署视频回传时， 决定能带几路的是上行有效吞吐，不是下行峰值 （算例 13）。",
+   "url": "article.html?slug=industrial-router"
+  },
+  {
+   "id": 4023,
+   "slug": "industrial-router",
+   "article": "工业路由器产品综述：宽温宽压与冗余蜂窝回传，从链路预算与上行有效吞吐到双SIM切换与VPN边界",
+   "category": "network",
+   "categoryName": "网络与传输",
+   "section": "工业路由器产品综述 › 〇 一句话定位",
+   "text": "反直觉点二：双 SIM / 双运营商冗余保的是「不断联」，不是「不中断」。 单卡故障后要依次经历心跳检测、PDP 上下文重建、VPN 隧道重连，算例 6 算出典型切换耗时 20 28 s。这对 GB/T 42126.1-2022 附录 D 要求的「AGV 每台数据传输时延 ≤100 ms」类闭环毫无意义，但它能把年停机从数十小时压到分钟级，保住遥测、告警与远程维护——标准 3.10 专门定义了「生存时间」来刻画这种差别。",
+   "url": "article.html?slug=industrial-router"
+  },
+  {
+   "id": 4024,
+   "slug": "industrial-router",
+   "article": "工业路由器产品综述：宽温宽压与冗余蜂窝回传，从链路预算与上行有效吞吐到双SIM切换与VPN边界",
+   "category": "network",
+   "categoryName": "网络与传输",
+   "section": "工业路由器产品综述 › 〇 一句话定位",
+   "text": "反直觉点三：5G 不总比 4G 稳。 自由空间损耗随频率对数上升，n78（3.5 GHz）比 n28（700 MHz）在同样 10 km 距离上多损耗约 14 dB（算例 1）。在郊区、山区、地下管廊和金属配电房，低频段 4G 的穿透与站距优势常常压倒 5G 的带宽优势；「换成 5G 路由器就不掉线」是典型的以带宽换可用性的误判。",
+   "url": "article.html?slug=industrial-router"
+  },
+  {
+   "id": 4025,
+   "slug": "industrial-router",
+   "article": "工业路由器产品综述：宽温宽压与冗余蜂窝回传，从链路预算与上行有效吞吐到双SIM切换与VPN边界",
+   "category": "network",
+   "categoryName": "网络与传输",
+   "section": "工业路由器产品综述 › 〇 一句话定位",
+   "text": "反直觉点四：「−40 +70 ℃、IP65、EMC 4 级」是产品声明，不是某个国标自动授予的等级。 中国目前没有名为「工业路由器」的强制产品国标；宽温要按 GB/T 2423 系列做试验、防护按 GB/T 4208-2017、浪涌按 GB/T 17626.5 且电源口与通信口波形不可互换，蜂窝发射还必须取得型号核准（CMIIT ID）与进网许可（算例 11、12 与附录 A）。密闭 IP65 外壳的散热能力远弱于 IP30 导轨壳，满载时「标称宽温」会不会降额，必须查实测报告而不是铭牌。 ---",
+   "url": "article.html?slug=industrial-router"
+  },
+  {
+   "id": 4026,
+   "slug": "industrial-router",
+   "article": "工业路由器产品综述：宽温宽压与冗余蜂窝回传，从链路预算与上行有效吞吐到双SIM切换与VPN边界",
+   "category": "network",
+   "categoryName": "网络与传输",
+   "section": "工业路由器产品综述 › 一、产品设计方案 › 1.1 把一句话拆成五个工程约束",
+   "text": "约束 标准 / 工程口径 落到路由器设计 接得进蜂窝网 GB/T 42126.1-2022 6.2.3 支持公共网/非公共网、IP 分配（宜 IPv6）、冗余组网；SRRC 型号核准 + 进网许可 多频段蜂窝模组（4G Cat.4/Cat.6/5G NR）、双 SIM/eSIM、APN/专网 APN、CMIIT ID 与进网许可证可查 回传得出去 GB/T 42126.1-2022 6.4 规定时延、吞吐量、时间同步精度、故障恢复时间等 指标项 （具体阈值由项目约定）；附录 D 给出 AGV 场景 ≤100 ms 示例 多 WAN 链路管理、QoS 优先级、TCP 加速/链路聚合、主动发起 VPN、断线缓存与补发",
+   "url": "article.html?slug=industrial-router"
+  },
+  {
+   "id": 4027,
+   "slug": "industrial-router",
+   "article": "工业路由器产品综述：宽温宽压与冗余蜂窝回传，从链路预算与上行有效吞吐到双SIM切换与VPN边界",
+   "category": "network",
+   "categoryName": "网络与传输",
+   "section": "工业路由器产品综述 › 一、产品设计方案 › 1.1 把一句话拆成五个工程约束",
+   "text": "边界守得住 GB/T 42126.4-2026 （2026-12-01 实施）8.1 有线与蜂窝边界数据流应经无线接入网关；GB/T 22239-2019 8.1.2.2 三级通信完整性与保密性、附录 G 工业控制广域网加密认证 状态防火墙、IPsec/WireGuard/OpenVPN、双向证书、白名单、ACL、关闭 WAN 侧管理口、固件签名与安全审计",
+   "url": "article.html?slug=industrial-router"
+  },
+  {
+   "id": 4028,
+   "slug": "industrial-router",
+   "article": "工业路由器产品综述：宽温宽压与冗余蜂窝回传，从链路预算与上行有效吞吐到双SIM切换与VPN边界",
+   "category": "network",
+   "categoryName": "网络与传输",
+   "section": "工业路由器产品综述 › 一、产品设计方案 › 1.1 把一句话拆成五个工程约束",
+   "text": "现场扛得住 GB/T 2423 系列高低温/湿热、GB/T 4208-2017（含 XG1-2024 修改单）IP 等级、GB/T 17626 系列 EMC、YD/T 4110-2022 模组可靠性 无风扇传导散热、DC 9 36 V 宽压隔离输入、反接/浪涌保护、工业端子、导轨/壁挂安装 坏了能救回 GB/T 42126.1-2022 6.3 设备管理、实时监控与故障告警；GB/T 38624.1-2020 网关设备管理与安全管理 心跳+看门狗、双系统分区 OTA 回滚、远程配置/日志、零接触上线、本地串口应急口",
+   "url": "article.html?slug=industrial-router"
+  },
+  {
+   "id": 4029,
+   "slug": "industrial-router",
+   "article": "工业路由器产品综述：宽温宽压与冗余蜂窝回传，从链路预算与上行有效吞吐到双SIM切换与VPN边界",
+   "category": "network",
+   "categoryName": "网络与传输",
+   "section": "工业路由器产品综述 › 一、产品设计方案 › 1.2 四层架构与数据流",
+   "text": "一台典型工业路由器的内部可以拆成四层，理解这四层就理解了它和「家用 4G 路由器」的全部差别： 关键设计取向 ：广域网侧一律 由路由器主动向外发起连接 （VPN 客户端模式），不依赖运营商分配公网 IP 与入站端口映射。这既绕开了 CGNAT（运营商级 NAT）无法 inbound 的硬约束，也天然符合 GB/T 42126.4 对边界访问的控制要求。",
+   "url": "article.html?slug=industrial-router"
+  },
+  {
+   "id": 4030,
+   "slug": "industrial-router",
+   "article": "工业路由器产品综述：宽温宽压与冗余蜂窝回传，从链路预算与上行有效吞吐到双SIM切换与VPN边界",
+   "category": "network",
+   "categoryName": "网络与传输",
+   "section": "工业路由器产品综述 › 一、产品设计方案 › 1.3 系统架构图",
+   "text": "图 1：工业路由器系统架构 （现场设备 → 接入与安全引擎 → 双 SIM/多链路蜂窝出口 → 运营商网络 → 中心网关/云平台，以及运维通道与红线标注） ---",
+   "url": "article.html?slug=industrial-router"
+  },
+  {
+   "id": 4031,
+   "slug": "industrial-router",
+   "article": "工业路由器产品综述：宽温宽压与冗余蜂窝回传，从链路预算与上行有效吞吐到双SIM切换与VPN边界",
+   "category": "network",
+   "categoryName": "网络与传输",
+   "section": "工业路由器产品综述 › 二、核心参数与选型 › 2.1 关键参数清单（14 项）",
+   "text": "# 参数 标准 / 工程口径 工程含义与踩坑点 1 蜂窝制式与速率档 LTE Cat.1 / Cat.4（150/50 Mbps）/ Cat.6（300/50 Mbps）/ 5G NR Sub-6 GHz 看 上行 与实测量，不看下行峰值；国内 5G 频段须符合规划并体现在型号核准证中 2 SIM 与链路冗余 双 SIM（单模组切换）或双模组双待；有线 WAN + 蜂窝 failover 单模组双 SIM 是「切换」不是「并发」，切换耗时 20 28 s（算例 6） 3 上行有效吞吐 峰值 × 空口效率 × 封装效率（算例 3、4） 小包 + VPN 场景下 CPU 加密能力常先于空口饱和",
+   "url": "article.html?slug=industrial-router"
+  },
+  {
+   "id": 4032,
+   "slug": "industrial-router",
+   "article": "工业路由器产品综述：宽温宽压与冗余蜂窝回传，从链路预算与上行有效吞吐到双SIM切换与VPN边界",
+   "category": "network",
+   "categoryName": "网络与传输",
+   "section": "工业路由器产品综述 › 二、核心参数与选型 › 2.1 关键参数清单（14 项）",
+   "text": "4 端到端时延与抖动 GB/T 42126.1-2022 6.4.1 要求「应规定最大时延」；附录 D 示例 100 ms 平均时延低不代表达标，须按含重传与等待的最大值验收 5 VPN 与吞吐 IPsec IKEv1/IKEv2、WireGuard、OpenVPN、L2TPv3；硬件加密引擎 加密吞吐按 加密后小包 实测，别用大包测速数字代替（算例 4） 6 以太网与串口 2 5×10/100/1000 M、1 2×RS-232/485、DI/DO 串口经无线透传时，轮询周期由串口时长 + 无线 RTT 共同决定（算例 8）",
+   "url": "article.html?slug=industrial-router"
+  },
+  {
+   "id": 4033,
+   "slug": "industrial-router",
+   "article": "工业路由器产品综述：宽温宽压与冗余蜂窝回传，从链路预算与上行有效吞吐到双SIM切换与VPN边界",
+   "category": "network",
+   "categoryName": "网络与传输",
+   "section": "工业路由器产品综述 › 二、核心参数与选型 › 2.1 关键参数清单（14 项）",
+   "text": "7 供电输入 典型 DC 9 36 V（部分 7.5 32 V），隔离、反接与浪涌保护 宽压不等于免费用细线长线，须按峰值发射电流复算压降（算例 9、10） 8 整机功耗与峰值 稳态 4 8 W，蜂窝发射瞬间可达 10 15 W（厂商口径） 备电按平均功耗算容量、按峰值电流算电源与端子余量 9 工作温度与降额 常见 −30 +70 ℃ / −40 +75 ℃（产品标称）；试验按 GB/T 2423.1/.2 密闭 IP65 壳与满载射频发射叠加时须查降额曲线（算例 11）",
+   "url": "article.html?slug=industrial-router"
+  },
+  {
+   "id": 4034,
+   "slug": "industrial-router",
+   "article": "工业路由器产品综述：宽温宽压与冗余蜂窝回传，从链路预算与上行有效吞吐到双SIM切换与VPN边界",
+   "category": "network",
+   "categoryName": "网络与传输",
+   "section": "工业路由器产品综述 › 二、核心参数与选型 › 2.1 关键参数清单（14 项）",
+   "text": "10 防护等级 GB/T 4208-2017：IP30（室内导轨）/ IP65（户外箱体）/ IP67（短时浸水 1 m/30 min） IP65 是防喷水不是浸水；IP67 与 IP65 需按多重标志分别声明 11 EMC 抗扰度 GB/T 22451-2024（2025-06-01 实施）、GB/T 17626.2/.4/.5；YD/T 2583.18-2024 电源口 1.2/50 μs−8/20 μs 组合波与通信口 10/700 μs 不可互换 （算例 12）",
+   "url": "article.html?slug=industrial-router"
+  },
+  {
+   "id": 4035,
+   "slug": "industrial-router",
+   "article": "工业路由器产品综述：宽温宽压与冗余蜂窝回传，从链路预算与上行有效吞吐到双SIM切换与VPN边界",
+   "category": "network",
+   "categoryName": "网络与传输",
+   "section": "工业路由器产品综述 › 二、核心参数与选型 › 2.1 关键参数清单（14 项）",
+   "text": "12 准入资质 SRRC 型号核准（CMIIT ID）、进网许可证、CCC（GB 4943.1-2022） 用了已核准模组 不能豁免整机核准 ，天线/结构/供电会改变发射特性 13 安全与运维 防火墙、白名单、证书双向认证、固件签名、双分区回滚、远程日志 关掉 WAN 侧 HTTP/SSH 管理口；1000 台规模必须零接触配置（算例 14） 14 环境可靠性 YD/T 4110-2022（5G 通用模组可靠性，消费/工业/车规分级）；GB/T 2423.3 恒定湿热 40 ℃/93% RH 要求厂家提交 同型号同版本 的逐项试验报告，而非只列标准号",
+   "url": "article.html?slug=industrial-router"
+  },
+  {
+   "id": 4036,
+   "slug": "industrial-router",
+   "article": "工业路由器产品综述：宽温宽压与冗余蜂窝回传，从链路预算与上行有效吞吐到双SIM切换与VPN边界",
+   "category": "network",
+   "categoryName": "网络与传输",
+   "section": "工业路由器产品综述 › 二、核心参数与选型 › 2.2 选型五步法（先把账算完再下单）",
+   "text": "定业务与时延红线 ：列出全部业务（遥测、Modbus 轮询、告警、视频、远程维护），按 GB/T 42126.1-2022 6.4 给出每项的最大时延、吞吐量、故障恢复时间；不要把闭环控制与遥测放进同一条公网链路。 做射频链路预算 ：按现场最远/最遮挡点位核算 FSPL 与阴影余量（算例 1、2），决定 4G 低频还是 5G 中频、外接天线增益与馈线长度；现场信号弱先改天线与频段，不要先换更贵的路由器。 算有效吞吐与 CPU ：用上行峰值 × 空口效率 × 封装效率，再用小包 VPN 吞吐校核加密引擎（算例 3、4、13），确认能否带得动业务峰值与突发。",
+   "url": "article.html?slug=industrial-router"
+  },
+  {
+   "id": 4037,
+   "slug": "industrial-router",
+   "article": "工业路由器产品综述：宽温宽压与冗余蜂窝回传，从链路预算与上行有效吞吐到双SIM切换与VPN边界",
+   "category": "network",
+   "categoryName": "网络与传输",
+   "section": "工业路由器产品综述 › 二、核心参数与选型 › 2.2 选型五步法（先把账算完再下单）",
+   "text": "核供电、散热与防护 ：按算例 9 12 复核直流压降、备电容量、密闭壳温升与浪涌隔离；室外点位明确 IP65 + 防雷 + 接地方案。 核安全与运维边界 ：确认双证书/白名单/关闭入站管理口，查验 CMIIT ID 与进网许可证，评估千台级零接触上线工具（算例 14）。",
+   "url": "article.html?slug=industrial-router"
+  },
+  {
+   "id": 4038,
+   "slug": "industrial-router",
+   "article": "工业路由器产品综述：宽温宽压与冗余蜂窝回传，从链路预算与上行有效吞吐到双SIM切换与VPN边界",
+   "category": "network",
+   "categoryName": "网络与传输",
+   "section": "工业路由器产品综述 › 二、核心参数与选型 › 2.3 蜂窝档位与有效吞吐对照",
+   "text": "图 2：空口峰值 → 有效业务吞吐的三级折扣，以及频段—距离损耗对照 （左面板为 Cat.4 / Cat.6 / 5G 的标称速率与上行有效值；右面板为 700 MHz / 1.8 GHz / 3.5 GHz 的自由空间损耗随距离增长） ---",
+   "url": "article.html?slug=industrial-router"
+  },
+  {
+   "id": 4039,
+   "slug": "industrial-router",
+   "article": "工业路由器产品综述：宽温宽压与冗余蜂窝回传，从链路预算与上行有效吞吐到双SIM切换与VPN边界",
+   "category": "network",
+   "categoryName": "网络与传输",
+   "section": "工业路由器产品综述 › 三、技术原理 › 3.1 无线链路预算与有效吞吐的两个基本模型",
+   "text": "自由空间传播损耗（Free-Space Path Loss）： $$\\mathrm{FSPL}=32.44+20\\lg f {\\mathrm{MHz}}+20\\lg d {\\mathrm{km}}$$ 实际非视距环境还要叠加阴影衰落与 penetration 损耗；接收端信号功率可粗估为： $$\\mathrm{RSRP}\\approx \\mathrm{EIRP}-\\mathrm{FSPL}-L {\\mathrm{shadow}},\\qquad \\mathrm{EIRP}=P {\\mathrm{TX}}+G {\\mathrm{ant}}-L {\\mathrm{feed}}$$",
+   "url": "article.html?slug=industrial-router"
+  },
+  {
+   "id": 4040,
+   "slug": "industrial-router",
+   "article": "工业路由器产品综述：宽温宽压与冗余蜂窝回传，从链路预算与上行有效吞吐到双SIM切换与VPN边界",
+   "category": "network",
+   "categoryName": "网络与传输",
+   "section": "工业路由器产品综述 › 三、技术原理 › 3.1 无线链路预算与有效吞吐的两个基本模型",
+   "text": "其中 $\\mathrm{EIRP}$ 的实际上限以型号核准证核定的频率与功率为准。业务侧有效吞吐则是三段效率的连乘： $$R {\\mathrm{eff}}=R {\\mathrm{UL,peak}}\\cdot\\eta {\\mathrm{air}}\\cdot\\eta {\\mathrm{enc}},\\qquad \\eta {\\mathrm{enc}}=\\frac{L {\\mathrm{pay}}}{L {\\mathrm{pay}}+L {\\mathrm{enc}}}$$",
+   "url": "article.html?slug=industrial-router"
+  },
+  {
+   "id": 4041,
+   "slug": "industrial-router",
+   "article": "工业路由器产品综述：宽温宽压与冗余蜂窝回传，从链路预算与上行有效吞吐到双SIM切换与VPN边界",
+   "category": "network",
+   "categoryName": "网络与传输",
+   "section": "工业路由器产品综述 › 三、技术原理 › 3.2 十四笔原创工程算例",
+   "text": "以下算例均为 工程推演 / 演示估算 ，标准数值标注来源，厂商口径单独标注；不对应任何具体项目或机型。 【原创算例 1】14 dB 的频段账：为什么 3.5 GHz 的 5G 在郊区反而更容易掉线",
+   "url": "article.html?slug=industrial-router"
+  },
+  {
+   "id": 4042,
+   "slug": "industrial-router",
+   "article": "工业路由器产品综述：宽温宽压与冗余蜂窝回传，从链路预算与上行有效吞吐到双SIM切换与VPN边界",
+   "category": "network",
+   "categoryName": "网络与传输",
+   "section": "工业路由器产品综述 › 三、技术原理 › 3.2 十四笔原创工程算例",
+   "text": "由 $\\mathrm{FSPL}=32.44+20\\lg f {\\mathrm{MHz}}+20\\lg d {\\mathrm{km}}$，取 $d=10\\ \\mathrm{km}$：n28（700 MHz）为 $32.44+56.90+20=109.34\\ \\mathrm{dB}$；Band 3（1800 MHz）为 $32.44+65.11+20=117.55\\ \\mathrm{dB}$；n78（3500 MHz）为 $32.44+70.88+20=123.32\\ \\mathrm{dB}$。n78 比 n28 多 13.98 dB ；按典型郊区路径损耗指数 $n=3.",
+   "url": "article.html?slug=industrial-router"
+  },
+  {
+   "id": 4043,
+   "slug": "industrial-router",
+   "article": "工业路由器产品综述：宽温宽压与冗余蜂窝回传，从链路预算与上行有效吞吐到双SIM切换与VPN边界",
+   "category": "network",
+   "categoryName": "网络与传输",
+   "section": "工业路由器产品综述 › 三、技术原理 › 3.2 十四笔原创工程算例",
+   "text": "5$，同等损耗下覆盖半径比 $d {700}/d {3500}=10^{13.98/(10\\times3.5)}\\approx2.51$ 倍。 结论 ：在站点稀疏、遮挡多的野外，700/900 MHz 的 4G 覆盖半径约为 3.5 GHz 的 2.5 倍，5G 中频的带宽优势要以更密的站址为代价。 【原创算例 2】从 EIRP 反推最远可用距离：天线增益不是白送的",
+   "url": "article.html?slug=industrial-router"
+  },
+  {
+   "id": 4044,
+   "slug": "industrial-router",
+   "article": "工业路由器产品综述：宽温宽压与冗余蜂窝回传，从链路预算与上行有效吞吐到双SIM切换与VPN边界",
+   "category": "network",
+   "categoryName": "网络与传输",
+   "section": "工业路由器产品综述 › 三、技术原理 › 3.2 十四笔原创工程算例",
+   "text": "取模组发射 $P {\\mathrm{TX}}=23\\ \\mathrm{dBm}$（200 mW，厂商常见口径）、外接天线 $G {\\mathrm{ant}}=6\\ \\mathrm{dBi}$、馈线 $L {\\mathrm{feed}}=1.5\\ \\mathrm{dB}$，得 $\\mathrm{EIRP}=27.5\\ \\mathrm{dBm}$。设接收机可用门限 $\\mathrm{RSRP}\\ge-105\\ \\mathrm{dBm}$、阴影与穿透余量 $L {\\mathrm{shadow}}=12\\ \\mathrm{dB}$，则允许 $\\mathrm{FSPL}\\le27.5+105-12=120.5\\ \\mathrm{dB}$。",
+   "url": "article.html?slug=industrial-router"
+  },
+  {
+   "id": 4045,
+   "slug": "industrial-router",
+   "article": "工业路由器产品综述：宽温宽压与冗余蜂窝回传，从链路预算与上行有效吞吐到双SIM切换与VPN边界",
+   "category": "network",
+   "categoryName": "网络与传输",
+   "section": "工业路由器产品综述 › 三、技术原理 › 3.2 十四笔原创工程算例",
+   "text": "1800 MHz 下解得 $d=10^{(120.5-32.44-65.11)/20}=10^{1.1475}\\approx14.0\\ \\mathrm{km}$；换 3.5 GHz 则 $d=10^{(120.5-32.44-70.88)/20}=10^{0.859}\\approx7.2\\ \\mathrm{km}$。若馈线换成 10 m 劣质线（$L {\\mathrm{feed}}=5\\ \\mathrm{dB}$），EIRP 降 3.5 dB，3.5 GHz 距离再缩至 $10^{(117-32.44-70.88)/20}\\approx4.8\\ \\mathrm{km}$。 结论 ：天线增益、馈线损耗与频段必须一起算；",
+   "url": "article.html?slug=industrial-router"
+  },
+  {
+   "id": 4046,
+   "slug": "industrial-router",
+   "article": "工业路由器产品综述：宽温宽压与冗余蜂窝回传，从链路预算与上行有效吞吐到双SIM切换与VPN边界",
+   "category": "network",
+   "categoryName": "网络与传输",
+   "section": "工业路由器产品综述 › 三、技术原理 › 3.2 十四笔原创工程算例",
+   "text": "「换根高增益天线」能补的是 dB，不是把基站搬近。 【原创算例 3】150 Mbps 到 52.5 Mbps：空口峰值到业务层还要过几道闸",
+   "url": "article.html?slug=industrial-router"
+  },
+  {
+   "id": 4047,
+   "slug": "industrial-router",
+   "article": "工业路由器产品综述：宽温宽压与冗余蜂窝回传，从链路预算与上行有效吞吐到双SIM切换与VPN边界",
+   "category": "network",
+   "categoryName": "网络与传输",
+   "section": "工业路由器产品综述 › 三、技术原理 › 3.2 十四笔原创工程算例",
+   "text": "LTE Cat.4 标称下行 150 Mbps / 上行 50 Mbps（3GPP 与厂商口径）。在中等负载小区、存在重传与 TCP 慢启动的工程基准下取空口效率 $\\eta {\\mathrm{air}}\\approx0.35$，则上行有效 $50\\times0.35=17.5\\ \\mathrm{Mbps}$、下行 $150\\times0.35=52.5\\ \\mathrm{Mbps}$。再考虑运营商共享带宽与并发用户，实际稳定值常落在上行的 8 15 Mbps。 结论 ：招标时若写「4G 带宽不低于 50 Mbps」而不注明上行/下行与测试条件，验收几乎必然扯皮；",
+   "url": "article.html?slug=industrial-router"
+  },
+  {
+   "id": 4048,
+   "slug": "industrial-router",
+   "article": "工业路由器产品综述：宽温宽压与冗余蜂窝回传，从链路预算与上行有效吞吐到双SIM切换与VPN边界",
+   "category": "network",
+   "categoryName": "网络与传输",
+   "section": "工业路由器产品综述 › 三、技术原理 › 3.2 十四笔原创工程算例",
+   "text": "应明确「上行有效吞吐 ≥X Mbps、在指定点位与时段用 iperf 大包实测」。 【原创算例 4】小包 VPN 悖论：100 Mbps 测速却带不动 200 台仪表",
+   "url": "article.html?slug=industrial-router"
+  },
+  {
+   "id": 4049,
+   "slug": "industrial-router",
+   "article": "工业路由器产品综述：宽温宽压与冗余蜂窝回传，从链路预算与上行有效吞吐到双SIM切换与VPN边界",
+   "category": "network",
+   "categoryName": "网络与传输",
+   "section": "工业路由器产品综述 › 三、技术原理 › 3.2 十四笔原创工程算例",
+   "text": "IPsec ESP 隧道模式下，每个业务包额外增加外层 IP 20 B + UDP 8 B（NAT-T）+ ESP 头尾约 32 B ≈ 60 B（工程基准，具体随算法与模式变化）。若业务是 100 B 的 Modbus/TCP 或遥测小包，封装后 160 B，有效占比 $\\eta {\\mathrm{enc}}=100/160=62.5\\%$，且 CPU 要处理的包量不变。设某 600 MHz 级 ARM 平台加密引擎实测吞吐为 30 Mbps（厂商口径，未独立复现），则 100 B 小包的业务层有效吞吐仅 $30\\times0.625=18.75\\ \\mathrm{Mbps}$，折合每秒约 $18.",
+   "url": "article.html?slug=industrial-router"
+  },
+  {
+   "id": 4050,
+   "slug": "industrial-router",
+   "article": "工业路由器产品综述：宽温宽压与冗余蜂窝回传，从链路预算与上行有效吞吐到双SIM切换与VPN边界",
+   "category": "network",
+   "categoryName": "网络与传输",
+   "section": "工业路由器产品综述 › 三、技术原理 › 3.2 十四笔原创工程算例",
+   "text": "75\\times10^6/(8\\times100)\\approx2.34\\times10^4$ 个业务包。若 200 台仪表每台每秒 100 包 = 2 万包/秒，已逼近上限；换成 1 分钟 1 包则毫无压力。 结论 ：小包密集场景的评价指标应是「加密包转发率（pps）」而非「Mbps」，否则买了高速率模组仍会被 CPU 卡住。 【原创算例 5】80 ms 平均时延为什么仍过不了 100 ms 红线",
+   "url": "article.html?slug=industrial-router"
+  },
+  {
+   "id": 4051,
+   "slug": "industrial-router",
+   "article": "工业路由器产品综述：宽温宽压与冗余蜂窝回传，从链路预算与上行有效吞吐到双SIM切换与VPN边界",
+   "category": "network",
+   "categoryName": "网络与传输",
+   "section": "工业路由器产品综述 › 三、技术原理 › 3.2 十四笔原创工程算例",
+   "text": "按 GB/T 42126.1-2022 附录 D 的 AGV 集群调度示例（每台数据传输时延 ≤100 ms）做端到端预算，五段分解：空口上行 15 ms + 核心网与承载 20 ms + 公网路由 25 ms + VPN 加解密 8 ms + 串口/应用处理 12 ms = 80 ms ，仅余 20 ms 抖动预算。一次无线重传（RLC 重传典型 40 80 ms，工程基准）或跨省绕行增加 30 ms，立即破线。标准 6.4.1 明确要求「对于无传输错误与帧丢失并恢复两种情况，均应规定最大时延，且计算包含传输时间与任何等待时间」。 结论 ：闭环控制不能把「平均时延 35 ms」当验收依据，必须按含重传的最大时延与丢包率联合验收；",
+   "url": "article.html?slug=industrial-router"
+  },
+  {
+   "id": 4052,
+   "slug": "industrial-router",
+   "article": "工业路由器产品综述：宽温宽压与冗余蜂窝回传，从链路预算与上行有效吞吐到双SIM切换与VPN边界",
+   "category": "network",
+   "categoryName": "网络与传输",
+   "section": "工业路由器产品综述 › 三、技术原理 › 3.2 十四笔原创工程算例",
+   "text": "真正的闭环应留在现场有线网内，蜂窝只传监控与调度。 【原创算例 6】双 SIM 切换 20 28 s：可用度涨了，闭环却仍不能用",
+   "url": "article.html?slug=industrial-router"
+  },
+  {
+   "id": 4053,
+   "slug": "industrial-router",
+   "article": "工业路由器产品综述：宽温宽压与冗余蜂窝回传，从链路预算与上行有效吞吐到双SIM切换与VPN边界",
+   "category": "network",
+   "categoryName": "网络与传输",
+   "section": "工业路由器产品综述 › 三、技术原理 › 3.2 十四笔原创工程算例",
+   "text": "单运营商链路可用度取 99.5%（年停机 $8760\\times0.005=43.8\\ \\mathrm{h}$），两运营商失效近似独立时双链路可用度 $A 2=1-(1-0.995)^2=99.9975\\%$，年停机降至 $8760\\times0.000025=0.219\\ \\mathrm{h}\\approx13.1\\ \\mathrm{min}$。但切换时间 $t {\\mathrm{sw}}$ = 心跳检测（3 个周期 × 5 s = 15 s）+ 新卡注册与 PDP 激活（3 8 s）+ VPN 重连（2 5 s）= 20 28 s 。对比 GB/T 42126.1-2022 3.",
+   "url": "article.html?slug=industrial-router"
+  },
+  {
+   "id": 4054,
+   "slug": "industrial-router",
+   "article": "工业路由器产品综述：宽温宽压与冗余蜂窝回传，从链路预算与上行有效吞吐到双SIM切换与VPN边界",
+   "category": "network",
+   "categoryName": "网络与传输",
+   "section": "工业路由器产品综述 › 三、技术原理 › 3.2 十四笔原创工程算例",
+   "text": "10「生存时间＝工业应用在没有收到预期消息的情况下可以继续运行的时间」：遥测与告警的生存时间以分钟 小时计，双 SIM 完全够用；100 ms 级闭环的生存时间近乎为零，切换期间必然失稳。 结论 ：冗余等级的选型要对着业务的生存时间定，不是「双卡就一定高可靠」。 【原创算例 7】心跳周期的两难：500 台一年 31 GB，1000 台每秒一跳压垮信令",
+   "url": "article.html?slug=industrial-router"
+  },
+  {
+   "id": 4055,
+   "slug": "industrial-router",
+   "article": "工业路由器产品综述：宽温宽压与冗余蜂窝回传，从链路预算与上行有效吞吐到双SIM切换与VPN边界",
+   "category": "network",
+   "categoryName": "网络与传输",
+   "section": "工业路由器产品综述 › 三、技术原理 › 3.2 十四笔原创工程算例",
+   "text": "心跳 60 B/30 s：单卡每天 $60\\times(86400/30)=172\\,800\\ \\mathrm{B}\\approx0.165\\ \\mathrm{MiB}$，一年约 60.2 MiB；500 台约 30.8 GB/年，流量很小。但把周期压到 1 s 且包长 200 B、规模 1000 台：每日流量 $1000\\times200\\times86400=17.28\\ \\mathrm{GB}$，更重要的是每秒产生 1000 次上行小包与状态维持，运营商 NAT 会话表、基站调度与核心网信令成为实际瓶颈，且蜂窝模组难以进入省电态。",
+   "url": "article.html?slug=industrial-router"
+  },
+  {
+   "id": 4056,
+   "slug": "industrial-router",
+   "article": "工业路由器产品综述：宽温宽压与冗余蜂窝回传，从链路预算与上行有效吞吐到双SIM切换与VPN边界",
+   "category": "network",
+   "categoryName": "网络与传输",
+   "section": "工业路由器产品综述 › 三、技术原理 › 3.2 十四笔原创工程算例",
+   "text": "结论 ：心跳周期按「业务生存时间 / 3」整定（如生存时间 5 min → 心跳 60 100 s），再叠加断链事件主动上送，不要用「1 秒一跳」换虚假的实时感。 【原创算例 8】串口 + 无线的串联轮询：4G 带宽再大也救不了 2.45 s",
+   "url": "article.html?slug=industrial-router"
+  },
+  {
+   "id": 4057,
+   "slug": "industrial-router",
+   "article": "工业路由器产品综述：宽温宽压与冗余蜂窝回传，从链路预算与上行有效吞吐到双SIM切换与VPN边界",
+   "category": "network",
+   "categoryName": "网络与传输",
+   "section": "工业路由器产品综述 › 三、技术原理 › 3.2 十四笔原创工程算例",
+   "text": "RS-485 上 9600 bps、8N1 每字节 10 bit，一帧请求 16 B + 响应 25 B 共 410 bit，串口占用 $410/9600=42.7\\ \\mathrm{ms}$。20 台设备顺序轮询，纯串口耗时 $20\\times42.7=0.854\\ \\mathrm{s}$。若经路由器 IP 透传再叠加一次无线往返 RTT 80 ms，则每帧变成 $42.7+80=122.7\\ \\mathrm{ms}$，20 台合计 2.45 s ；若其中一帧超时重传，再加 122.7 ms 并打乱后续节奏。 结论 ：串口设备经蜂窝回传时，实时性由「串口波特率 × 节点数 + 无线 RTT × 帧数」串联决定；",
+   "url": "article.html?slug=industrial-router"
+  },
+  {
+   "id": 4058,
+   "slug": "industrial-router",
+   "article": "工业路由器产品综述：宽温宽压与冗余蜂窝回传，从链路预算与上行有效吞吐到双SIM切换与VPN边界",
+   "category": "network",
+   "categoryName": "网络与传输",
+   "section": "工业路由器产品综述 › 三、技术原理 › 3.2 十四笔原创工程算例",
+   "text": "需要秒级刷新的现场应把 Modbus 主站放在路由器本地做边缘采集，只上送聚合后的数据。 【原创算例 9】宽压输入的压降账：9 36 V 不是免费用细线的许可证",
+   "url": "article.html?slug=industrial-router"
+  },
+  {
+   "id": 4059,
+   "slug": "industrial-router",
+   "article": "工业路由器产品综述：宽温宽压与冗余蜂窝回传，从链路预算与上行有效吞吐到双SIM切换与VPN边界",
+   "category": "network",
+   "categoryName": "网络与传输",
+   "section": "工业路由器产品综述 › 三、技术原理 › 3.2 十四笔原创工程算例",
+   "text": "铜导体 1.5 mm² 电阻约 $12.1\\ \\Omega/\\mathrm{km}$，0.75 mm² 约 $24.2\\ \\Omega/\\mathrm{km}$（工程基准）。场景 A：24 V 供电、满载 8 W、单向 120 m 的 1.5 mm² 线，环路 $R=2\\times0.12\\times12.1=2.90\\ \\Omega$，$I=8/24=0.333\\ \\mathrm{A}$，压降 $\\Delta U=0.97\\ \\mathrm{V}$，末端 23.03 V 远大于 9 V 下限。场景 B：12 V 供电、发射峰值 15 W、同样 120 m 换成 0.75 mm²，$R=5.",
+   "url": "article.html?slug=industrial-router"
+  },
+  {
+   "id": 4060,
+   "slug": "industrial-router",
+   "article": "工业路由器产品综述：宽温宽压与冗余蜂窝回传，从链路预算与上行有效吞吐到双SIM切换与VPN边界",
+   "category": "network",
+   "categoryName": "网络与传输",
+   "section": "工业路由器产品综述 › 三、技术原理 › 3.2 十四笔原创工程算例",
+   "text": "81\\ \\Omega$，$I=15/12=1.25\\ \\mathrm{A}$，压降 $\\Delta U=7.26\\ \\mathrm{V}$，末端仅 4.74 V < 9 V 下限 ，一发射就复位。 结论 ：宽压输入解决的是不同电源母线适配，不是线路压降豁免；远端点位按峰值功率复算压降，必要时提高母线电压或加粗线径。 【原创算例 10】备电容量与瞬时电流：平均 6 W 与峰值 2 A 要分两笔算",
+   "url": "article.html?slug=industrial-router"
+  },
+  {
+   "id": 4061,
+   "slug": "industrial-router",
+   "article": "工业路由器产品综述：宽温宽压与冗余蜂窝回传，从链路预算与上行有效吞吐到双SIM切换与VPN边界",
+   "category": "network",
+   "categoryName": "网络与传输",
+   "section": "工业路由器产品综述 › 三、技术原理 › 3.2 十四笔原创工程算例",
+   "text": "蜂窝模组发射峰值 2 A@3.8 V（厂商口径），路由器 DC-DC 效率 0.85，折算 12 V 母线电流 $P {\\mathrm{peak}}=2\\times3.8=7.6\\ \\mathrm{W}$，$I {\\mathrm{peak}}=7.6/(0.85\\times12)=0.745\\ \\mathrm{A}$，电源与端子按 ≥1.5 A 留余量。备电按平均功耗 6 W、12 V/7 Ah 铅酸（可用系数 0.7）与实际 DC-DC 效率 0.85 计：可用能量 $12\\times7\\times0.7\\times0.85=49.98\\ \\mathrm{Wh}$，续航 $49.98/6=8.33\\ \\mathrm{h}$。",
+   "url": "article.html?slug=industrial-router"
+  },
+  {
+   "id": 4062,
+   "slug": "industrial-router",
+   "article": "工业路由器产品综述：宽温宽压与冗余蜂窝回传，从链路预算与上行有效吞吐到双SIM切换与VPN边界",
+   "category": "network",
+   "categoryName": "网络与传输",
+   "section": "工业路由器产品综述 › 三、技术原理 › 3.2 十四笔原创工程算例",
+   "text": "若要求 24 h，需有效能量 $6\\times24=144\\ \\mathrm{Wh}$，折合标称容量 $144/(12\\times0.7\\times0.85)\\approx20.2\\ \\mathrm{Ah}$。 结论 ：「7 Ah 能撑一天」常来自把铅酸当 100% 可用且按待机功耗算的乐观口径；备电要同时按平均功耗定容量、按峰值电流定电源。 【原创算例 11】IP65 密闭壳的温升：70 ℃ 环境下多 5 W 就越线",
+   "url": "article.html?slug=industrial-router"
+  },
+  {
+   "id": 4063,
+   "slug": "industrial-router",
+   "article": "工业路由器产品综述：宽温宽压与冗余蜂窝回传，从链路预算与上行有效吞吐到双SIM切换与VPN边界",
+   "category": "network",
+   "categoryName": "网络与传输",
+   "section": "工业路由器产品综述 › 三、技术原理 › 3.2 十四笔原创工程算例",
+   "text": "外壳 200×150×80 mm，表面积 $A=2(0.2\\times0.15+0.2\\times0.08+0.15\\times0.08)=0.148\\ \\mathrm{m^2}$。无风扇密闭金属壳靠自然对流与辐射散热，综合换热系数取 $h\\approx8\\ \\mathrm{W/(m^2\\cdot K)}$（工程基准）。整机 10 W 时温升 $\\Delta T=10/(8\\times0.148)=8.45\\ \\mathrm{K}$，环境 70 ℃ 则壳内约 78.5 ℃；若加装边缘计算使功耗升到 15 W，$\\Delta T=12.67\\ \\mathrm{K}$，壳内达 82.",
+   "url": "article.html?slug=industrial-router"
+  },
+  {
+   "id": 4064,
+   "slug": "industrial-router",
+   "article": "工业路由器产品综述：宽温宽压与冗余蜂窝回传，从链路预算与上行有效吞吐到双SIM切换与VPN边界",
+   "category": "network",
+   "categoryName": "网络与传输",
+   "section": "工业路由器产品综述 › 三、技术原理 › 3.2 十四笔原创工程算例",
+   "text": "7 ℃ ，逼近常用工业级模组 85 ℃ 上限，且壳内热点高于平均气温。 结论 ：同样标称「−40 +75 ℃」，IP30 导轨壳与 IP65 密封壳的满载能力完全不同；户外箱体要查降额曲线、做浅色涂层与遮阳，必要时降低射频占空比或改外置天线分体安装。 【原创算例 12】4 kV 浪涌与 40 kV 地电位升：波形与等电位一个都不能错",
+   "url": "article.html?slug=industrial-router"
+  },
+  {
+   "id": 4065,
+   "slug": "industrial-router",
+   "article": "工业路由器产品综述：宽温宽压与冗余蜂窝回传，从链路预算与上行有效吞吐到双SIM切换与VPN边界",
+   "category": "network",
+   "categoryName": "网络与传输",
+   "section": "工业路由器产品综述 › 三、技术原理 › 3.2 十四笔原创工程算例",
+   "text": "GB/T 17626.5-2019（等同 IEC 61000-4-5:2014）的浪涌试验等级：1 级 0.5 kV、2 级 1 kV、3 级 2 kV、4 级 4 kV；电源端口用 1.2/50 μs 开路电压 + 8/20 μs 短路电流组合波（源阻抗 2 Ω），通信端口用 10/700 μs 波， 两者不可互换 ；线-地一般为线-线的两倍，每极性 ≥5 次、间隔 ≥1 min，AC 端口在 0°/90°/180°/270° 四相位施加。",
+   "url": "article.html?slug=industrial-router"
+  },
+  {
+   "id": 4066,
+   "slug": "industrial-router",
+   "article": "工业路由器产品综述：宽温宽压与冗余蜂窝回传，从链路预算与上行有效吞吐到双SIM切换与VPN边界",
+   "category": "network",
+   "categoryName": "网络与传输",
+   "section": "工业路由器产品综述 › 三、技术原理 › 3.2 十四笔原创工程算例",
+   "text": "若附近落雷 $I {\\mathrm{lightning}}=10\\ \\mathrm{kA}$ 经接地电阻 $R g=4\\ \\Omega$ 泄放，地电位升 $U {\\mathrm{GPR}}=10\\,000\\times4=40\\ \\mathrm{kV}$；RS-485 若无光电隔离（常见 2.5 kV），两侧地电位差直接击穿接口。 结论 ：验收报告必须写明端口、波形、耦合方式（线-线/线-地）、等级、极性与次数；野外点位做等电位接地、信号隔离与电源/通信两级 SPD，不能只写「浪涌 4 kV 合格」。 【原创算例 13】20 路视频到底卡在上行还是空口",
+   "url": "article.html?slug=industrial-router"
+  },
+  {
+   "id": 4067,
+   "slug": "industrial-router",
+   "article": "工业路由器产品综述：宽温宽压与冗余蜂窝回传，从链路预算与上行有效吞吐到双SIM切换与VPN边界",
+   "category": "network",
+   "categoryName": "网络与传输",
+   "section": "工业路由器产品综述 › 三、技术原理 › 3.2 十四笔原创工程算例",
+   "text": "20 路 1080P@25 fps、H.265 平均 2 Mbps，合计平均 40 Mbps；按算例 3 的 Cat.4 上行有效 17.5 Mbps， 连一半都带不动 。若升级到 LTE Cat.6（上行峰值 50 Mbps，同样取 $\\eta {\\mathrm{air}}=0.35$ → 17.5 Mbps，上行峰值与 Cat.4 相同，典型的「Cat.6 只提下行」陷阱），仍不够；必须换上行更强的 5G 或改为本地存储 + 事件触发回传。反过来算：上行有效 17.5 Mbps 留 20% 余量 → 可用 14 Mbps，最多带 $\\lfloor14/2\\rfloor=7$ 路 2 Mbps 视频；若 I 帧突发系数 1.",
+   "url": "article.html?slug=industrial-router"
+  },
+  {
+   "id": 4068,
+   "slug": "industrial-router",
+   "article": "工业路由器产品综述：宽温宽压与冗余蜂窝回传，从链路预算与上行有效吞吐到双SIM切换与VPN边界",
+   "category": "network",
+   "categoryName": "网络与传输",
+   "section": "工业路由器产品综述 › 三、技术原理 › 3.2 十四笔原创工程算例",
+   "text": "5，则须降到 $\\lfloor17.5/(2\\times1.5)\\rfloor=5$ 路。 结论 ：视频回传选型先拿上行有效带宽除以单路码率 × 突发系数，再决定路数或改边缘存储。 【原创算例 14】1000 台路由器的配置账：人工 83 人日 vs 零接触 10 人日",
+   "url": "article.html?slug=industrial-router"
+  },
+  {
+   "id": 4069,
+   "slug": "industrial-router",
+   "article": "工业路由器产品综述：宽温宽压与冗余蜂窝回传，从链路预算与上行有效吞吐到双SIM切换与VPN边界",
+   "category": "network",
+   "categoryName": "网络与传输",
+   "section": "工业路由器产品综述 › 三、技术原理 › 3.2 十四笔原创工程算例",
+   "text": "单台人工上线（插卡、设 APN、配 VPN 证书、刷固件、核对点表、打标签）按 40 min 计：1000 台 = 40 000 min ≈ 667 h ≈ 83 人日 （按 8 h/人日）。采用零接触配置（云端模板 + 设备序列号绑定 + 自动证书签发 + 批量 OTA），单台压到 5 min：1000 台 ≈ 83 h ≈ 10.4 人日，差 8 倍；此外一次固件漏洞的批量修复也从 83 人日级压缩到一次模板下发。 结论 ：超过 50 台的项目，选型的第一个问题不是「处理器多快」，而是「能不能被集中纳管、批量签发证书、无人现场升级且失败可回滚」。",
+   "url": "article.html?slug=industrial-router"
+  },
+  {
+   "id": 4070,
+   "slug": "industrial-router",
+   "article": "工业路由器产品综述：宽温宽压与冗余蜂窝回传，从链路预算与上行有效吞吐到双SIM切换与VPN边界",
+   "category": "network",
+   "categoryName": "网络与传输",
+   "section": "工业路由器产品综述 › 三、技术原理 › 3.3 安全边界与运维闭环",
+   "text": "边界规则 ：GB/T 42126.4-2026（2026-12-01 实施）把工业蜂窝网络的安全要求落到物理环境、通信网络、区域边界、计算环境与建设运维，8.1 明确有线网络与蜂窝网络边界之间的访问和数据流应通过无线接入网关设备；GB/T 22239-2019 三级 8.1.2.2 要求采用校验或密码技术保证通信过程数据完整性与保密性，附录 G 工业控制系统安全扩展要求广域网控制指令/数据交换采用加密认证技术实现身份认证、访问控制与加密传输。",
+   "url": "article.html?slug=industrial-router"
+  },
+  {
+   "id": 4071,
+   "slug": "industrial-router",
+   "article": "工业路由器产品综述：宽温宽压与冗余蜂窝回传，从链路预算与上行有效吞吐到双SIM切换与VPN边界",
+   "category": "network",
+   "categoryName": "网络与传输",
+   "section": "工业路由器产品综述 › 三、技术原理 › 3.3 安全边界与运维闭环",
+   "text": "落地基线 ：WAN 侧默认关闭 HTTP/SSH/Telnet 管理口；管理权限绑定双向证书与白名单源 IP；业务网与运维网 VLAN 隔离；关闭 UPnP 与自动端口映射；固件只接受签名镜像并保留 A/B 双分区以便 OTA 失败自动回滚；日志（登录、配置变更、隧道建立/断开、SIM 切换）本地留存并周期性上送。 可用性与安全性的张力 ：GB/T 22239-2019 附录 G 的 G.4 提醒，高可用性工业控制场景中安全措施不应显著增加延迟或中断基本功能（例如用于基本功能的账户不应被锁定）。因此工业路由器的防火墙策略要按「先白名单放行业务、再收紧管理面」的顺序配置，避免一次安全加固把生产链路一起锁死。 ---",
+   "url": "article.html?slug=industrial-router"
+  },
+  {
+   "id": 4072,
+   "slug": "industrial-router",
+   "article": "工业路由器产品综述：宽温宽压与冗余蜂窝回传，从链路预算与上行有效吞吐到双SIM切换与VPN边界",
+   "category": "network",
+   "categoryName": "网络与传输",
+   "section": "工业路由器产品综述 › 四、产品功能与差异化",
+   "text": "维度 工业路由器（本篇） 工业以太网交换机 无线网桥 PoE 交换机 核心职责 蜂窝广域回传、多链路冗余、VPN 边界 站内/厂内有线交换与环网冗余 视距点对点/点对多点微波回传 100 m 铜缆内数据 + 标准供电 典型介质 4G/5G + 有线 WAN + RS-485 双绞线/光纤 5.8 GHz / 60 GHz 定向无线 Cat5e/Cat6 双绞线 覆盖尺度 公里级 广域，依赖运营商站址 百米 数公里（光纤） 视距数百米 数十公里 ≤100 m",
+   "url": "article.html?slug=industrial-router"
+  },
+  {
+   "id": 4073,
+   "slug": "industrial-router",
+   "article": "工业路由器产品综述：宽温宽压与冗余蜂窝回传，从链路预算与上行有效吞吐到双SIM切换与VPN边界",
+   "category": "network",
+   "categoryName": "网络与传输",
+   "section": "工业路由器产品综述 › 四、产品功能与差异化",
+   "text": "标准锚点 GB/T 42126 系列、GB/T 22451、SRRC/进网 IEEE 802.3、IEC 61000-6-2 无线电管理相关规定 IEEE 802.3af/at/bt、GB 50311 主要风险 信号/上行吞吐、切换中断、SIM 与资费、边界安全 环网配置错误、宽温/EMC 不达标 遮挡与菲涅尔区、视距与频率许可 预算超额、压降、线束发热 适用建议 分散点位、移动载体、无专线现场 厂内/园区主干与接入 两栋楼/跨路固定点对点 摄像机/AP 集中供电",
+   "url": "article.html?slug=industrial-router"
+  },
+  {
+   "id": 4074,
+   "slug": "industrial-router",
+   "article": "工业路由器产品综述：宽温宽压与冗余蜂窝回传，从链路预算与上行有效吞吐到双SIM切换与VPN边界",
+   "category": "network",
+   "categoryName": "网络与传输",
+   "section": "工业路由器产品综述 › 四、产品功能与差异化",
+   "text": "产品形态谱系 ：① 紧凑导轨型（1 2 个百兆口 + 单 SIM，Cat.4，IP30，适合配电箱与仪表柜）；② 多接口工业型（4 5 个千兆口 + 双 SIM + RS-232/485 + DI/DO + 双电源，IP30 IP40，工厂与市政主力）；③ 户外一体箱型（路由器 + 防雷 + 备电 + IP65 箱体 + 外置高增益天线，适合山区水文、光伏与管廊）；④ 车载/交通型（宽压抗振、GNSS 定位、双运营商、eSIM，符合相关车载与行业规范）；⑤ 边缘融合型（带 Docker/Node-RED 与本地存储，协议转换与断网缓存前置）。 ---",
+   "url": "article.html?slug=industrial-router"
+  },
+  {
+   "id": 4075,
+   "slug": "industrial-router",
+   "article": "工业路由器产品综述：宽温宽压与冗余蜂窝回传，从链路预算与上行有效吞吐到双SIM切换与VPN边界",
+   "category": "network",
+   "categoryName": "网络与传输",
+   "section": "工业路由器产品综述 › 五、应用场景",
+   "text": "图 3：五类典型场景「痛点 → 配置 → 价值」骨架 场景 痛点 推荐配置 交付价值 电力 / 配电与环网柜 点位分散在野外与地下，无专线；强电磁干扰与雷击频发 宽压隔离输入 + 双 SIM 异网 + 光纤/RS-485 接入 + IEC 61850/Modbus 规约透传 + 4 kV 浪涌与等电位接地 遥测/遥控经加密专网回传，故障可定位、可远程重启 市政管网 / 水文 / 环保监测 点位在井内或河岸，供电难、信号弱、巡检成本高 低功耗 Cat.1/Cat.4 + 低频段天线 + 太阳能/电池备电 + 心跳按生存时间整定 + 断网缓存补发 以年为单位核算流量与电量，一次安装长期在线",
+   "url": "article.html?slug=industrial-router"
+  },
+  {
+   "id": 4076,
+   "slug": "industrial-router",
+   "article": "工业路由器产品综述：宽温宽压与冗余蜂窝回传，从链路预算与上行有效吞吐到双SIM切换与VPN边界",
+   "category": "network",
+   "categoryName": "网络与传输",
+   "section": "工业路由器产品综述 › 五、应用场景",
+   "text": "工厂 PLC 远程运维 设备厂家需跨省调试，工厂不允许开公网入站端口 路由器主动发起 IPsec/WireGuard 到企业网关 + 白名单与双向证书 + 运维审计 不把 PLC 暴露到公网，满足等保与 GB/T 42126.4 边界要求 移动载体 / 公交与物流 跨基站移动、频繁切换，车内振动与宽压波动 车载宽压抗振机型 + 双运营商 + GNSS + APN 专网 + 本地缓存 小区切换不断会话，轨迹与工况数据连续可查 临时现场 / 施工与应急 无有线资源、部署窗口以小时计 开箱即用 4G/5G 路由器 + 预置 APN 与证书模板 + 4G 视频回传按上行核算路数 小时级开通，撤场可整箱带走复用 ---",
+   "url": "article.html?slug=industrial-router"
+  },
+  {
+   "id": 4077,
+   "slug": "industrial-router",
+   "article": "工业路由器产品综述：宽温宽压与冗余蜂窝回传，从链路预算与上行有效吞吐到双SIM切换与VPN边界",
+   "category": "network",
+   "categoryName": "网络与传输",
+   "section": "工业路由器产品综述 › 六、实际案例与设计方案 › 案例一：山区 18 个水文监测点——先算频段，再选设备",
+   "text": "需求 ：18 个点位分布在 6 25 km 山谷，需每 5 min 回传一次水位/雨量（每包约 1.2 KB）与每日一张抓拍（约 80 KB），备电 ≥3 天，现场无市电。",
+   "url": "article.html?slug=industrial-router"
+  },
+  {
+   "id": 4078,
+   "slug": "industrial-router",
+   "article": "工业路由器产品综述：宽温宽压与冗余蜂窝回传，从链路预算与上行有效吞吐到双SIM切换与VPN边界",
+   "category": "network",
+   "categoryName": "网络与传输",
+   "section": "工业路由器产品综述 › 六、实际案例与设计方案 › 案例一：山区 18 个水文监测点——先算频段，再选设备",
+   "text": "核算 ：按算例 1，3.5 GHz 在 10 km 处比 700 MHz 高 14 dB，山谷遮挡下优先选低频段 4G Cat.1（而非 5G）。流量：遥测 $18\\times(1440/5)\\times1.2\\ \\mathrm{KB}\\approx6.22\\ \\mathrm{MB/day}$，抓拍 $18\\times80\\ \\mathrm{KB}=1.44\\ \\mathrm{MB/day}$，合计 ≈7.7 MB/天；心跳按 60 s/次、60 B，仅 $18\\times1440\\times60\\ \\mathrm{B}\\approx1.56\\ \\mathrm{MB/day}$，总流量约 9.3 MB/天，一年约 3.4 GB/点。",
+   "url": "article.html?slug=industrial-router"
+  },
+  {
+   "id": 4079,
+   "slug": "industrial-router",
+   "article": "工业路由器产品综述：宽温宽压与冗余蜂窝回传，从链路预算与上行有效吞吐到双SIM切换与VPN边界",
+   "category": "network",
+   "categoryName": "网络与传输",
+   "section": "工业路由器产品综述 › 六、实际案例与设计方案 › 案例一：山区 18 个水文监测点——先算频段，再选设备",
+   "text": "备电按算例 10 反推：平均功耗 3 W、3 天 = 216 Wh，12 V 锂电（可用系数 0.8、DC-DC 0.9）需 $216/(12\\times0.8\\times0.9)=25\\ \\mathrm{Ah}$，配太阳能板按当地最低日照补能。 方案 ：低频段单 SIM + 外置 6 dBi 定向天线 + IP65 箱 + 25 Ah 锂电 + 断网 72 h 本地缓存。 交付价值 ：用链路预算与电量账避开了「上 5G 反而失联」与「按待机功耗配小电池」两个高频返工点。",
+   "url": "article.html?slug=industrial-router"
+  },
+  {
+   "id": 4080,
+   "slug": "industrial-router",
+   "article": "工业路由器产品综述：宽温宽压与冗余蜂窝回传，从链路预算与上行有效吞吐到双SIM切换与VPN边界",
+   "category": "network",
+   "categoryName": "网络与传输",
+   "section": "工业路由器产品综述 › 六、实际案例与设计方案 › 案例二：工厂 PLC 远程运维——不暴露端口的安全回传",
+   "text": "需求 ：设备厂商需对 30 台 PLC 做远程程序下载与在线诊断，工厂内网禁止任何入站端口，且要求留痕审计、满足等保三级相关要求。",
+   "url": "article.html?slug=industrial-router"
+  },
+  {
+   "id": 4081,
+   "slug": "industrial-router",
+   "article": "工业路由器产品综述：宽温宽压与冗余蜂窝回传，从链路预算与上行有效吞吐到双SIM切换与VPN边界",
+   "category": "network",
+   "categoryName": "网络与传输",
+   "section": "工业路由器产品综述 › 六、实际案例与设计方案 › 案例二：工厂 PLC 远程运维——不暴露端口的安全回传",
+   "text": "方案 ：每台 PLC 经工业以太网接入工业路由器 LAN 口，路由器以设备证书主动发起 WireGuard/IPsec 隧道到企业中心网关（中心侧只开一个经白名单保护的 VPN 入口）；运维人员先登录堡垒机，再经隧道访问指定 PLC，全程双因素与操作录像。路由器关闭 WAN 侧管理口，只允许中心平台下发签名配置。按算例 14，30 台采用零接触模板上线约 2.5 h，人工逐台约 20 h。 交付价值 ：符合 GB/T 42126.4-2026 8.1「有线与蜂窝边界数据流经无线接入网关」与 GB/T 22239-2019 通信加密要求，同时避免把 PLC 暴露在公网。",
+   "url": "article.html?slug=industrial-router"
+  },
+  {
+   "id": 4082,
+   "slug": "industrial-router",
+   "article": "工业路由器产品综述：宽温宽压与冗余蜂窝回传，从链路预算与上行有效吞吐到双SIM切换与VPN边界",
+   "category": "network",
+   "categoryName": "网络与传输",
+   "section": "工业路由器产品综述 › 六、实际案例与设计方案 › 案例三：跨省管线 120 路视频回传——上行算完才知必须改方案",
+   "text": "需求 ：沿线 120 处点位，原计划每处 1 路 1080P@25 fps H.265 2 Mbps 经 4G Cat.4 回中心，预算每点独立 4G 卡。",
+   "url": "article.html?slug=industrial-router"
+  },
+  {
+   "id": 4083,
+   "slug": "industrial-router",
+   "article": "工业路由器产品综述：宽温宽压与冗余蜂窝回传，从链路预算与上行有效吞吐到双SIM切换与VPN边界",
+   "category": "network",
+   "categoryName": "网络与传输",
+   "section": "工业路由器产品综述 › 六、实际案例与设计方案 › 案例三：跨省管线 120 路视频回传——上行算完才知必须改方案",
+   "text": "核算 ：按算例 3，Cat.4 上行有效仅 17.5 Mbps（理想中负载条件），单路 2 Mbps 留 1.5 倍 I 帧突发 = 3 Mbps，理论最多 5 路，单路本身看似宽裕；但 120 路同时在线时，同一基站小区的上行共享容量与运营商 CGNAT 出口聚合成为瓶颈，若 20 个点位落在同一基站，瞬时聚合 60 Mbps 远超单小区上行可用额度。 方案 ：改为中心侧 5G/有线聚合 + 现场边缘存储，常态只回传 400 kbps 子码流与事件抓拍，按需调取主码流；同时对同基站点位分批错峰上传。 交付价值 ：把「单点带宽够」与「小区聚合带宽不够」分开核算，避免上线后大面积卡顿与流量费失控。 ---",
+   "url": "article.html?slug=industrial-router"
+  },
+  {
+   "id": 4084,
+   "slug": "industrial-router",
+   "article": "工业路由器产品综述：宽温宽压与冗余蜂窝回传，从链路预算与上行有效吞吐到双SIM切换与VPN边界",
+   "category": "network",
+   "categoryName": "网络与传输",
+   "section": "工业路由器产品综述 › 六、实际案例与设计方案 › 常见故障快速定位表",
+   "text": "症状 先量什么 最可能的根因 处置 现场信号满格却频繁掉线 RSRP / RSRQ / SINR 与基站切换记录、供电末端电压 弱覆盖下 SINR 差、发射峰值压降复位（算例 9、10） 换低频段或定向天线、缩短/加粗直流线、查备电 4G 正常、换 5G 反而更差 频段（n28/n41/n78）与 FSPL 链路预算 中频路径损耗高、站距远（算例 1、2） 回退 4G 低频或外置高增益天线，不盲目升 5G 测速达标但业务卡顿 VPN 加密 pps、包长分布、CPU 占用 小包封装开销与加密引擎瓶颈（算例 4） 改大包批量上报、本地聚合，或换硬件加密机型",
+   "url": "article.html?slug=industrial-router"
+  },
+  {
+   "id": 4085,
+   "slug": "industrial-router",
+   "article": "工业路由器产品综述：宽温宽压与冗余蜂窝回传，从链路预算与上行有效吞吐到双SIM切换与VPN边界",
+   "category": "network",
+   "categoryName": "网络与传输",
+   "section": "工业路由器产品综述 › 六、实际案例与设计方案 › 常见故障快速定位表",
+   "text": "主卡断开后业务中断半分钟 心跳周期、PDP 激活与 VPN 重连日志 双 SIM 切换本就需 20 28 s（算例 6） 有线 WAN 做主链路、蜂窝做备；闭环控制留在本地 雷雨夜间整箱损坏 接地电阻、电源口与通信口 SPD 波形等级 地电位升与未隔离 RS-485（算例 12） 等电位接地 + 2.5 kV 隔离 + 两级 SPD 高温季节正午批量重启 壳体表面温度、环境温度与降额曲线 IP65 密闭散热不足（算例 11） 遮阳/浅色涂层/降额射频占空比或改分体天线",
+   "url": "article.html?slug=industrial-router"
+  },
+  {
+   "id": 4086,
+   "slug": "industrial-router",
+   "article": "工业路由器产品综述：宽温宽压与冗余蜂窝回传，从链路预算与上行有效吞吐到双SIM切换与VPN边界",
+   "category": "network",
+   "categoryName": "网络与传输",
+   "section": "工业路由器产品综述 › 六、实际案例与设计方案 › 常见故障快速定位表",
+   "text": "换卡/换点位后中心连不上 APN、SIM 状态、隧道发起方向、CMIIT ID 与进网许可 CGNAT 下入站不可达或资质/频段不合规 改路由器主动发起 VPN，核验型号核准与进网许可 ---",
+   "url": "article.html?slug=industrial-router"
+  },
+  {
+   "id": 4087,
+   "slug": "industrial-router",
+   "article": "工业路由器产品综述：宽温宽压与冗余蜂窝回传，从链路预算与上行有效吞吐到双SIM切换与VPN边界",
+   "category": "network",
+   "categoryName": "网络与传输",
+   "section": "工业路由器产品综述 › 七、市场背景与趋势",
+   "text": "工业路由器的价值不在「把网线上换成 SIM 卡」的物料账，而在 把广域连接的可用性、安全边界与运维成本变成可核算的工程指标 ：从 4G Cat.1 的低功耗遥测，到 Cat.4/Cat.6 的通用回传，再到 5G NR 与 5G RedCap（YD/T 6548-2025 已实施）在带宽、时延与成本之间开出的新档位，选型正在从「看峰值速率」转向「看上行有效吞吐、生存时间与边界合规」。标准侧也进入密集期： GB/T 42126.4-2026 于 2026-12-01 实施 ，首次给出国家级工业蜂窝安全要求；",
+   "url": "article.html?slug=industrial-router"
+  },
+  {
+   "id": 4088,
+   "slug": "industrial-router",
+   "article": "工业路由器产品综述：宽温宽压与冗余蜂窝回传，从链路预算与上行有效吞吐到双SIM切换与VPN边界",
+   "category": "network",
+   "categoryName": "网络与传输",
+   "section": "工业路由器产品综述 › 七、市场背景与趋势",
+   "text": "GB/T 22451-2024 已替代 2008 版无线设备 EMC 要求， GB/T 19286-2026 / 19287-2026 将于 2027-04-01 实施， YD/T 7400 系列 行业场景 EMC 于 2027-01-01 实施。工程侧最需要建立三条纪律：先做链路预算与上行有效吞吐核算，再谈 4G/5G；把业务生存时间写进冗余方案，不把切换当无感；把型号核准、进网许可与逐项试验报告写进招标条款，不给「参数好看、报告空白」留缝隙。 ---",
+   "url": "article.html?slug=industrial-router"
+  },
+  {
+   "id": 4089,
+   "slug": "industrial-router",
+   "article": "工业路由器产品综述：宽温宽压与冗余蜂窝回传，从链路预算与上行有效吞吐到双SIM切换与VPN边界",
+   "category": "network",
+   "categoryName": "网络与传输",
+   "section": "工业路由器产品综述 › 附录 A：标准与依据清单",
+   "text": "标准 / 法规 与本编相关的要点 状态说明 GB/T 42126.1-2022 《基于蜂窝网络的工业无线通信规范 第1部分：通用技术要求》 2022-12-30 发布 / 2023-07-01 实施；6.2.3 公共/非公共网与冗余组网、6.2.4 接入认证、6.2.8 确定性传输与时间同步、6.3 设备管理、6.4 性能指标项（时延/吞吐量/时间同步精度/故障恢复时间， 无统一数值 ）；3.10 生存时间；附录 C 定位信号时延 ≤100 ms 示例、附录 D AGV 场景 1000 m 内 100 200 台并发、每台时延 ≤100 ms、移动速率 3.6 km/h 现行；SAC/TC 124 归口；第 2/3/6 部分尚未发布",
+   "url": "article.html?slug=industrial-router"
+  },
+  {
+   "id": 4090,
+   "slug": "industrial-router",
+   "article": "工业路由器产品综述：宽温宽压与冗余蜂窝回传，从链路预算与上行有效吞吐到双SIM切换与VPN边界",
+   "category": "network",
+   "categoryName": "网络与传输",
+   "section": "工业路由器产品综述 › 附录 A：标准与依据清单",
+   "text": "GB/T 42126.4-2026 《…第4部分：安全要求》 2026-05-25 发布 / 2026-12-01 实施 ；物理环境、通信网络、区域边界、计算环境与建设运维；8.1 有线与蜂窝边界访问和数据流应经无线接入网关设备；网关节点设备安全、抗数据重放 现行（刚实施） GB/T 42126.5-2024 《…第5部分：应用要求》 2024-04-25 发布 / 2024-11-01 实施 现行 GB/T 22239-2019 《网络安全等级保护基本要求》 2019-12-01 实施；三级 8.1.2.2 通信完整性与保密性、8.1.3.1 限制无线网络受控边界接入；附录 G 工业控制广域网加密认证、G.4 高可用约束 现行",
+   "url": "article.html?slug=industrial-router"
+  },
+  {
+   "id": 4091,
+   "slug": "industrial-router",
+   "article": "工业路由器产品综述：宽温宽压与冗余蜂窝回传，从链路预算与上行有效吞吐到双SIM切换与VPN边界",
+   "category": "network",
+   "categoryName": "网络与传输",
+   "section": "工业路由器产品综述 › 附录 A：标准与依据清单",
+   "text": "GB/T 44462.1 .4 《工业互联网企业网络安全》 .1 .3-2024 于 2025-01-01 实施（初始/基本/增强三级）；.4-2026 数据防护要求 2026-10-01 实施 现行 GB/T 38624.1-2020 《物联网 网关 第1部分：面向感知设备接入的网关技术要求》 2020-11-01 实施；接入管理、协议转换、数据处理、设备与标识管理、安全管理；修订征求意见稿拟增接入容量与审计 现行（修订中） GB/T 22451-2024 《无线通信设备电磁兼容性通用要求》 2024-11-28 发布 / 2025-06-01 实施，全部代替 2008 版 现行",
+   "url": "article.html?slug=industrial-router"
+  },
+  {
+   "id": 4092,
+   "slug": "industrial-router",
+   "article": "工业路由器产品综述：宽温宽压与冗余蜂窝回传，从链路预算与上行有效吞吐到双SIM切换与VPN边界",
+   "category": "network",
+   "categoryName": "网络与传输",
+   "section": "工业路由器产品综述 › 附录 A：标准与依据清单",
+   "text": "GB/T 19286-2015 / -2026 、 GB/T 19287-2016 / -2026 有线侧电信网络设备 EMC 与抗扰度；2026 版于 2027-04-01 实施 2015/2016 版现行，2026 版即将实施 YD/T 2583.18-2024 《蜂窝式移动通信设备电磁兼容性要求和测量方法 第18部分：5G 用户设备及其辅助设备》 2024-10-01 实施，CCC 实施规则引用；ESD 接触 ±2/±4 kV、空气 ±2/±4/±8 kV 现行",
+   "url": "article.html?slug=industrial-router"
+  },
+  {
+   "id": 4093,
+   "slug": "industrial-router",
+   "article": "工业路由器产品综述：宽温宽压与冗余蜂窝回传，从链路预算与上行有效吞吐到双SIM切换与VPN边界",
+   "category": "network",
+   "categoryName": "网络与传输",
+   "section": "工业路由器产品综述 › 附录 A：标准与依据清单",
+   "text": "YD/T 3988-2021 / 4110-2022 / 4664-2024 / 6548-2025 5G 通用模组技术要求第一/二阶段、模组可靠性（消费/工业/车规分级）、5G RedCap 模组 现行 YD/T 7400.3/.4/.9-2026 煤矿/钢铁/民航机场行业 EMC 要求，2027-01-01 实施 即将实施 GB/T 17626.2/.4/.5 ESD / EFT / 浪涌抗扰度试验方法；浪涌 1 4 级 0.5/1/2/4 kV，电源口 1.2/50 μs−8/20 μs 与通信口 10/700 μs 不可互换 现行",
+   "url": "article.html?slug=industrial-router"
+  },
+  {
+   "id": 4094,
+   "slug": "industrial-router",
+   "article": "工业路由器产品综述：宽温宽压与冗余蜂窝回传，从链路预算与上行有效吞吐到双SIM切换与VPN边界",
+   "category": "network",
+   "categoryName": "网络与传输",
+   "section": "工业路由器产品综述 › 附录 A：标准与依据清单",
+   "text": "GB/T 2423 系列 / GB/T 4208-2017（含 XG1-2024）/ GB 4943.1-2022 高低温与湿热试验、IP 防护等级（IP67 为 1 m/30 min）、信息技术与通信设备安全 现行 《无线电发射设备管理规定》 （2023-07-01 施行）、 《电信条例》第 53 条 SRRC 型号核准（CMIIT ID，15 个工作日决定，证有效期 2 5 年）、进网许可（60 日决定，无线电通信设备须 ≥3 个月进网试验）；整机核准不可由模组核准豁免 强制准入",
+   "url": "article.html?slug=industrial-router"
+  },
+  {
+   "id": 4095,
+   "slug": "industrial-router",
+   "article": "工业路由器产品综述：宽温宽压与冗余蜂窝回传，从链路预算与上行有效吞吐到双SIM切换与VPN边界",
+   "category": "network",
+   "categoryName": "网络与传输",
+   "section": "工业路由器产品综述 › 附录 A：标准与依据清单",
+   "text": "厂商数据手册与白皮书（Advantech ICR 系列、WLINK G 系列等） Cat.4 150/50 Mbps、5G 峰值、−30 +75 ℃、7.5 32 V 宽压、双 SIM、IPsec/WireGuard/OpenVPN、IEC 62443-4-2 SL2 认证 厂商口径，未独立复现 ，以对应机型当期手册与检测报告为准",
+   "url": "article.html?slug=industrial-router"
+  },
+  {
+   "id": 4096,
+   "slug": "industrial-router",
+   "article": "工业路由器产品综述：宽温宽压与冗余蜂窝回传，从链路预算与上行有效吞吐到双SIM切换与VPN边界",
+   "category": "network",
+   "categoryName": "网络与传输",
+   "section": "工业路由器产品综述 › 附录 B：选型与验收核对清单",
+   "text": "业务清单逐项写明最大时延、吞吐量、故障恢复时间与生存时间（GB/T 42126.1-2022 6.4 / 3.10）； 最远/最遮挡点位做 FSPL 与 RSRP 链路预算，确认频段、天线增益与馈线损耗； 上行有效吞吐按「峰值 × 空口效率 × 封装效率」核算，视频按上行与突发系数定路数； VPN 加密按小包 pps 与 CPU 能力实测，不只测大包 Mbps； 冗余方案按业务生存时间选择：双 SIM 仅保不断联，闭环控制留本地； 直流输入按峰值发射电流核算末端压降与备电容量、瞬时电流； 户外箱体核对 IP65/IP67 试验条件、密闭壳满载温升与降额曲线；",
+   "url": "article.html?slug=industrial-router"
+  },
+  {
+   "id": 4097,
+   "slug": "industrial-router",
+   "article": "工业路由器产品综述：宽温宽压与冗余蜂窝回传，从链路预算与上行有效吞吐到双SIM切换与VPN边界",
+   "category": "network",
+   "categoryName": "网络与传输",
+   "section": "工业路由器产品综述 › 附录 B：选型与验收核对清单",
+   "text": "查验 CMIIT ID、进网许可证、逐项 EMC/环境试验报告（含样机型号与版本）； 安全基线：关闭 WAN 管理口、双向证书、白名单、固件签名与 A/B 分区回滚； 现场验收：含重传的最大时延、丢包率、断链切换实测耗时、日志上送与远程升级回滚演练。",
+   "url": "article.html?slug=industrial-router"
+  },
+  {
+   "id": 4098,
+   "slug": "industrial-router",
+   "article": "工业路由器产品综述：宽温宽压与冗余蜂窝回传，从链路预算与上行有效吞吐到双SIM切换与VPN边界",
+   "category": "network",
+   "categoryName": "网络与传输",
+   "section": "工业路由器产品综述 › 附录 C：术语与缩略语",
+   "text": "缩写 全称 / 含义 Cat.1 / Cat.4 / Cat.6 LTE UE Category，对应不同的物理层峰值速率与调制/载波能力 eMBB / URLLC / mMTC 5G 三大场景：增强移动宽带 / 超高可靠低时延通信 / 海量机器类通信 EIRP Equivalent Isotropic Radiated Power，等效全向辐射功率，须符合型号核准 APN / PDP Access Point Name / Packet Data Protocol，蜂窝数据接入点与承载上下文 CGNAT Carrier-Grade NAT，运营商级 NAT，导致公网入站连接不可达",
+   "url": "article.html?slug=industrial-router"
+  },
+  {
+   "id": 4099,
+   "slug": "industrial-router",
+   "article": "工业路由器产品综述：宽温宽压与冗余蜂窝回传，从链路预算与上行有效吞吐到双SIM切换与VPN边界",
+   "category": "network",
+   "categoryName": "网络与传输",
+   "section": "工业路由器产品综述 › 附录 C：术语与缩略语",
+   "text": "FSPL / RSRP / SINR 自由空间路径损耗 / 参考信号接收功率 / 信干噪比 SPD / GPR Surge Protective Device / Ground Potential Rise，浪涌保护器 / 地电位升 SRRC / CMIIT ID 国家无线电型号核准 / 核准代码标识 Zero-Touch 零接触上线：设备序列号绑定模板、自动签发证书与批量配置",
+   "url": "article.html?slug=industrial-router"
+  },
+  {
+   "id": 4100,
+   "slug": "industrial-router",
+   "article": "工业路由器产品综述：宽温宽压与冗余蜂窝回传，从链路预算与上行有效吞吐到双SIM切换与VPN边界",
+   "category": "network",
+   "categoryName": "网络与传输",
+   "section": "工业路由器产品综述 › 附录 D：关键公式汇总",
+   "text": "用途 公式 自由空间路径损耗 $\\mathrm{FSPL}=32.44+20\\lg f {\\mathrm{MHz}}+20\\lg d {\\mathrm{km}}$ 等效全向辐射功率 $\\mathrm{EIRP}=P {\\mathrm{TX}}+G {\\mathrm{ant}}-L {\\mathrm{feed}}$ 接收信号估算 $\\mathrm{RSRP}\\approx\\mathrm{EIRP}-\\mathrm{FSPL}-L {\\mathrm{shadow}}$ 频段覆盖半径比 $d 1/d 2=10^{\\Delta L/(10n)}$，$n$ 为路径损耗指数",
+   "url": "article.html?slug=industrial-router"
+  },
+  {
+   "id": 4101,
+   "slug": "industrial-router",
+   "article": "工业路由器产品综述：宽温宽压与冗余蜂窝回传，从链路预算与上行有效吞吐到双SIM切换与VPN边界",
+   "category": "network",
+   "categoryName": "网络与传输",
+   "section": "工业路由器产品综述 › 附录 D：关键公式汇总",
+   "text": "有效业务吞吐 $R {\\mathrm{eff}}=R {\\mathrm{UL,peak}}\\eta {\\mathrm{air}}\\eta {\\mathrm{enc}}$ 封装效率 $\\eta {\\mathrm{enc}}=L {\\mathrm{pay}}/(L {\\mathrm{pay}}+L {\\mathrm{enc}})$ 双链路可用度 $A 2=1-(1-A 1)(1-A 2')$（近似独立失效） 年停机时长 $t {\\mathrm{down}}=8760(1-A)\\ \\mathrm{h}$ 心跳日流量 $V {\\mathrm{day}}=L {\\mathrm{hb}}\\cdot86400/T {\\mathrm{hb}}$",
+   "url": "article.html?slug=industrial-router"
+  },
+  {
+   "id": 4102,
+   "slug": "industrial-router",
+   "article": "工业路由器产品综述：宽温宽压与冗余蜂窝回传，从链路预算与上行有效吞吐到双SIM切换与VPN边界",
+   "category": "network",
+   "categoryName": "网络与传输",
+   "section": "工业路由器产品综述 › 附录 D：关键公式汇总",
+   "text": "串口轮询时长 $t {\\mathrm{poll}}=N(L {\\mathrm{req}}+L {\\mathrm{rsp}})\\times10/B {\\mathrm{ps}}+N\\,t {\\mathrm{RTT}}$ 直流线路压降 $\\Delta U=I\\cdot2\\rho L/S$ 可用备电能量 $E {\\mathrm{use}}=U\\,C\\,k {\\mathrm{DoD}}\\eta {\\mathrm{DC}}$，续航 $t=E {\\mathrm{use}}/P {\\mathrm{avg}}$ 密闭壳自然温升 $\\Delta T=P {\\mathrm{heat}}/(hA)$",
+   "url": "article.html?slug=industrial-router"
+  },
+  {
+   "id": 4103,
+   "slug": "industrial-router",
+   "article": "工业路由器产品综述：宽温宽压与冗余蜂窝回传，从链路预算与上行有效吞吐到双SIM切换与VPN边界",
+   "category": "network",
+   "categoryName": "网络与传输",
+   "section": "工业路由器产品综述 › 附录 D：关键公式汇总",
+   "text": "雷击地电位升 $U {\\mathrm{GPR}}=I {\\mathrm{lightning}}R g$",
+   "url": "article.html?slug=industrial-router"
   }
  ]
 }
