@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-25 12:14:38",
+ "generatedAt": "2026-12-29 11:56:59",
  "site": {
   "title": "硬见 · 智能硬件产品笔记",
   "subtitle": "一套面向工程端的产品拆解笔记：从原理、参数到落地案例",
@@ -510,6 +510,14 @@
    "categoryName": "供电与环境",
    "url": "article.html?slug=room-environment-monitor",
    "chunks": 92
+  },
+  {
+   "slug": "poe-switch",
+   "title": "PoE 交换机产品综述：单根网线同传数据与电力，从 PSE 与 PD 功率口径到整机预算与 100 米压降",
+   "category": "network",
+   "categoryName": "网络与传输",
+   "url": "article.html?slug=poe-switch",
+   "chunks": 68
   }
  ],
  "chunks": [
@@ -40012,6 +40020,686 @@
    "section": "机房动力环境监控主机产品综述 › 九、附录 › 附录 D：关键公式汇总",
    "text": "可用度 $A=\\mathrm{MTBF}/(\\mathrm{MTBF}+\\mathrm{MTTR})$ PUE 误差传播 $\\delta\\,\\mathrm{PUE}/\\mathrm{PUE}\\approx\\sqrt{(\\delta P {\\mathrm{total}}/P {\\mathrm{total}})^2+(\\delta P {\\mathrm{IT}}/P {\\mathrm{IT}})^2}$ 审计日志容量 $S {\\mathrm{log}}=N {\\mathrm{events}}B {\\mathrm{event}}$",
    "url": "article.html?slug=room-environment-monitor"
+  },
+  {
+   "id": 3950,
+   "slug": "poe-switch",
+   "article": "PoE 交换机产品综述：单根网线同传数据与电力，从 PSE 与 PD 功率口径到整机预算与 100 米压降",
+   "category": "network",
+   "categoryName": "网络与传输",
+   "section": "PoE 交换机产品综述：单根网线同传数据与电力，从 PSE 与 PD 功率口径到整机预算与 100 米压降",
+   "text": "概念图：左侧是供电侧——弱电间机柜内的 PoE 交换机从 AC/UPS 取电，经 PSE 供电模块按端口输出 44 57 V 直流；中部是一根 Cat6 双绞线同时承载以太网数据帧与直流电力，标注检测、分级、上电、MPS 四步握手与「PSE 输出 ≠ PD 到手」的线损；右侧是受电侧——枪机、球机、面板 AP、门禁与可视对讲等 PD 终端，绿色为数据与电力同缆、橙色为预算上限与过载优先级、红色虚线为「非标被动 PoE 禁止混接」的红线。示意图。",
+   "url": "article.html?slug=poe-switch"
+  },
+  {
+   "id": 3951,
+   "slug": "poe-switch",
+   "article": "PoE 交换机产品综述：单根网线同传数据与电力，从 PSE 与 PD 功率口径到整机预算与 100 米压降",
+   "category": "network",
+   "categoryName": "网络与传输",
+   "section": "PoE 交换机产品综述 › 〇 一句话定位",
+   "text": "PoE 交换机（Power over Ethernet Switch，工程上常称「以太网供电交换机」「POE 供电交换机」「PoE 接入交换机」「PSE 交换机」）是 在单根双绞线网线上同时传输以太网数据与 44 57 V 直流电的接入层交换设备 ：它把供电端 PSE 的探测、分级、功率分配、限流与断电保护做进每一个电口，让摄像机、无线 AP、IP 电话、门禁读卡器与可视对讲终端不必再单独拉 220 V 电源线与安装插座。",
+   "url": "article.html?slug=poe-switch"
+  },
+  {
+   "id": 3952,
+   "slug": "poe-switch",
+   "article": "PoE 交换机产品综述：单根网线同传数据与电力，从 PSE 与 PD 功率口径到整机预算与 100 米压降",
+   "category": "network",
+   "categoryName": "网络与传输",
+   "section": "PoE 交换机产品综述 › 〇 一句话定位",
+   "text": "它不替代核心/汇聚交换机的三层路由与 TCP/IP 转发策略（那是交换机本体与网络规划的事），也不替代 UPS 与配电箱（它自己是 UPS 与配电的下游负载），更不替代光电混合缆与光纤中继（100 m 是它不可突破的供电边界）。它只回答一个极具体的问题： 在 100 m 铜缆信道内，怎么把确定的功率安全送到确定的端口，且不烧设备、不掉电、不因预算超额让后面的端口悄悄罢工。",
+   "url": "article.html?slug=poe-switch"
+  },
+  {
+   "id": 3953,
+   "slug": "poe-switch",
+   "article": "PoE 交换机产品综述：单根网线同传数据与电力，从 PSE 与 PD 功率口径到整机预算与 100 米压降",
+   "category": "network",
+   "categoryName": "网络与传输",
+   "section": "PoE 交换机产品综述 › 〇 一句话定位",
+   "text": "本篇与 network 分类及相邻分类既有文章的明确分工 ：《工业以太网交换机》管宽温、导轨安装、ERPS/MRP 环网冗余、EMC 与网络可用性，PoE 只是其可选功能之一；《光纤收发器》与《无线网桥》解决的是传输介质与超距/跨障碍问题；《智能照明控制系统》里出现的 PoE 灯具（DC 44 57 V、≤90 W）是 用电侧 的 LPD 合规与调光逻辑；《AI 边缘计算终端》里「PoE at 不够、bt 才行」也是从受电盒的角度核算。",
+   "url": "article.html?slug=poe-switch"
+  },
+  {
+   "id": 3954,
+   "slug": "poe-switch",
+   "article": "PoE 交换机产品综述：单根网线同传数据与电力，从 PSE 与 PD 功率口径到整机预算与 100 米压降",
+   "category": "network",
+   "categoryName": "网络与传输",
+   "section": "PoE 交换机产品综述 › 〇 一句话定位",
+   "text": "本篇只写 供电侧交换机本体 ：从四档 Type/Class 反推 PSE 与 PD 两端功率口径、从线阻与温度反推末端可用功率、从分级静态预留与 GuardBand 反推整机预算、从 25 kΩ 探测签名反推非标 PoE 的风险边界、从供电优先级反推过载时谁先被断电。",
+   "url": "article.html?slug=poe-switch"
+  },
+  {
+   "id": 3955,
+   "slug": "poe-switch",
+   "article": "PoE 交换机产品综述：单根网线同传数据与电力，从 PSE 与 PD 功率口径到整机预算与 100 米压降",
+   "category": "network",
+   "categoryName": "网络与传输",
+   "section": "PoE 交换机产品综述 › 〇 一句话定位",
+   "text": "反直觉点一：规格书上的「单口 30 W / 90 W」是 PSE 端口输出，不是终端能拿到的功率。 IEEE 802.3af 的 15.4 W 对应 PD 保证可用 12.95 W，802.3at 的 30 W 对应 25.5 W，802.3bt Type 4 的 90 W 对应 71.3 W。差额 2.45 W / 4.5 W / 18.7 W 不是厂商偷工减料，而是 标准按 100 m 最坏信道预留的线损预算 （算例 1 用电压跌落与最大电流把它精确反推出来）。拿 PSE 数字去选终端，等于凭空多算了 15% 21% 的功率，这正是「摄像头能上线、一开红外就重启」的根源。",
+   "url": "article.html?slug=poe-switch"
+  },
+  {
+   "id": 3956,
+   "slug": "poe-switch",
+   "article": "PoE 交换机产品综述：单根网线同传数据与电力，从 PSE 与 PD 功率口径到整机预算与 100 米压降",
+   "category": "network",
+   "categoryName": "网络与传输",
+   "section": "PoE 交换机产品综述 › 〇 一句话定位",
+   "text": "反直觉点二：降速能把数据拉到 180 m 甚至 250 m，却救不了供电。 部分厂商白皮书给出 1 Gbps 120 m / 100 Mbps 180 m / 10 Mbps 250 m（CAT5e 及以上，厂商口径），但降速只放宽了数据眼图与插入损耗，直流回路电阻却随距离线性增长。算例 11 会算出：100 m Cat6 在 802.3at 下压降 4.5 V 尚有余量，拉到 180 m 压降 8.1 V 已超过标准允许的 7.5 V，PD 端电压跌破 42.5 V 下限—— 链路灯亮、数据能通，球机却反复掉电 。所以「超远 PoE」的正解是中继或光电混合缆，不是把端口锁到 10 Mbps。",
+   "url": "article.html?slug=poe-switch"
+  },
+  {
+   "id": 3957,
+   "slug": "poe-switch",
+   "article": "PoE 交换机产品综述：单根网线同传数据与电力，从 PSE 与 PD 功率口径到整机预算与 100 米压降",
+   "category": "network",
+   "categoryName": "网络与传输",
+   "section": "PoE 交换机产品综述 › 〇 一句话定位",
+   "text": "反直觉点三：整机预算按「分级静态预留」扣减，不是按实时平均功耗；剩余功率跌破 GuardBand 时后面的端口直接不给电。 一台 24 口 PoE 交换机铭牌预算 400 W，接 16 台 Class 4 AP（30 W/口）+ 8 台 Class 3 枪机（15.4 W/口）需要 603.2 W，不是「性能略微下降」，而是 插到某一个口之后，后面的设备根本不上电 （H3C 配置手册把这一门槛写成 GuardBand）。",
+   "url": "article.html?slug=poe-switch"
+  },
+  {
+   "id": 3958,
+   "slug": "poe-switch",
+   "article": "PoE 交换机产品综述：单根网线同传数据与电力，从 PSE 与 PD 功率口径到整机预算与 100 米压降",
+   "category": "network",
+   "categoryName": "网络与传输",
+   "section": "PoE 交换机产品综述 › 〇 一句话定位",
+   "text": "反过来，若交换机支持 LLDP 动态分配、且 24 台 AP 实际峰值只有 12 W，静态预留 720 W 与动态实耗 331 W 之间能差出 389 W（算例 2）——买设备时问清「静态还是动态」，比多买 300 W 电源更划算。",
+   "url": "article.html?slug=poe-switch"
+  },
+  {
+   "id": 3959,
+   "slug": "poe-switch",
+   "article": "PoE 交换机产品综述：单根网线同传数据与电力，从 PSE 与 PD 功率口径到整机预算与 100 米压降",
+   "category": "network",
+   "categoryName": "网络与传输",
+   "section": "PoE 交换机产品综述 › 〇 一句话定位",
+   "text": "反直觉点四：非标「被动 PoE」不是便宜的标准 PoE，而是一根没有保险的 48 V 电源线。 标准 PSE 上电前只施加 2.8 10 V、170 260 µA 的受限探测信号，要求对端呈现约 25 kΩ 受电特征电阻才升到工作电压；被动注入器直接把固定 24 V/48 V 常开灌上网线，不探测、不分级、不限流。把它插到普通 PC 网卡或无 PoE 保护的交换机端口，≈46 V 直流会直接加到数据线对上（算例 8）；反过来被动 24 V 设备接标准 PSE 则因无签名而根本起不来。 新工程一律只用 IEEE 802.3af/at/bt 标准 PSE ，被动 PoE 仅限厂家成套配套并单独标注。 ---",
+   "url": "article.html?slug=poe-switch"
+  },
+  {
+   "id": 3960,
+   "slug": "poe-switch",
+   "article": "PoE 交换机产品综述：单根网线同传数据与电力，从 PSE 与 PD 功率口径到整机预算与 100 米压降",
+   "category": "network",
+   "categoryName": "网络与传输",
+   "section": "PoE 交换机产品综述 › 一、产品设计方案 › 1.1 把一句话拆成四个工程约束",
+   "text": "约束 标准 / 工程口径 落到交换机设计 先认人再送电 IEEE 802.3af Clause 33 / 802.3bt Clause 145：检测 → 分级 → 上电 → 维持功率签名（MPS） 每口独立 PSE 控制芯片 + 25 kΩ 签名检测 + 分级电流解码 + 拔线/短路/过流自动断电 功率算得清 Type 1 4 的 PSE 输出 15.4 / 30 / 60 / 90 W，PD 保证可用 12.95 / 25.5 / 51 / 71.3 W 分级静态预留 + LLDP 动态协商 + 整机预算池 + GuardBand + Critical/High/Low 优先级",
+   "url": "article.html?slug=poe-switch"
+  },
+  {
+   "id": 3961,
+   "slug": "poe-switch",
+   "article": "PoE 交换机产品综述：单根网线同传数据与电力，从 PSE 与 PD 功率口径到整机预算与 100 米压降",
+   "category": "network",
+   "categoryName": "网络与传输",
+   "section": "PoE 交换机产品综述 › 一、产品设计方案 › 1.1 把一句话拆成四个工程约束",
+   "text": "100 m 送得到 GB 50311-2016：铜缆信道 ≤100 m（水平缆线 ≤90 m + 跳线 ≤10 m）；at/bt 要求 Cat5e 及以上 低压降线对驱动（Mode A/B 两对并联、4PPoE 四对并联）、端口功率回读、超距降额提示 不添乱、不烧口 IEEE 802.3 受限探测 / 限流 / MPS；GB/T 50312-2016 永久链路与直流电阻不平衡验收；IEC 61000-4-5 浪涌 浪涌保护（户外点位 4 6 kV 厂商口径）、电源 N+1 冗余、温度监控降额、非标口物理标识",
+   "url": "article.html?slug=poe-switch"
+  },
+  {
+   "id": 3962,
+   "slug": "poe-switch",
+   "article": "PoE 交换机产品综述：单根网线同传数据与电力，从 PSE 与 PD 功率口径到整机预算与 100 米压降",
+   "category": "network",
+   "categoryName": "网络与传输",
+   "section": "PoE 交换机产品综述 › 一、产品设计方案 › 1.2 四档 Type 与八个 Class：先把两套功率口径分开",
+   "text": "PoE 的功率数字分成 PSE 端口输出上限 与 PD 电源接口（PI）保证可用下限 两栏，两者差额即标准假定的信道损耗。下表的数值取自 IEEE 802.3af-2003（Type 1，Clause 33）、802.3at-2009（Type 2，Clause 33）与 802.3bt-2018（Type 3/4，Clause 145）： 常用名 IEEE 标准 / Type Class PSE 口输出 PD 保证可用 供电线对 PSE 电压 PD 最低电压 单对最大电流 典型终端",
+   "url": "article.html?slug=poe-switch"
+  },
+  {
+   "id": 3963,
+   "slug": "poe-switch",
+   "article": "PoE 交换机产品综述：单根网线同传数据与电力，从 PSE 与 PD 功率口径到整机预算与 100 米压降",
+   "category": "network",
+   "categoryName": "网络与传输",
+   "section": "PoE 交换机产品综述 › 一、产品设计方案 › 1.2 四档 Type 与八个 Class：先把两套功率口径分开",
+   "text": "PoE 802.3af / Type 1 0 3 ≤15.4 W 12.95 W（Class 3 = 13.0 W） 2 对 44 57 V 37 V 350 mA 固定枪机、IP 电话、读卡器 PoE+ 802.3at / Type 2 4 ≤30 W 25.5 W 2 对 50 57 V 42.5 V 600 mA 红外球机、双频 AP、可视对讲 PoE++ 802.3bt / Type 3 5 / 6 45 / 60 W 40 / 51 W 4 对（4PPoE） 50 57 V 42.5 V 600 mA 高功率云台、Wi-Fi 6 AP、视频会议终端",
+   "url": "article.html?slug=poe-switch"
+  },
+  {
+   "id": 3964,
+   "slug": "poe-switch",
+   "article": "PoE 交换机产品综述：单根网线同传数据与电力，从 PSE 与 PD 功率口径到整机预算与 100 米压降",
+   "category": "network",
+   "categoryName": "网络与传输",
+   "section": "PoE 交换机产品综述 › 一、产品设计方案 › 1.2 四档 Type 与八个 Class：先把两套功率口径分开",
+   "text": "PoE++ 802.3bt / Type 4 7 / 8 75 / 90 W 62 / 71.3 W 4 对（4PPoE） 52 57 V 41.1 V 960 mA 带加热器重型球机、5G 小基站、大屏 口径提醒 ：Type 3 允许「2 对或 4 对」的说法出现在部分厂商资料中，但 Class 5/6 要到 45/60 W，2 对线在 600 mA 上限下最多只能送 30 W，因此 实际必然走 4 对供电 ；工程选型直接按「bt = 4 对线」处理即可。Class 0 是「不分级」，PSE 按 15.4 W 预留；向上兼容成立（bt PSE 可带 af PD），但 向下兼容不会凭空生出功率 （af PSE 带不动 at PD）。",
+   "url": "article.html?slug=poe-switch"
+  },
+  {
+   "id": 3965,
+   "slug": "poe-switch",
+   "article": "PoE 交换机产品综述：单根网线同传数据与电力，从 PSE 与 PD 功率口径到整机预算与 100 米压降",
+   "category": "network",
+   "categoryName": "网络与传输",
+   "section": "PoE 交换机产品综述 › 一、产品设计方案 › 1.3 上电前的四步握手：为什么标准 PoE 不会烧普通网卡",
+   "text": "802.3bt 还允许 PD 通过 LLDP（Link Layer Discovery Protocol） 在链路层申报更精确的实耗功率，PSE 据此重算分配值；这也是「动态分配」型交换机能把预算利用率拉高的前提。整个过程对端若是普通电脑网卡、打印机或非 PoE 交换机，因测不到 25 kΩ 签名，PSE 永远不会输出工作电压。",
+   "url": "article.html?slug=poe-switch"
+  },
+  {
+   "id": 3966,
+   "slug": "poe-switch",
+   "article": "PoE 交换机产品综述：单根网线同传数据与电力，从 PSE 与 PD 功率口径到整机预算与 100 米压降",
+   "category": "network",
+   "categoryName": "网络与传输",
+   "section": "PoE 交换机产品综述 › 一、产品设计方案 › 1.4 系统架构图",
+   "text": "图 1：PoE 交换机系统架构 （AC/UPS 输入 → PSE 供电与分配引擎 + 交换转发引擎 → 四档电口与上行口 → 受电终端，以及非标被动 PoE 边界） ---",
+   "url": "article.html?slug=poe-switch"
+  },
+  {
+   "id": 3967,
+   "slug": "poe-switch",
+   "article": "PoE 交换机产品综述：单根网线同传数据与电力，从 PSE 与 PD 功率口径到整机预算与 100 米压降",
+   "category": "network",
+   "categoryName": "网络与传输",
+   "section": "PoE 交换机产品综述 › 二、核心参数与选型 › 2.1 关键参数清单（14 项）",
+   "text": "# 参数 标准 / 工程口径 工程含义与踩坑点 1 单口输出与 PD 可用 af 15.4/12.95 W；at 30/25.5 W；bt T3 60/51 W、T4 90/71.3 W 必须用 PD 侧数字对终端铭牌，PSE 侧数字对交换机预算（算例 1） 2 供电线对 af/at 用 2 对（Mode A: 1/2+、3/6−；Mode B: 4/5+、7/8−）；bt 4PPoE 用 4 对（1/2+4/5、3/6+7/8） 只压 2 对线不可能送出 bt 功率，千兆还会降为百兆（算例 9）",
+   "url": "article.html?slug=poe-switch"
+  },
+  {
+   "id": 3968,
+   "slug": "poe-switch",
+   "article": "PoE 交换机产品综述：单根网线同传数据与电力，从 PSE 与 PD 功率口径到整机预算与 100 米压降",
+   "category": "network",
+   "categoryName": "网络与传输",
+   "section": "PoE 交换机产品综述 › 二、核心参数与选型 › 2.1 关键参数清单（14 项）",
+   "text": "3 整机 PoE 预算 铭牌值，常远小于「端口数 × 单口上限」；对应单电源还是双电源配置要问清 24 口每口 30 W 理论需 720 W，常见预算仅 370 400 W（算例 2、6） 4 分配方式 静态分级预留 vs 动态 LLDP 协商；剩余功率 <GuardBand 时拒供 同类低实耗负载用动态可省近半预算，混载场景必须按静态核（算例 2） 5 高档位端口分布 同一机型可能「前 8 口 bt + 后 16 口 at」；缺省单口上限可能锁 30 W 10 台 60 W 设备接 8 个 bt 口必然不够；部分机型需命令行放开 max-power（厂商口径）",
+   "url": "article.html?slug=poe-switch"
+  },
+  {
+   "id": 3969,
+   "slug": "poe-switch",
+   "article": "PoE 交换机产品综述：单根网线同传数据与电力，从 PSE 与 PD 功率口径到整机预算与 100 米压降",
+   "category": "network",
+   "categoryName": "网络与传输",
+   "section": "PoE 交换机产品综述 › 二、核心参数与选型 › 2.1 关键参数清单（14 项）",
+   "text": "6 过载优先级 常见 Critical / High / Low 三档，缺省 Low 门禁、主干 AP 设高优先级，否则过载时被切的是最不该断的口（算例 6） 7 供电电压窗口 af 44 57 V / at 50 57 V / bt T4 52 57 V；PD 端下限 37 / 42.5 / 41.1 V 末端电压是验收实测项，不能只看交换机侧有没有 48 V（算例 3、14） 8 信道直流电阻 IEEE 对 100 m Cat5e 环路电阻：af ≤20 Ω、at/bt ≤12.5 Ω/对 铜包铝（CCA）电阻约纯铜 2.5 3 倍，100 m 直接跌破 PD 下限（算例 3）",
+   "url": "article.html?slug=poe-switch"
+  },
+  {
+   "id": 3970,
+   "slug": "poe-switch",
+   "article": "PoE 交换机产品综述：单根网线同传数据与电力，从 PSE 与 PD 功率口径到整机预算与 100 米压降",
+   "category": "network",
+   "categoryName": "网络与传输",
+   "section": "PoE 交换机产品综述 › 二、核心参数与选型 › 2.1 关键参数清单（14 项）",
+   "text": "9 线缆类别与线径 at/bt 要求 Cat5e 及以上；新建建议 Cat6/Cat6A、23 AWG 无氧铜 线径越粗线损越小，4PPoE 线束发热也更容易控制 10 信道长度与温度降额 GB 50311-2016：铜缆信道 ≤100 m；表 3.7.8 UTP 20 40 ℃ 每升 1 ℃ 距离 −0.4%、40 60 ℃ −0.6% 桥架/机柜高温同时抬高铜阻与缩短有效距离（算例 4） 11 线束散热 铜阻温度系数 α≈0.00393/℃；bt 满功率每根线损可达 18.7 W 24 根满 bt 成捆 ≈449 W 热量憋在桥架里，需限填充率与分组绑扎（算例 5）",
+   "url": "article.html?slug=poe-switch"
+  },
+  {
+   "id": 3971,
+   "slug": "poe-switch",
+   "article": "PoE 交换机产品综述：单根网线同传数据与电力，从 PSE 与 PD 功率口径到整机预算与 100 米压降",
+   "category": "network",
+   "categoryName": "网络与传输",
+   "section": "PoE 交换机产品综述 › 二、核心参数与选型 › 2.1 关键参数清单（14 项）",
+   "text": "12 电源冗余与输入功率 满负载 AC 输入 ≈整机 PoE 预算 / 0.92；1+1 或 N+1 双电源 单电源故障=全部 PD 同时掉电；与 UPS 容量联动核算（算例 10） 13 转发与上行能力 线速背板带宽 ≥端口数 × 2 × 速率；上联带宽按码流并预留突发 供电预算与转发能力是两张独立的账（算例 7） 14 防护与验收 户外点位 4 6 kV 浪涌（厂商口径）；GB/T 50312-2016 永久链路认证 + 直流电阻不平衡 通断测试全绿不等于能通过 PoE 满负载验收（算例 14）",
+   "url": "article.html?slug=poe-switch"
+  },
+  {
+   "id": 3972,
+   "slug": "poe-switch",
+   "article": "PoE 交换机产品综述：单根网线同传数据与电力，从 PSE 与 PD 功率口径到整机预算与 100 米压降",
+   "category": "network",
+   "categoryName": "网络与传输",
+   "section": "PoE 交换机产品综述 › 二、核心参数与选型 › 2.2 选型五步法（先把账算完再下单）",
+   "text": "列 PD 清单 ：逐点位抄终端铭牌的「最大功耗」与「PoE 标准/Class」，含红外、加热、云台启动等峰值工况，乘 1.3 作为单口选型余量（算例 13）。 定单口档位 ：按 PD 峰值 × 线损系数落到 af / at / bt；确认高档位端口数量足够，并核对缺省 max-power 是否需配置放开。 算整机预算 ：静态按分级上限求和（$\\sum P {\\mathrm{class}}$），动态按 LLDP 申报值求和；再补线损与 GuardBand，与铭牌 PoE 总预算比对（算例 2、6）。 核线缆与距离 ：Cat6 23 AWG 无氧铜、信道 ≤100 m，最远点位按算例 3 复算压降；超距直接改中继/光电混合缆，不赌降速。",
+   "url": "article.html?slug=poe-switch"
+  },
+  {
+   "id": 3973,
+   "slug": "poe-switch",
+   "article": "PoE 交换机产品综述：单根网线同传数据与电力，从 PSE 与 PD 功率口径到整机预算与 100 米压降",
+   "category": "network",
+   "categoryName": "网络与传输",
+   "section": "PoE 交换机产品综述 › 二、核心参数与选型 › 2.2 选型五步法（先把账算完再下单）",
+   "text": "核电源、散热与上行 ：双电源 + UPS 容量、机柜配电与风量、上联带宽与缓存（算例 7、10、12）。",
+   "url": "article.html?slug=poe-switch"
+  },
+  {
+   "id": 3974,
+   "slug": "poe-switch",
+   "article": "PoE 交换机产品综述：单根网线同传数据与电力，从 PSE 与 PD 功率口径到整机预算与 100 米压降",
+   "category": "network",
+   "categoryName": "网络与传输",
+   "section": "PoE 交换机产品综述 › 二、核心参数与选型 › 2.3 PSE 功率阶梯与信道损耗",
+   "text": "图 2：四档 PoE 的 PSE 输出 vs PD 保证可用功率，以及线损/压降对照 （图中橙帽为标准预留的信道损耗，右面板为 100 m Cat6 在 at 档下的压降分解） ---",
+   "url": "article.html?slug=poe-switch"
+  },
+  {
+   "id": 3975,
+   "slug": "poe-switch",
+   "article": "PoE 交换机产品综述：单根网线同传数据与电力，从 PSE 与 PD 功率口径到整机预算与 100 米压降",
+   "category": "network",
+   "categoryName": "网络与传输",
+   "section": "PoE 交换机产品综述 › 三、技术原理 › 3.1 直流回路模型：PSE 与 PD 之间的差额从哪来",
+   "text": "把一对供电线对等效成一段直流电阻 $R {\\mathrm{loop}}$（两根导体之和），标准给出的 PSE 最低电压 $U {\\mathrm{PSE,min}}$ 与 PD 最低工作电压 $U {\\mathrm{PD,min}}$ 之差，就是允许的最大线路压降： $$\\Delta U {\\max}=U {\\mathrm{PSE,min}}-U {\\mathrm{PD,min}},\\qquad R {\\mathrm{loop,max}}=\\frac{\\Delta U {\\max}}{I {\\max}},\\qquad P {\\mathrm{loss}}=I^2 R {\\mathrm{eq}}$$",
+   "url": "article.html?slug=poe-switch"
+  },
+  {
+   "id": 3976,
+   "slug": "poe-switch",
+   "article": "PoE 交换机产品综述：单根网线同传数据与电力，从 PSE 与 PD 功率口径到整机预算与 100 米压降",
+   "category": "network",
+   "categoryName": "网络与传输",
+   "section": "PoE 交换机产品综述 › 三、技术原理 › 3.1 直流回路模型：PSE 与 PD 之间的差额从哪来",
+   "text": "两对线并联供电时等效环路电阻减半（$R {\\mathrm{eq}}=R {\\mathrm{loop}}/2$）；四对并联时 $R {\\mathrm{eq}}=R {\\mathrm{loop}}/4$，这正是 802.3bt 用「加线对」而非「抬电压」把功率从 30 W 推到 90 W 的物理根源。导体直流电阻还随温度变化： $$R(T)=R {20}\\,[1+\\alpha(T-20)],\\qquad \\alpha {\\mathrm{Cu}}\\approx 3.93\\times10^{-3}\\ \\mathrm{K}^{-1}$$",
+   "url": "article.html?slug=poe-switch"
+  },
+  {
+   "id": 3977,
+   "slug": "poe-switch",
+   "article": "PoE 交换机产品综述：单根网线同传数据与电力，从 PSE 与 PD 功率口径到整机预算与 100 米压降",
+   "category": "network",
+   "categoryName": "网络与传输",
+   "section": "PoE 交换机产品综述 › 三、技术原理 › 3.2 十二笔原创工程算例",
+   "text": "以下算例均为 工程推演 / 演示估算 ，cited 的标准数值标注来源，厂商口径单独标注；不对应任何具体项目或机型。 【原创算例 1】2.45 W / 4.5 W / 18.7 W：从电压窗口反推标准的线损预算",
+   "url": "article.html?slug=poe-switch"
+  },
+  {
+   "id": 3978,
+   "slug": "poe-switch",
+   "article": "PoE 交换机产品综述：单根网线同传数据与电力，从 PSE 与 PD 功率口径到整机预算与 100 米压降",
+   "category": "network",
+   "categoryName": "网络与传输",
+   "section": "PoE 交换机产品综述 › 三、技术原理 › 3.2 十二笔原创工程算例",
+   "text": "802.3af：PSE 最低 44 V、PD 最低 37 V、单对最大 350 mA，故允许环路电阻 $R {\\mathrm{loop,max}}=(44-37)/0.35=20\\ \\Omega$，PD 保证功率 $37\\times0.35=12.95\\ \\mathrm{W}$，差额 $15.4-12.95=2.45\\ \\mathrm{W}$（15.9%）。802.3at：$(50-42.5)/0.6=12.5\\ \\Omega$，$42.5\\times0.6=25.5\\ \\mathrm{W}$，差额 $30-25.5=4.5\\ \\mathrm{W}$（15%）。802.",
+   "url": "article.html?slug=poe-switch"
+  },
+  {
+   "id": 3979,
+   "slug": "poe-switch",
+   "article": "PoE 交换机产品综述：单根网线同传数据与电力，从 PSE 与 PD 功率口径到整机预算与 100 米压降",
+   "category": "network",
+   "categoryName": "网络与传输",
+   "section": "PoE 交换机产品综述 › 三、技术原理 › 3.2 十二笔原创工程算例",
+   "text": "3bt Type 4：总功率 90 W、PSE 52 V → 总电流 $I {\\mathrm{tot}}=90/52\\approx1.731\\ \\mathrm{A}$，PD 保证 71.3 W，线损 $90-71.3=18.7\\ \\mathrm{W}$（20.8%），由 $P {\\mathrm{loss}}=I {\\mathrm{tot}}^2R {\\mathrm{eq}}$ 得四对并联等效 $R {\\mathrm{eq}}=18.7/1.731^2\\approx6.24\\ \\Omega$，折算单对环路约 $4\\times6.24\\approx25\\ \\Omega$，与 52→41.1 V 的 10.9 V 压降自洽（$10.",
+   "url": "article.html?slug=poe-switch"
+  },
+  {
+   "id": 3980,
+   "slug": "poe-switch",
+   "article": "PoE 交换机产品综述：单根网线同传数据与电力，从 PSE 与 PD 功率口径到整机预算与 100 米压降",
+   "category": "network",
+   "categoryName": "网络与传输",
+   "section": "PoE 交换机产品综述 › 三、技术原理 › 3.2 十二笔原创工程算例",
+   "text": "9/1.731\\approx6.30\\ \\Omega$）。 结论 ：功率越高，绝对线损越可观，选口与算预算必须分用 PD / PSE 两栏。 【原创算例 2】静态预留 603.2 W vs 动态实耗 331 W：同一台交换机的两种命运",
+   "url": "article.html?slug=poe-switch"
+  },
+  {
+   "id": 3981,
+   "slug": "poe-switch",
+   "article": "PoE 交换机产品综述：单根网线同传数据与电力，从 PSE 与 PD 功率口径到整机预算与 100 米压降",
+   "category": "network",
+   "categoryName": "网络与传输",
+   "section": "PoE 交换机产品综述 › 三、技术原理 › 3.2 十二笔原创工程算例",
+   "text": "场景 A：24 口预算 400 W，接 16 台 Class 4 AP + 8 台 Class 3 枪机。静态分级预留 $=16\\times30+8\\times15.4=603.2\\ \\mathrm{W}$，超预算 203.2 W，还不含 GuardBand → 后接入的口直接拒供。场景 B：24 台同类 Class 4 AP，实际峰值均 12 W。静态预留 $24\\times30=720\\ \\mathrm{W}$；若交换机支持 LLDP 动态分配，PSE 侧需供 $24\\times12\\times1.15=331.2\\ \\mathrm{W}$（含 15% 线损），两者相差 388.8 W（54%） 。",
+   "url": "article.html?slug=poe-switch"
+  },
+  {
+   "id": 3982,
+   "slug": "poe-switch",
+   "article": "PoE 交换机产品综述：单根网线同传数据与电力，从 PSE 与 PD 功率口径到整机预算与 100 米压降",
+   "category": "network",
+   "categoryName": "网络与传输",
+   "section": "PoE 交换机产品综述 › 三、技术原理 › 3.2 十二笔原创工程算例",
+   "text": "结论 ：全网同类轻载设备优先选动态分配机型；混载重峰值场景仍按静态分级预算，不能拿实测平均功耗赌验收。 【原创算例 3】100 m 纯铜 vs 铜包铝：24 AWG 与 CCA 的分水岭",
+   "url": "article.html?slug=poe-switch"
+  },
+  {
+   "id": 3983,
+   "slug": "poe-switch",
+   "article": "PoE 交换机产品综述：单根网线同传数据与电力，从 PSE 与 PD 功率口径到整机预算与 100 米压降",
+   "category": "network",
+   "categoryName": "网络与传输",
+   "section": "PoE 交换机产品综述 › 三、技术原理 › 3.2 十二笔原创工程算例",
+   "text": "取 100 m Cat6 23 AWG 单芯直流电阻约 7.5 Ω（工程基准），一对环路 $R {\\mathrm{loop}}=15\\ \\Omega$，at 两对并联 $R {\\mathrm{eq}}=7.5\\ \\Omega$，0.6 A 时压降 $\\Delta U=0.6\\times7.5=4.5\\ \\mathrm{V} 25.5\\ \\mathrm{W}$，合格。换成铜包铝（CCA，电阻取纯铜 2.6 倍，厂商与实测常见区间 2.5 3 倍）：$R {\\mathrm{eq}}=19.5\\ \\Omega$，$\\Delta U=11.7\\ \\mathrm{V} 7.5\\ \\mathrm{V}$，PD 端电压 $50-11.7=38.",
+   "url": "article.html?slug=poe-switch"
+  },
+  {
+   "id": 3984,
+   "slug": "poe-switch",
+   "article": "PoE 交换机产品综述：单根网线同传数据与电力，从 PSE 与 PD 功率口径到整机预算与 100 米压降",
+   "category": "network",
+   "categoryName": "网络与传输",
+   "section": "PoE 交换机产品综述 › 三、技术原理 › 3.2 十二笔原创工程算例",
+   "text": "3\\ \\mathrm{V} 7.5\\ \\mathrm{V}$ 上限，PD 端电压 $50-8.1=41.9\\ \\mathrm{V} 15.4\\ \\mathrm{W}$（af 上限）→ 必须落到 at（30 W）口，且留 30% 余量后 $18\\times1.3=23.4\\ \\mathrm{W}$ 仍小于 25.5 W 的 PD at 保证值。 结论 ：按「稳态平均功耗」选 af 口，会在一年里最冷、最黑、最需要它工作的那个夜晚触发过流保护并不断重启。 【原创算例 14】满负载验收与电流不平衡：通断全绿远远不够",
+   "url": "article.html?slug=poe-switch"
+  },
+  {
+   "id": 3985,
+   "slug": "poe-switch",
+   "article": "PoE 交换机产品综述：单根网线同传数据与电力，从 PSE 与 PD 功率口径到整机预算与 100 米压降",
+   "category": "network",
+   "categoryName": "网络与传输",
+   "section": "PoE 交换机产品综述 › 三、技术原理 › 3.2 十二笔原创工程算例",
+   "text": "24 口满载连续运行 30 min，逐口记录 PSE 端口输出功率与末端电压。以 bt Type 4 为例，末端电压必须在 41.1 57 V 内，实测 PD 功率不得超过获配功率；若 4 对线电流理想均分，总电流 1.731 A → 每对 0.433 A，远低于 960 mA 上限。若某线对因压接不良或线材不一致产生 20% 电流不平衡，最重一对升至 $0.433\\times1.2=0.520\\ \\mathrm{A}$，该对线损按 $I^2$ 上升 44%，局部温升随之增加——这就是 GB/T 50312-2016 要求验收「直流电阻不平衡」的现实意义。",
+   "url": "article.html?slug=poe-switch"
+  },
+  {
+   "id": 3986,
+   "slug": "poe-switch",
+   "article": "PoE 交换机产品综述：单根网线同传数据与电力，从 PSE 与 PD 功率口径到整机预算与 100 米压降",
+   "category": "network",
+   "categoryName": "网络与传输",
+   "section": "PoE 交换机产品综述 › 三、技术原理 › 3.2 十二笔原创工程算例",
+   "text": " 结论 ：PoE 验收必须做永久链路认证 + 满负载带载测试 + 最远点位末端电压实测，三样缺一不可。",
+   "url": "article.html?slug=poe-switch"
+  },
+  {
+   "id": 3987,
+   "slug": "poe-switch",
+   "article": "PoE 交换机产品综述：单根网线同传数据与电力，从 PSE 与 PD 功率口径到整机预算与 100 米压降",
+   "category": "network",
+   "categoryName": "网络与传输",
+   "section": "PoE 交换机产品综述 › 三、技术原理 › 3.3 过载策略、热降额与二层网络功能",
+   "text": "过载优先级 ：预算不足时按端口优先级从低到高依次拒绝供电或切断；常见三档 Critical / High / Low，缺省 Low（厂商口径）。配置前先把「出入口门禁、主干 AP、核心摄像机」标成高优先级。 热降额 ：机柜/桥架高温时 PSE 可能主动下调单口功率或拒启新口；同时线缆电阻上升（算例 4、5），两者叠加会压缩实际预算。厂商标称「满功率 PoE 预算」通常对应特定环境温度，需查降额曲线。",
+   "url": "article.html?slug=poe-switch"
+  },
+  {
+   "id": 3988,
+   "slug": "poe-switch",
+   "article": "PoE 交换机产品综述：单根网线同传数据与电力，从 PSE 与 PD 功率口径到整机预算与 100 米压降",
+   "category": "network",
+   "categoryName": "网络与传输",
+   "section": "PoE 交换机产品综述 › 三、技术原理 › 3.3 过载策略、热降额与二层网络功能",
+   "text": "与二层功能的边界 ：PoE 交换机同时具备 VLAN、QoS、端口隔离、STP/ERPS、IGMP Snooping、MAC 绑定等普通交换功能，但这些 都不参与供电协商 ；供电状态由 PSE 芯片与 LLDP 决定，网管系统只是把两者读数放在一起呈现。这也是它在功能上区别于《工业以太网交换机》（主打环网与宽温）的地方。 ---",
+   "url": "article.html?slug=poe-switch"
+  },
+  {
+   "id": 3989,
+   "slug": "poe-switch",
+   "article": "PoE 交换机产品综述：单根网线同传数据与电力，从 PSE 与 PD 功率口径到整机预算与 100 米压降",
+   "category": "network",
+   "categoryName": "网络与传输",
+   "section": "PoE 交换机产品综述 › 四、产品功能与差异化",
+   "text": "维度 PoE 交换机（本篇） 工业以太网交换机 PoE 注入器（Midspan） 非标被动 PoE 注入器 核心职责 数据交换 + 标准供电（PSE） 恶劣环境数据交换与环网冗余，PoE 可选 只为既有点位补供电，不改变网络拓扑 固定电压常开供电，无协议 标准依据 IEEE 802.3af/at/bt（Clause 33/145） IEEE 802.3 / IEC 61000-6-2 等 同左（标准型） 无统一标准，厂商私有 功率口径 单口上限 + 整机预算 + GuardBand 视是否选配 PoE 而定 单口/多口预算 标「输出电压×电流」，无分级",
+   "url": "article.html?slug=poe-switch"
+  },
+  {
+   "id": 3990,
+   "slug": "poe-switch",
+   "article": "PoE 交换机产品综述：单根网线同传数据与电力，从 PSE 与 PD 功率口径到整机预算与 100 米压降",
+   "category": "network",
+   "categoryName": "网络与传输",
+   "section": "PoE 交换机产品综述 › 四、产品功能与差异化",
+   "text": "线缆要求 Cat5e+ 纯铜、信道 ≤100 m、bt 需 8 芯全通 同左（若带 PoE） 同左 常有 12 V/24 V/48 V 混合针脚 典型风险 预算超额、压降、线束发热、端口分布不足 环网配置错误、宽温/EMC 不达标 额外供电设备故障点、单点 烧普通网卡、无短路保护、混用事故 适用建议 新建标准工程首选 道路、变电站、产线等恶劣环境 已布非 PoE 交换机的改造点位 仅限厂家成套配套、单独标注",
+   "url": "article.html?slug=poe-switch"
+  },
+  {
+   "id": 3991,
+   "slug": "poe-switch",
+   "article": "PoE 交换机产品综述：单根网线同传数据与电力，从 PSE 与 PD 功率口径到整机预算与 100 米压降",
+   "category": "network",
+   "categoryName": "网络与传输",
+   "section": "PoE 交换机产品综述 › 四、产品功能与差异化",
+   "text": "产品形态谱系 ：① 非网管桌面型（4/8/16 口，即插即用，适合小网点）；② 网管/二层机架型（24/48 口 + SFP 上联，可配优先级、VLAN、功率上限，园区与楼宇主力）；③ 工业壁挂/导轨型（宽温、防雷、双电源，常与工业交换机形态重叠，但采购判据仍是 PSE 预算与端口档位）；④ 超距/延长型（内置 PoE 中继或降速传输，须按算例 11 复核末端功率）。 ---",
+   "url": "article.html?slug=poe-switch"
+  },
+  {
+   "id": 3992,
+   "slug": "poe-switch",
+   "article": "PoE 交换机产品综述：单根网线同传数据与电力，从 PSE 与 PD 功率口径到整机预算与 100 米压降",
+   "category": "network",
+   "categoryName": "网络与传输",
+   "section": "PoE 交换机产品综述 › 五、应用场景",
+   "text": "图 3：五类典型场景「痛点 → 配置 → 价值」骨架 场景 痛点 推荐配置 交付价值 园区 / 楼宇安防监控 摄像机点位在吊顶、立杆、屋檐，就近无插座；拉 220 V 需穿管、配电箱与漏保，工期与成本翻倍 24/48 口 at 网管型，按 Class 3/4 分级核整机预算，Cat6 23 AWG 纯铜，最远 ≤90 m 一根线搞定数据与供电，弱电间集中 UPS 保电，点位增减只换端口标签",
+   "url": "article.html?slug=poe-switch"
+  },
+  {
+   "id": 3993,
+   "slug": "poe-switch",
+   "article": "PoE 交换机产品综述：单根网线同传数据与电力，从 PSE 与 PD 功率口径到整机预算与 100 米压降",
+   "category": "network",
+   "categoryName": "网络与传输",
+   "section": "PoE 交换机产品综述 › 五、应用场景",
+   "text": "酒店 / 办公无线覆盖 面板 AP 散布客房与吊顶，逐个加插座破坏装修；后期扩容受电源点限制 at 或 bt 机型 + LLDP 动态分配，高功率 Wi-Fi 6/7 AP 落 bt 口 预算利用率提升，弱电间统一供电与网管，AP 扩容不受插座制约 门禁 / 可视对讲 / IP 电话 出入口与楼层设备分散、断电即失效，却常被当成「普通低压设备」接非标电源 标准 af/at 口 + 高优先级标记，接入弱电间 UPS 回路，与非标设备物理隔离 与安防视频同网管、同备电，过载时优先保通行与应急通信",
+   "url": "article.html?slug=poe-switch"
+  },
+  {
+   "id": 3994,
+   "slug": "poe-switch",
+   "article": "PoE 交换机产品综述：单根网线同传数据与电力，从 PSE 与 PD 功率口径到整机预算与 100 米压降",
+   "category": "network",
+   "categoryName": "网络与传输",
+   "section": "PoE 交换机产品综述 › 五、应用场景",
+   "text": "室外球机 / 立杆点位 红外 + 加热 + 云台瞬时峰值大、雷击感应沿网线回灌、夏季高温压降加剧 at/bt 高档位口 + 4 6 kV 浪涌保护（厂商口径）+ 独立走线限填充率 消除夜间重启与雷击烧板，满负载末端电压可测可验收 既有网络改造 已布非 PoE 交换机，无法整机更换；又要给少量 AP/摄像机补电 标准 PoE 注入器（Midspan）按端口数量配置，仍遵守 100 m 与 PD 功率口径 不动原有交换拓扑，按需补电，避免整网停机窗口 ---",
+   "url": "article.html?slug=poe-switch"
+  },
+  {
+   "id": 3995,
+   "slug": "poe-switch",
+   "article": "PoE 交换机产品综述：单根网线同传数据与电力，从 PSE 与 PD 功率口径到整机预算与 100 米压降",
+   "category": "network",
+   "categoryName": "网络与传输",
+   "section": "PoE 交换机产品综述 › 六、实际案例与设计方案 › 案例一：园区 24 路监控接入——预算与端口分布双核算",
+   "text": "需求 ：一栋 6 层办公楼，24 个点位：16 台固定枪机（铭牌峰值 9 W，802.3af Class 3）、8 台红外球机（铭牌峰值 22 W，802.3at Class 4），水平缆线最长 82 m，新建 Cat6 23 AWG 纯铜。",
+   "url": "article.html?slug=poe-switch"
+  },
+  {
+   "id": 3996,
+   "slug": "poe-switch",
+   "article": "PoE 交换机产品综述：单根网线同传数据与电力，从 PSE 与 PD 功率口径到整机预算与 100 米压降",
+   "category": "network",
+   "categoryName": "网络与传输",
+   "section": "PoE 交换机产品综述 › 六、实际案例与设计方案 › 案例一：园区 24 路监控接入——预算与端口分布双核算",
+   "text": "方案设计 ：按静态分级预留（保守口径）：$16\\times15.4+8\\times30=486.4\\ \\mathrm{W}$；再留 20% 扩容与温度余量 → 需求 ≈583.7 W。若选常见 24 口 370 W 预算机型必然超载；改选 24 口 PoE+ 整机预算 ≥600 W + 双电源 + 2×SFP 上联 机型，或拆成两台 370 W 各带 12 点。单口核对：枪机峰值 9 W×1.3=11.7 W，落 af 口有 12.95 W 保证；球机 22 W×1.3=28.6 W，落 at 口 25.5 W 不够 ——须按 PD 口径选 bt 口（51 W 保证）或换低峰值球机。",
+   "url": "article.html?slug=poe-switch"
+  },
+  {
+   "id": 3997,
+   "slug": "poe-switch",
+   "article": "PoE 交换机产品综述：单根网线同传数据与电力，从 PSE 与 PD 功率口径到整机预算与 100 米压降",
+   "category": "network",
+   "categoryName": "网络与传输",
+   "section": "PoE 交换机产品综述 › 六、实际案例与设计方案 › 案例一：园区 24 路监控接入——预算与端口分布双核算",
+   "text": "这是最容易漏掉的一步： at 口 30 W 是 PSE 数字，22 W×1.3 已经逼近并超过 25.5 W 的 PD 保证值 。 交付价值 ：预算、单口 PD 余量、端口档位三项在采购前闭合，避免上线后「前 16 个正常、后 8 个球机在夜间反复重启」。",
+   "url": "article.html?slug=poe-switch"
+  },
+  {
+   "id": 3998,
+   "slug": "poe-switch",
+   "article": "PoE 交换机产品综述：单根网线同传数据与电力，从 PSE 与 PD 功率口径到整机预算与 100 米压降",
+   "category": "network",
+   "categoryName": "网络与传输",
+   "section": "PoE 交换机产品综述 › 六、实际案例与设计方案 › 案例二：酒店客房「一根网线带三样」的边界",
+   "text": "需求 ：客房面板 AP（8 W）、客控主机（10 W）、门锁/门磁（3 W）共 21 W，希望共用一根网线由楼层 PoE 交换机供电。",
+   "url": "article.html?slug=poe-switch"
+  },
+  {
+   "id": 3999,
+   "slug": "poe-switch",
+   "article": "PoE 交换机产品综述：单根网线同传数据与电力，从 PSE 与 PD 功率口径到整机预算与 100 米压降",
+   "category": "network",
+   "categoryName": "网络与传输",
+   "section": "PoE 交换机产品综述 › 六、实际案例与设计方案 › 案例二：酒店客房「一根网线带三样」的边界",
+   "text": "核算 ：21 W×1.3≈27.3 W，已超过 802.3at 的 PD 保证 25.5 W，但低于 802.3bt Type 3 Class 5 的 PD 保证 40 W → 必须用到 bt 口与四对供电 ，且施工必须 8 芯全通。若按 af 口或 at 口设计，夜间负载叠加时必掉电。若点位分散在客房内且需要 splitter（一分多），还要把 splitter 的转换损耗与端口数计入（厂商口径，未独立复现），并确认分路后单路仍满足各终端 PD 功率。 交付价值 ：用一笔 21 W 的账，把「一根线带三样」从经验判断落到标准档位选择。",
+   "url": "article.html?slug=poe-switch"
+  },
+  {
+   "id": 4000,
+   "slug": "poe-switch",
+   "article": "PoE 交换机产品综述：单根网线同传数据与电力，从 PSE 与 PD 功率口径到整机预算与 100 米压降",
+   "category": "network",
+   "categoryName": "网络与传输",
+   "section": "PoE 交换机产品综述 › 六、实际案例与设计方案 › 案例三：室外球机 130 m 超距改造——降速救不了供电",
+   "text": "需求 ：园区大门球机距弱电间 130 m，原设计锁 100 Mbps 后数据可通，但球机每夜反复重启。",
+   "url": "article.html?slug=poe-switch"
+  },
+  {
+   "id": 4001,
+   "slug": "poe-switch",
+   "article": "PoE 交换机产品综述：单根网线同传数据与电力，从 PSE 与 PD 功率口径到整机预算与 100 米压降",
+   "category": "network",
+   "categoryName": "网络与传输",
+   "section": "PoE 交换机产品综述 › 六、实际案例与设计方案 › 案例三：室外球机 130 m 超距改造——降速救不了供电",
+   "text": "诊断 ：130 m Cat6 两对并联 $R {\\mathrm{eq}}=7.5\\times1.3=9.75\\ \\Omega$，at 档 0.6 A 压降 5.85 V，仍在 7.5 V 内，看似合格；但该球机实际按 bt/at 混合峰值工作，且夏季桥架 55 ℃ 使线阻再涨约 13.8% → $R {\\mathrm{eq}}\\approx11.1\\ \\Omega$，压降 6.66 V，PD 端电压 50−6.66=43.34 V 贴近 42.5 V 红线；叠加 22 W 峰值时电流高于 0.6 A，瞬时即跌破下限。",
+   "url": "article.html?slug=poe-switch"
+  },
+  {
+   "id": 4002,
+   "slug": "poe-switch",
+   "article": "PoE 交换机产品综述：单根网线同传数据与电力，从 PSE 与 PD 功率口径到整机预算与 100 米压降",
+   "category": "network",
+   "categoryName": "网络与传输",
+   "section": "PoE 交换机产品综述 › 六、实际案例与设计方案 › 案例三：室外球机 130 m 超距改造——降速救不了供电",
+   "text": "方案 ：在 100 m 处设防水弱电箱，放一台小型标准 PoE 交换机就近取电中继（上联走光纤），或改光电混合缆 + 本地 220 V/电源适配器； 不采用「锁 10 Mbps 强行供电」 。 交付价值 ：一次性消除季节性重启，同时把单段铜缆压回 GB 50311-2016 的 100 m 合规边界内。 ---",
+   "url": "article.html?slug=poe-switch"
+  },
+  {
+   "id": 4003,
+   "slug": "poe-switch",
+   "article": "PoE 交换机产品综述：单根网线同传数据与电力，从 PSE 与 PD 功率口径到整机预算与 100 米压降",
+   "category": "network",
+   "categoryName": "网络与传输",
+   "section": "PoE 交换机产品综述 › 六、实际案例与设计方案 › 常见故障快速定位表",
+   "text": "症状 先量什么 最可能的根因 处置 新插端口完全不上电 交换机端口是否有 44 57 V 输出、PD 是否标准 25 kΩ 签名 整机预算耗尽 / 剩余功率低于 GuardBand / 非标被动 PD / 端口为高档位但配置未放开 读端口供电状态与剩余功率，改动态分配或加预算，换标准 PD 白天正常、夜间红外开启即重启 末端峰值电压与端口功率读数 瞬时峰值超单口 PD 保证功率（算例 13）或压降过大 升一档口（af→at、at→bt），换 Cat6 23 AWG 纯铜 夏季高温时段批量掉线 桥架/机柜温度、最远点末端电压 温度缩短有效距离并抬升铜阻（算例 4、5） 改善散热、限线束填充率、缩短单段距离或加中继",
+   "url": "article.html?slug=poe-switch"
+  },
+  {
+   "id": 4004,
+   "slug": "poe-switch",
+   "article": "PoE 交换机产品综述：单根网线同传数据与电力，从 PSE 与 PD 功率口径到整机预算与 100 米压降",
+   "category": "network",
+   "categoryName": "网络与传输",
+   "section": "PoE 交换机产品综述 › 六、实际案例与设计方案 › 常见故障快速定位表",
+   "text": "升级 bt 设备后链路仅百兆 8 芯通断与线序认证报告 只压 2 对线 / 中间接驳分对（算例 9） 重做 T568B 水晶头与永久链路认证 球机云台转得动但加热不启动 PD 实收功率与获配功率 分级静态预留或 LLDP 申报功率不足 放开 max-power 或调整端口优先级与预算池 户外雷雨后整板交换机损坏 浪涌保护接地与进户防雷器 网线感应雷沿 PoE 线对回灌 桥架进户处加 PoE 防雷器、做好等电位接地 ---",
+   "url": "article.html?slug=poe-switch"
+  },
+  {
+   "id": 4005,
+   "slug": "poe-switch",
+   "article": "PoE 交换机产品综述：单根网线同传数据与电力，从 PSE 与 PD 功率口径到整机预算与 100 米压降",
+   "category": "network",
+   "categoryName": "网络与传输",
+   "section": "PoE 交换机产品综述 › 七、市场背景与趋势",
+   "text": "PoE 的价值不在「省一根电源线」的物料账，而在 供电点与网络点天然重合 带来的施工与运维结构变化：终端取电被收编进弱电间，UPS 备电、端口级远程重启、功率读数与网管告警得以统一。三代标准从 15.4 W 到 90 W 的跃迁，把 PoE 从「摄像机与 IP 电话」推向 Wi-Fi 6/7 AP、门禁一体机、视频会议终端、5G 小基站与部分智能照明终端；与此同时， 整机预算密度、线束散热与动态分配算法 取代「端口数」成为采购的核心分水岭。工程侧最需要建立的是两条纪律：一是先按 PD 侧功率和静态分级做预算，再谈端口数量；",
+   "url": "article.html?slug=poe-switch"
+  },
+  {
+   "id": 4006,
+   "slug": "poe-switch",
+   "article": "PoE 交换机产品综述：单根网线同传数据与电力，从 PSE 与 PD 功率口径到整机预算与 100 米压降",
+   "category": "network",
+   "categoryName": "网络与传输",
+   "section": "PoE 交换机产品综述 › 七、市场背景与趋势",
+   "text": "二是把 Cat6 23 AWG 纯铜、100 m 信道与永久链路认证写进招标与验收条款，不给铜包铝与非标被动 PoE 留缝隙。 ---",
+   "url": "article.html?slug=poe-switch"
+  },
+  {
+   "id": 4007,
+   "slug": "poe-switch",
+   "article": "PoE 交换机产品综述：单根网线同传数据与电力，从 PSE 与 PD 功率口径到整机预算与 100 米压降",
+   "category": "network",
+   "categoryName": "网络与传输",
+   "section": "PoE 交换机产品综述 › 附录 A：标准与依据清单",
+   "text": "标准 / 文献 与本编相关的要点 状态说明 IEEE 802.3af-2003 （Clause 33） Type 1：PSE ≤15.4 W / PD 12.95 W、44 57 V、350 mA、检测/分级/MPS 基础标准 IEEE 802.3at-2009 （Clause 33 修订） Type 2 / Class 4：PSE 30 W / PD 25.5 W、50 57 V、600 mA/对 基础标准 IEEE 802.3bt-2018 （Clause 145） Type 3/4、Class 5 8、4PPoE 四对供电、LLDP 功率协商、90 W / 71.3 W 基础标准",
+   "url": "article.html?slug=poe-switch"
+  },
+  {
+   "id": 4008,
+   "slug": "poe-switch",
+   "article": "PoE 交换机产品综述：单根网线同传数据与电力，从 PSE 与 PD 功率口径到整机预算与 100 米压降",
+   "category": "network",
+   "categoryName": "网络与传输",
+   "section": "PoE 交换机产品综述 › 附录 A：标准与依据清单",
+   "text": "GB 50311-2016 《综合布线系统工程设计规范》 铜缆信道 ≤100 m（水平 ≤90 m + 跳线 ≤10 m）；表 3.7.8 温度对有效距离降额；与强电间距 现行（网传「2024 版」未正式发布） GB/T 50312-2016 《综合布线系统工程验收规范》 永久链路认证测试、接线图、长度、插入损耗与直流电阻不平衡 现行 IEC 61000-4-5 / GB/T 17626.5 浪涌（冲击）抗扰度；户外点位 PoE 防雷器与 4 6 kV 防护（后者为厂商口径） 通用 EMC 标准 IEEE 802.3 / LLDP（802.1AB） 链路层功率申报与动态分配；端口优先级属各厂商实现 协议基础",
+   "url": "article.html?slug=poe-switch"
+  },
+  {
+   "id": 4009,
+   "slug": "poe-switch",
+   "article": "PoE 交换机产品综述：单根网线同传数据与电力，从 PSE 与 PD 功率口径到整机预算与 100 米压降",
+   "category": "network",
+   "categoryName": "网络与传输",
+   "section": "PoE 交换机产品综述 › 附录 A：标准与依据清单",
+   "text": "厂商技术白皮书（H3C PoE 技术白皮书、配置指导等） GuardBand、Critical/High/Low 优先级、缺省 max-power 30 W、降速距离 120/180/250 m 厂商口径，未独立复现 ，以对应机型当期手册为准",
+   "url": "article.html?slug=poe-switch"
+  },
+  {
+   "id": 4010,
+   "slug": "poe-switch",
+   "article": "PoE 交换机产品综述：单根网线同传数据与电力，从 PSE 与 PD 功率口径到整机预算与 100 米压降",
+   "category": "network",
+   "categoryName": "网络与传输",
+   "section": "PoE 交换机产品综述 › 附录 B：选型与验收核对清单",
+   "text": "PD 清单逐点核对：铭牌峰值功耗、标准档位、Class、红外/加热/启动浪涌； 单口核对：PD 侧保证功率 ≥ 峰值 × 1.3，且高档位端口数量足够、缺省 max-power 已放开； 整机预算：静态分级求和（或动态 LLDP 申报求和）+ 线损 + GuardBand ≤ 铭牌预算； 线缆：Cat6 23 AWG 无氧铜，抽测百米环路直流电阻与线对电阻不平衡，排除 CCA； 距离：信道 ≤100 m，最远点位按压降公式复算末端电压不低于 PD 下限； 电源与散热：双电源冗余、UPS 容量、机柜配电回路数与桥架填充率/线束散热； 上联与转发：背板线速、上联带宽、缓存与 QoS 与供电预算分别核对；",
+   "url": "article.html?slug=poe-switch"
+  },
+  {
+   "id": 4011,
+   "slug": "poe-switch",
+   "article": "PoE 交换机产品综述：单根网线同传数据与电力，从 PSE 与 PD 功率口径到整机预算与 100 米压降",
+   "category": "network",
+   "categoryName": "网络与传输",
+   "section": "PoE 交换机产品综述 › 附录 B：选型与验收核对清单",
+   "text": "保护与隔离：户外点位浪涌保护、标准 PSE 与非标被动 PoE 物理隔离与标签； 满负载验收：连续带载 30 min，逐口读功率与末端电压，核对高优先级端口在接近预算上限时仍供电。",
+   "url": "article.html?slug=poe-switch"
+  },
+  {
+   "id": 4012,
+   "slug": "poe-switch",
+   "article": "PoE 交换机产品综述：单根网线同传数据与电力，从 PSE 与 PD 功率口径到整机预算与 100 米压降",
+   "category": "network",
+   "categoryName": "网络与传输",
+   "section": "PoE 交换机产品综述 › 附录 C：术语与缩略语",
+   "text": "缩写 全称 / 含义 PSE / PD Power Sourcing Equipment（供电设备，交换机/注入器）/ Powered Device（受电设备，摄像机/AP 等） PoE / PoE+ / PoE++ IEEE 802.3af / 802.3at / 802.3bt 的常用称呼 Type 1 4 / Class 0 8 标准定义的功率类型与分级等级 MPS Maintain Power Signature，维持功率签名，PD 拔线后 PSE 据此断电 4PPoE 4-Pair Power over Ethernet，四对线同时供电（802.3bt）",
+   "url": "article.html?slug=poe-switch"
+  },
+  {
+   "id": 4013,
+   "slug": "poe-switch",
+   "article": "PoE 交换机产品综述：单根网线同传数据与电力，从 PSE 与 PD 功率口径到整机预算与 100 米压降",
+   "category": "network",
+   "categoryName": "网络与传输",
+   "section": "PoE 交换机产品综述 › 附录 C：术语与缩略语",
+   "text": "Mode A / Mode B 两对线供电的两种线序：1/2+、3/6− 或 4/5+、7/8− GuardBand 交换机拒绝新端口供电前须保留的最小剩余功率（厂商实现口径） LLDP Link Layer Discovery Protocol，链路层发现协议，用于功率动态协商 CCA Copper Clad Aluminum，铜包铝，PoE 场景禁用 Midspan 在线式 PoE 注入器，位于非 PoE 交换机与 PD 之间",
+   "url": "article.html?slug=poe-switch"
+  },
+  {
+   "id": 4014,
+   "slug": "poe-switch",
+   "article": "PoE 交换机产品综述：单根网线同传数据与电力，从 PSE 与 PD 功率口径到整机预算与 100 米压降",
+   "category": "network",
+   "categoryName": "网络与传输",
+   "section": "PoE 交换机产品综述 › 附录 D：关键公式汇总",
+   "text": "用途 公式 PD 保证可用功率 $P {\\mathrm{PD,min}}=U {\\mathrm{PD,min}}\\,I {\\max}$（两对供电口径） 最大允许环路电阻 $R {\\mathrm{loop,max}}=(U {\\mathrm{PSE,min}}-U {\\mathrm{PD,min}})/I {\\max}$ 两对 / 四对并联等效电阻 $R {\\mathrm{eq}}=R {\\mathrm{loop}}/2$ 或 $R {\\mathrm{loop}}/4$",
+   "url": "article.html?slug=poe-switch"
+  },
+  {
+   "id": 4015,
+   "slug": "poe-switch",
+   "article": "PoE 交换机产品综述：单根网线同传数据与电力，从 PSE 与 PD 功率口径到整机预算与 100 米压降",
+   "category": "network",
+   "categoryName": "网络与传输",
+   "section": "PoE 交换机产品综述 › 附录 D：关键公式汇总",
+   "text": "线路压降与线损 $\\Delta U=I {\\mathrm{tot}}R {\\mathrm{eq}}$，$P {\\mathrm{loss}}=I {\\mathrm{tot}}^2R {\\mathrm{eq}}$ 铜阻温度修正 $R(T)=R {20}[1+\\alpha(T-20)]$，$\\alpha {\\mathrm{Cu}}\\approx3.93\\times10^{-3}\\ \\mathrm{K}^{-1}$ 静态分级预算 $P {\\mathrm{budget}}\\ge\\sum i P {\\mathrm{class},i}+P {\\mathrm{guard}}$",
+   "url": "article.html?slug=poe-switch"
+  },
+  {
+   "id": 4016,
+   "slug": "poe-switch",
+   "article": "PoE 交换机产品综述：单根网线同传数据与电力，从 PSE 与 PD 功率口径到整机预算与 100 米压降",
+   "category": "network",
+   "categoryName": "网络与传输",
+   "section": "PoE 交换机产品综述 › 附录 D：关键公式汇总",
+   "text": "动态分配预算 $P {\\mathrm{budget}}\\ge 1.15\\sum i P {\\mathrm{PD,peak},i}$ 单口档位余量 $P {\\mathrm{PD,req}}=1.3\\,P {\\mathrm{PD,peak}}\\le P {\\mathrm{PD,guaranteed}}$ 满负载交流输入 $P {\\mathrm{AC}}=P {\\mathrm{PoE,total}}/\\eta {\\mathrm{PSU}}$ 机柜所需风量 $Q=P {\\mathrm{heat}}/(\\rho c p\\Delta T)$",
+   "url": "article.html?slug=poe-switch"
+  },
+  {
+   "id": 4017,
+   "slug": "poe-switch",
+   "article": "PoE 交换机产品综述：单根网线同传数据与电力，从 PSE 与 PD 功率口径到整机预算与 100 米压降",
+   "category": "network",
+   "categoryName": "网络与传输",
+   "section": "PoE 交换机产品综述 › 附录 D：关键公式汇总",
+   "text": "双电源可用度 $A {\\mathrm{dual}}=1-(1-A {\\mathrm{psu}})^2$，$A {\\mathrm{psu}}=\\mathrm{MTBF}/(\\mathrm{MTBF}+\\mathrm{MTTR})$",
+   "url": "article.html?slug=poe-switch"
   }
  ]
 }
