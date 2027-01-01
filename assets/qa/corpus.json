@@ -1,5 +1,5 @@
 {
- "generatedAt": "2026-12-31 12:17:17",
+ "generatedAt": "2027-01-01 12:16:15",
  "site": {
   "title": "硬见 · 智能硬件产品笔记",
   "subtitle": "一套面向工程端的产品拆解笔记：从原理、参数到落地案例",
@@ -542,6 +542,14 @@
    "categoryName": "视频物联",
    "url": "article.html?slug=explosion-proof-camera",
    "chunks": 93
+  },
+  {
+   "slug": "surveillance-microphone",
+   "title": "监控拾音器产品综述：把现场声压变成可校时、可举证的原始音频，从 GA/T 1758 电声门槛到平衡远传与禁装合规",
+   "category": "video",
+   "categoryName": "视频物联",
+   "url": "article.html?slug=surveillance-microphone",
+   "chunks": 100
   }
  ],
  "chunks": [
@@ -43284,6 +43292,1006 @@
    "section": "防爆摄像机产品综述 › 附录 D：关键公式汇总",
    "text": "$P {\\mathrm{opt}}=\\eta P e$ 补光灯电功率折算光功率，对照 GB/T 3836.22 门槛（算例 6） $C c\\le C o-C i,\\quad L c\\le L o-L i$ 本安回路电缆分布参数匹配（算例 7） $l {\\mathrm{eng}}\\ge5p$ 隔爆螺纹引入装置最小啮合长度（算例 9） $E=mgh$ 透明件抗冲击试验能量换算（算例 11） $R {\\mathrm{loop}}=2\\rho L/S,\\quad \\Delta U=IR {\\mathrm{loop}}$ 危险区直流远供回路压降（算例 13）",
    "url": "article.html?slug=explosion-proof-camera"
+  },
+  {
+   "id": 4274,
+   "slug": "surveillance-microphone",
+   "article": "监控拾音器产品综述：把现场声压变成可校时、可举证的原始音频，从 GA/T 1758 电声门槛到平衡远传与禁装合规",
+   "category": "video",
+   "categoryName": "视频物联",
+   "section": "监控拾音器产品综述：把现场声压变成可校时、可举证的原始音频，从 GA/T 1758 电声门槛到平衡远传与禁装合规",
+   "text": "概念图：左侧是营业柜台、审讯室、出入口与周界等典型声学现场（声压随距离衰减的等声压弧线）；中部是监控拾音器本体的换能头、前置放大、AGC/降噪与平衡输出/数字编码五段链路，红色虚线标出「声学覆盖没有物理边界」与「禁装区域」两条合规红线；右侧是编码器、GB/T 28181 平台、30 日留存与原始哈希/降噪留痕，绿色为音视频同步证据链。示意图。",
+   "url": "article.html?slug=surveillance-microphone"
+  },
+  {
+   "id": 4275,
+   "slug": "surveillance-microphone",
+   "article": "监控拾音器产品综述：把现场声压变成可校时、可举证的原始音频，从 GA/T 1758 电声门槛到平衡远传与禁装合规",
+   "category": "video",
+   "categoryName": "视频物联",
+   "section": "监控拾音器产品综述 › 〇 一句话定位",
+   "text": "监控拾音器（工程上常称「安防拾音器」「声音复核拾音器」「监控麦克风」「音频采集头」，与摄像机配套时也叫「加强型拾音头」）是 把现场声压变化转换为电信号，经前置放大、增益控制与降噪处理后，以平衡模拟或数字编码方式送入录像/联网系统，与同一时刻的视频构成可同步回放、可追溯原始性的音视频证据链的前端声音采集装置 。它解决的核心问题不是「能不能听见声音」，而是 在规定的背景噪声与电声指标下，把现场声压稳定、低失真、可校时、可举证地变成记录介质里的一段数据，同时不越出法律允许采集的空间边界 。",
+   "url": "article.html?slug=surveillance-microphone"
+  },
+  {
+   "id": 4276,
+   "slug": "surveillance-microphone",
+   "article": "监控拾音器产品综述：把现场声压变成可校时、可举证的原始音频，从 GA/T 1758 电声门槛到平衡远传与禁装合规",
+   "category": "video",
+   "categoryName": "视频物联",
+   "section": "监控拾音器产品综述 › 〇 一句话定位",
+   "text": "本篇与 video 分类及相邻分类既有文章的明确分工 ：《网络摄像机（IPC）》写的是可见光取像——镜头、ISP、最低照度、DORI 与码率；《热成像摄像机》写的是 8 14 μm 长波辐射成像；《防爆摄像机》写的是隔爆外壳与能量边界；《视频监控管理平台（VMS）》写的是平台信令、转发、存储与级联；《AI 边缘计算终端》写的是就地结构化推理。它们讨论的都是「图像怎么来、怎么管」，本篇只讨论 「声音怎么变成可采信的证据：换能、电声指标、长线传输、采样编码、音视频同步与声学合规」 。《入侵报警主机》与《访客管理系统》涉及的对讲是双向语音交互（含扬声器与回音消除），本篇主体是单向采集，仅在算例与原理中说明对讲共址时的 AEC 边界。",
+   "url": "article.html?slug=surveillance-microphone"
+  },
+  {
+   "id": 4277,
+   "slug": "surveillance-microphone",
+   "article": "监控拾音器产品综述：把现场声压变成可校时、可举证的原始音频，从 GA/T 1758 电声门槛到平衡远传与禁装合规",
+   "category": "video",
+   "categoryName": "视频物联",
+   "section": "监控拾音器产品综述 › 〇 一句话定位",
+   "text": "反直觉点一：「拾音距离 30 米 / 覆盖 100 平方米」不是标准指标，不能写进验收条款。 现行产品标准 GA/T 1758-2020《安防拾音器通用技术要求》 只规定 1 m 处 65 dB(A) 声源的声音检听与 7 项电声指标， 没有任何拾音距离或覆盖面积数值 。声压按自由场 $1/r$ 衰减，可听距离由「声源声压 − 背景噪声 − 所需信噪比」共同决定，拾音器自身只能决定等效噪声级与灵敏度（算例 1）。把厂家宣传的「覆盖 XX m²」当验收依据，是工程纠纷最常见的源头。",
+   "url": "article.html?slug=surveillance-microphone"
+  },
+  {
+   "id": 4278,
+   "slug": "surveillance-microphone",
+   "article": "监控拾音器产品综述：把现场声压变成可校时、可举证的原始音频，从 GA/T 1758 电声门槛到平衡远传与禁装合规",
+   "category": "video",
+   "categoryName": "视频物联",
+   "section": "监控拾音器产品综述 › 〇 一句话定位",
+   "text": "反直觉点二：降噪与 AGC 不是「白送的画质增强」，而是会改写证据的处理。 GA/T 1758-2020 5.3.8 对带降噪功能的 A 类拾音器只要求信噪比提高量 SNRI 宜 ≥3 dB（按 ITU-T G.160-2012 Appendix II 计算），且 带降噪控制器的机型除声音检听、等效噪声级、SNRI 三项外，其余电声试验均须关闭降噪进行 ；司法口径下，GA/T 1431-2017《法庭科学降噪及语音增强技术规范》要求对证据音频做降噪/增强处理必须记录并说明，否则可能影响录音真实性与完整性认定（算例 6、14）。 能听清 ≠ 能作证 。",
+   "url": "article.html?slug=surveillance-microphone"
+  },
+  {
+   "id": 4279,
+   "slug": "surveillance-microphone",
+   "article": "监控拾音器产品综述：把现场声压变成可校时、可举证的原始音频，从 GA/T 1758 电声门槛到平衡远传与禁装合规",
+   "category": "video",
+   "categoryName": "视频物联",
+   "section": "监控拾音器产品综述 › 〇 一句话定位",
+   "text": "反直觉点三：GA/T 1758-2020 明确排除了无线拾音器与数字音频输出拾音器。 该标准第 1 章写明「不适用于无线拾音器、数字音频输出拾音器」；目前未见专门约束 IP 数字拾音器的现行国家/行业产品标准。因此「数字拾音器天然优于模拟拾音器」无标准背书——模拟链路真正的敌人是 长线电容、共模干扰与地环路 ，而数字链路真正的敌人是 采样率口径、编码兼容与时钟同步 （算例 4、5、7、9）。",
+   "url": "article.html?slug=surveillance-microphone"
+  },
+  {
+   "id": 4280,
+   "slug": "surveillance-microphone",
+   "article": "监控拾音器产品综述：把现场声压变成可校时、可举证的原始音频，从 GA/T 1758 电声门槛到平衡远传与禁装合规",
+   "category": "video",
+   "categoryName": "视频物联",
+   "section": "监控拾音器产品综述 › 〇 一句话定位",
+   "text": "反直觉点四：拾音器的法律风险高于技术门槛，因为声音没有「视线边界」。 摄像机可以用角度与遮挡限定视场，全向拾音器却会「听穿」隔断与门帘。 国务院令第 799 号《公共安全视频图像信息系统管理条例》 （2025-04-01 施行）第八条把「能够拍摄、窥视、 窃听 他人隐私的其他区域、部位」列入禁装范围，第十三条要求设置显著提示标识，第十七条要求保存不少于 30 日；叠加《民法典》第 1023 条第 2 款声音权益与《个人信息保护法》第 26/28/29 条（声纹通常按具备生物识别功能的敏感个人信息对待，需单独同意）。 装错位置的拾音器，不是验收扣分项，而是没收设备 + 罚款 + 治安/刑事责任的违法项 （算例 14）。 ---",
+   "url": "article.html?slug=surveillance-microphone"
+  },
+  {
+   "id": 4281,
+   "slug": "surveillance-microphone",
+   "article": "监控拾音器产品综述：把现场声压变成可校时、可举证的原始音频，从 GA/T 1758 电声门槛到平衡远传与禁装合规",
+   "category": "video",
+   "categoryName": "视频物联",
+   "section": "监控拾音器产品综述 › 一、产品设计方案 › 1.1 把一句话拆成五个工程约束",
+   "text": "约束 标准 / 工程口径 落到监控拾音器设计 把声压线性变成电压 GA/T 1758-2020 （2020-11-27 发布 / 2021-05-01 实施，现行；SAC/TC100 归口）：5.3 电声性能；引用 GB/T 12060.4-2012 传声器测量方法 自由场灵敏度级允差 ±3 dB、可调范围 ≥10 dB；输出阻抗宜 ≤100 Ω；84 dB SPL 下总谐波失真 ≤3%",
+   "url": "article.html?slug=surveillance-microphone"
+  },
+  {
+   "id": 4282,
+   "slug": "surveillance-microphone",
+   "article": "监控拾音器产品综述：把现场声压变成可校时、可举证的原始音频，从 GA/T 1758 电声门槛到平衡远传与禁装合规",
+   "category": "video",
+   "categoryName": "视频物联",
+   "section": "监控拾音器产品综述 › 一、产品设计方案 › 1.1 把一句话拆成五个工程约束",
+   "text": "自己不制造噪声 GA/T 1758-2020 5.3.5 等效噪声级 ≤40 dB(A)；GB 50394-2007 条文说明 5.2.9：背景噪声 ≤45 dB(A) 时声音复核信噪比 ≥45 dB 低噪声前置放大、屏蔽与电源纹波抑制；先算底噪再谈灵敏度（算例 2、3） 按用途选对频响与指向 GA/T 1758-2020 4.2 分类：A 类（语音）、B 类（现场环境声）；表 3 指向性图案；5.3.2 频响 A 类 250 Hz 4 kHz 偏离 ≤10 dB；B 类 100 Hz 12 kHz 偏离 ≤5 dB；单向 135°/180° ≤−8 dB、双向 90° ≤−20 dB",
+   "url": "article.html?slug=surveillance-microphone"
+  },
+  {
+   "id": 4283,
+   "slug": "surveillance-microphone",
+   "article": "监控拾音器产品综述：把现场声压变成可校时、可举证的原始音频，从 GA/T 1758 电声门槛到平衡远传与禁装合规",
+   "category": "video",
+   "categoryName": "视频物联",
+   "section": "监控拾音器产品综述 › 一、产品设计方案 › 1.1 把一句话拆成五个工程约束",
+   "text": "远距离可控传输并同步记录 GB 50395-2007 强条 5.0.5「声音信息应具有原始完整性」、6.0.7(4)「同步记录图像和声音，并可同步回放」； GB/T 28181-2022 附录 F 音频编解码；GB 37300 修订稿 6.2.5 / 6.3 / 6.4 平衡双绞远传 + 隔离，或数字编码走 RTP/PS；与视频同源校时、采集延时 ≤200 ms（算例 4、5、7、8、9）",
+   "url": "article.html?slug=surveillance-microphone"
+  },
+  {
+   "id": 4284,
+   "slug": "surveillance-microphone",
+   "article": "监控拾音器产品综述：把现场声压变成可校时、可举证的原始音频，从 GA/T 1758 电声门槛到平衡远传与禁装合规",
+   "category": "video",
+   "categoryName": "视频物联",
+   "section": "监控拾音器产品综述 › 一、产品设计方案 › 1.1 把一句话拆成五个工程约束",
+   "text": "装得合法、留得下证据 国务院令第 799 号 第八/十三/十七/二十七条；《个人信息保护法》第 26/28/29 条；GA/T 1430/1431-2017、SF/T 0119-2021 禁装区排查、显著标识、≥30 日留存、原始哈希与降噪处理留痕；声学覆盖勘测优先于设备选型（算例 14）",
+   "url": "article.html?slug=surveillance-microphone"
+  },
+  {
+   "id": 4285,
+   "slug": "surveillance-microphone",
+   "article": "监控拾音器产品综述：把现场声压变成可校时、可举证的原始音频，从 GA/T 1758 电声门槛到平衡远传与禁装合规",
+   "category": "video",
+   "categoryName": "视频物联",
+   "section": "监控拾音器产品综述 › 一、产品设计方案 › 1.2 五层结构：从声压到证据",
+   "text": "关键设计取向一：先定「用途分类」，再谈灵敏度。 A 类面向语音（柜台对话、审讯、窗口），带宽 250 Hz 4 kHz 恰好覆盖语音可懂度核心频段，抗环境噪声能力更好；B 类面向现场环境声（撬、砸、凿、锯、走动），带宽扩到 100 Hz 12 kHz，但也把风机、空调、工频谐波一并收进来。 用 B 类装在嘈杂大厅，等于主动把背景噪声放大进录像文件 。",
+   "url": "article.html?slug=surveillance-microphone"
+  },
+  {
+   "id": 4286,
+   "slug": "surveillance-microphone",
+   "article": "监控拾音器产品综述：把现场声压变成可校时、可举证的原始音频，从 GA/T 1758 电声门槛到平衡远传与禁装合规",
+   "category": "video",
+   "categoryName": "视频物联",
+   "section": "监控拾音器产品综述 › 一、产品设计方案 › 1.2 五层结构：从声压到证据",
+   "text": "关键设计取向二：输出阻抗 ≤100 Ω 是「长线驱动指标」，不是「阻抗匹配指标」。 音频设备间通常是「低阻输出（≤100 Ω）→ 高阻输入（10 kΩ 级）」的电压桥接，分压损失不到 0.1 dB；真正被 100 Ω 卡住的是长线分布电容形成的高频低通拐点（算例 4）。现场把拾音器接到 600 Ω 平衡输入或误当成话筒接入 XLR 低阻口，反而会衰减 6 dB 以上。",
+   "url": "article.html?slug=surveillance-microphone"
+  },
+  {
+   "id": 4287,
+   "slug": "surveillance-microphone",
+   "article": "监控拾音器产品综述：把现场声压变成可校时、可举证的原始音频，从 GA/T 1758 电声门槛到平衡远传与禁装合规",
+   "category": "video",
+   "categoryName": "视频物联",
+   "section": "监控拾音器产品综述 › 一、产品设计方案 › 1.2 五层结构：从声压到证据",
+   "text": "关键设计取向三：麦克风与扬声器共址时，AEC 是系统功能而非拾音器参数。 现行国家/行业标准对 AEC、AGC 均无量化数值，厂商样本写的「降噪 30 dB」「AGC 10 dB」属企业口径。收银台、门禁对讲点位若把拾音器与喇叭放在同一声学空间，扬声器直达声比远端来话高 20 40 dB，不做回音消除会出现啸叫与远端回声；AEC 收敛需要 200 500 ms 且双讲（doubttalk）时需暂停收敛，因此 证据采集通道与对讲通道宜物理分离或保留独立原始录音流 。",
+   "url": "article.html?slug=surveillance-microphone"
+  },
+  {
+   "id": 4288,
+   "slug": "surveillance-microphone",
+   "article": "监控拾音器产品综述：把现场声压变成可校时、可举证的原始音频，从 GA/T 1758 电声门槛到平衡远传与禁装合规",
+   "category": "video",
+   "categoryName": "视频物联",
+   "section": "监控拾音器产品综述 › 一、产品设计方案 › 1.3 系统架构图",
+   "text": "图 1：监控拾音器系统架构 （声学现场 → 换能/前置/调理/传输 → 同步编码与证据留存，以及「1 m/65 dB(A)」「等效噪声 ≤40 dB(A)」「采集延时 ≤200 ms」「≥30 日留存」四条工程锚点与禁装红线） ---",
+   "url": "article.html?slug=surveillance-microphone"
+  },
+  {
+   "id": 4289,
+   "slug": "surveillance-microphone",
+   "article": "监控拾音器产品综述：把现场声压变成可校时、可举证的原始音频，从 GA/T 1758 电声门槛到平衡远传与禁装合规",
+   "category": "video",
+   "categoryName": "视频物联",
+   "section": "监控拾音器产品综述 › 二、核心参数与选型 › 2.1 关键参数清单（14 项）",
+   "text": "# 参数 定义与工程意义 标准 / 典型口径 1 用途分类 A 类语音采集 / B 类现场环境声采集，决定频响与检听声源 GA/T 1758-2020 4.2、5.3.1 2 自由场频率响应 典型曲线覆盖范围 + 单只允差；A 类 250 Hz 4 kHz（相对 1 kHz 偏离 ≤10 dB）、B 类 100 Hz 12 kHz（≤5 dB），单只 ±3 dB GA/T 1758-2020 5.3.2 ；审讯用 50 Hz 15 kHz（GA/T 882-2014 4.3.1.3）",
+   "url": "article.html?slug=surveillance-microphone"
+  },
+  {
+   "id": 4290,
+   "slug": "surveillance-microphone",
+   "article": "监控拾音器产品综述：把现场声压变成可校时、可举证的原始音频，从 GA/T 1758 电声门槛到平衡远传与禁装合规",
+   "category": "video",
+   "categoryName": "视频物联",
+   "section": "监控拾音器产品综述 › 二、核心参数与选型 › 2.1 关键参数清单（14 项）",
+   "text": "3 自由场灵敏度级 额定值由制造商规定，单只允差 ±3 dB；可调式调节范围 ≥10 dB GA/T 1758-2020 5.3.3 ；审讯用 −40 dB±3 dB 4 输出阻抗 与额定值允差 ±30%，额定值宜 ≤100 Ω；决定长线电容高频响应 GA/T 1758-2020 5.3.4 、6.4.4（算例 4） 5 等效噪声级 固有噪声折合的等效声压级，直接决定系统底噪上限 GA/T 1758-2020 5.3.5 ≤40 dB(A) （算例 1、3） 6 总谐波失真 THD 84 dB SPL、250 Hz 与 1 kHz 正弦输入时的非线性失真 GA/T 1758-2020 5.3.7 ≤3% （算例 2）",
+   "url": "article.html?slug=surveillance-microphone"
+  },
+  {
+   "id": 4291,
+   "slug": "surveillance-microphone",
+   "article": "监控拾音器产品综述：把现场声压变成可校时、可举证的原始音频，从 GA/T 1758 电声门槛到平衡远传与禁装合规",
+   "category": "video",
+   "categoryName": "视频物联",
+   "section": "监控拾音器产品综述 › 二、核心参数与选型 › 2.1 关键参数清单（14 项）",
+   "text": "7 指向性响应图案 1 kHz 下 90°/135°/180°/270° 灵敏度级差 GA/T 1758-2020 表 3 ：全向 0 dB±3 dB；单向 135°/180° ≤−8 dB；双向 90° ≤−20 dB 8 信噪比提高量 SNRI 降噪开/关输出信噪比变化量，仅适用于带降噪功能的 A 类 GA/T 1758-2020 5.3.8 宜 ≥3 dB （ITU-T G.160-2012 App.II，8 kHz 采样） 9 供电与电压适应性 直流额定 75%/125%、交流 85%/110% 下功能正常；耐极性反接 GA/T 1758-2020 5.4.2 / 5.4.3 （算例 13）",
+   "url": "article.html?slug=surveillance-microphone"
+  },
+  {
+   "id": 4292,
+   "slug": "surveillance-microphone",
+   "article": "监控拾音器产品综述：把现场声压变成可校时、可举证的原始音频，从 GA/T 1758 电声门槛到平衡远传与禁装合规",
+   "category": "video",
+   "categoryName": "视频物联",
+   "section": "监控拾音器产品综述 › 二、核心参数与选型 › 2.1 关键参数清单（14 项）",
+   "text": "10 接口形态 宜用 RCA、BNC 或 3.5 mm 音频接口；长距离工程宜平衡输出 GA/T 1758-2020 5.2 ；GB 50395-2007 3.0.5 阻抗兼容 11 采样率 / 量化 语音对讲 ≥8 kHz·8 bit；环境声 ≥16 kHz·16 bit；审讯 16 kHz·16 bit；GB/T 28181 AAC 宜 8 kHz 单声道 GB 37300 修订稿 6.2.5（ 征求意见稿，非现行强制 ）；GA/T 882 4.3.1.4；GB/T 28181-2022 F.10（算例 7）",
+   "url": "article.html?slug=surveillance-microphone"
+  },
+  {
+   "id": 4293,
+   "slug": "surveillance-microphone",
+   "article": "监控拾音器产品综述：把现场声压变成可校时、可举证的原始音频，从 GA/T 1758 电声门槛到平衡远传与禁装合规",
+   "category": "video",
+   "categoryName": "视频物联",
+   "section": "监控拾音器产品综述 › 二、核心参数与选型 › 2.1 关键参数清单（14 项）",
+   "text": "12 编解码与封装 G.711 / G.723.1 / G.729 / SVAC / AAC（可扩展 G.722.1）；PS 封装；AAC 流类型 0x0F、建议 PT 102 GB/T 28181-2022 6.2、6.3、附录 C/F ；PSM：G.711A 0x90、G.711U 0x91、G.723.1 0x93、G.729 0x99（算例 8） 13 采集延时与校时 采集信息延时 ≤200 ms（加密引起 ≤400 ms）；校时间隔 ≤24 h、与北京时间偏差 ≤5 s GB 37300 修订稿 6.3 / 6.4（ 征求意见稿，作趋势参考 ）；GB/T 28181-2022 校时要求（算例 9）",
+   "url": "article.html?slug=surveillance-microphone"
+  },
+  {
+   "id": 4294,
+   "slug": "surveillance-microphone",
+   "article": "监控拾音器产品综述：把现场声压变成可校时、可举证的原始音频，从 GA/T 1758 电声门槛到平衡远传与禁装合规",
+   "category": "video",
+   "categoryName": "视频物联",
+   "section": "监控拾音器产品综述 › 二、核心参数与选型 › 2.1 关键参数清单（14 项）",
+   "text": "14 环境、防护与稳定性 外壳 ≥IP20；连续无故障工作 7 天；EMC 按 GB/T 30148-2013；安全按 GB 16796-2009 GA/T 1758-2020 5.1.3 / 5.6 / 5.7 / 5.8 ；户外点位工程上另按 IP66/防雷选型",
+   "url": "article.html?slug=surveillance-microphone"
+  },
+  {
+   "id": 4295,
+   "slug": "surveillance-microphone",
+   "article": "监控拾音器产品综述：把现场声压变成可校时、可举证的原始音频，从 GA/T 1758 电声门槛到平衡远传与禁装合规",
+   "category": "video",
+   "categoryName": "视频物联",
+   "section": "监控拾音器产品综述 › 二、核心参数与选型 › 2.1 关键参数清单（14 项）",
+   "text": "诚实边界 ：GA/T 1758-2020 是 推荐性公共安全行业标准 （现行），且 仅适用于有线模拟拾音器 ；无线拾音器与数字音频输出拾音器无专用产品标准，验收须回归系统级规范（GB 50395、GB 50348）与合同技术附件。GB 37300 修订稿（2026-07-28 草案）的采样率、延时、校时数值 尚不具强制效力 ，文中标注为「趋势口径」；AEC、AGC 与「拾音距离」三项 现行标准均无数值规定 。",
+   "url": "article.html?slug=surveillance-microphone"
+  },
+  {
+   "id": 4296,
+   "slug": "surveillance-microphone",
+   "article": "监控拾音器产品综述：把现场声压变成可校时、可举证的原始音频，从 GA/T 1758 电声门槛到平衡远传与禁装合规",
+   "category": "video",
+   "categoryName": "视频物联",
+   "section": "监控拾音器产品综述 › 二、核心参数与选型 › 2.2 选型六步法（先判合规位置，再判声学，最后判电声）",
+   "text": "第一步：先排除禁装区，不谈设备参数。 对照国务院令第 799 号第八条（客房/包间、学生宿舍与单位休息房间、公共浴室/卫生间/更衣室/哺乳室/试衣间内部，以及可窃听他人隐私的其他区域），并与第十三条显著提示标识、第十七条 30 日留存一并写进点位台账（算例 14）。 第二步：按用途定 A 类 / B 类。 只保语音对讲与对话复核选 A 类；需要撬、砸、凿、锯等动作声复核（周界、库房、设备间）选 B 类，同时核算背景噪声（算例 1）。 第三步：按房间声学定指向性与安装点。 小房间混响强时优先考虑单向/心形指向与临界距离，并配合吸声降低 $T {60}$，而不是一味提高灵敏度（算例 11）。",
+   "url": "article.html?slug=surveillance-microphone"
+  },
+  {
+   "id": 4297,
+   "slug": "surveillance-microphone",
+   "article": "监控拾音器产品综述：把现场声压变成可校时、可举证的原始音频，从 GA/T 1758 电声门槛到平衡远传与禁装合规",
+   "category": "video",
+   "categoryName": "视频物联",
+   "section": "监控拾音器产品综述 › 二、核心参数与选型 › 2.2 选型六步法（先判合规位置，再判声学，最后判电声）",
+   "text": "第四步：按链路长度定输出形态。 ≤20 m 可用非平衡 RCA/3.5 mm；超过 20 m 或穿越强电/电机区域，必须平衡双绞 + 屏蔽 + 音频隔离变压器；接入 IP 平台时确认编码与 GB/T 28181 映射（算例 4、5、8）。 第五步：核对电声检测报告与供电。 查 GA/T 1758-2020 表 7 的 A 类不合格项（检听、频响、灵敏度、输出阻抗、等效噪声级、指向性、THD、SNRI 等）是否覆盖，并核对 75% 125% 直流电压适应性与独立供电路径（算例 13）。",
+   "url": "article.html?slug=surveillance-microphone"
+  },
+  {
+   "id": 4298,
+   "slug": "surveillance-microphone",
+   "article": "监控拾音器产品综述：把现场声压变成可校时、可举证的原始音频，从 GA/T 1758 电声门槛到平衡远传与禁装合规",
+   "category": "video",
+   "categoryName": "视频物联",
+   "section": "监控拾音器产品综述 › 二、核心参数与选型 › 2.2 选型六步法（先判合规位置，再判声学，最后判电声）",
+   "text": "第六步：把同步与证据留痕写进验收。 校时源、音视频失步上限、原始码流哈希、AGC/降噪开关状态与处理日志一并交付；涉及司法用途时按 GA/T 1430/1431 与 SF/T 0119 执行（算例 9、14）。",
+   "url": "article.html?slug=surveillance-microphone"
+  },
+  {
+   "id": 4299,
+   "slug": "surveillance-microphone",
+   "article": "监控拾音器产品综述：把现场声压变成可校时、可举证的原始音频，从 GA/T 1758 电声门槛到平衡远传与禁装合规",
+   "category": "video",
+   "categoryName": "视频物联",
+   "section": "监控拾音器产品综述 › 二、核心参数与选型 › 2.3 A/B 类、指向性与链路形态对照",
+   "text": "维度 选项 适用点位 主要代价 / 风险 用途分类 A 类（语音） 服务台、收银、窗口、审讯室、对讲点位 动作声（凿/锯）高频与低频细节不全，不作周界声音复核 用途分类 B 类（环境声） 周界、库房、配电间、设备机房 100 Hz 12 kHz 全收，风机/工频噪声抬高底噪，AGC 更易频繁动作 指向性 全向 开放大厅、多人围坐的审讯桌 360° 均匀收音，混响与邻座串音无法抑制（算例 11） 指向性 单向（心形/超心形） 单人窗口、柜台、指定说话方向 需对准声源；安装角度偏差直接抬升噪声 指向性 双向（8 字） 对坐两人对话、狭长通道 垂直轴 90° 衰减 ≤−20 dB，安装姿态要求高",
+   "url": "article.html?slug=surveillance-microphone"
+  },
+  {
+   "id": 4300,
+   "slug": "surveillance-microphone",
+   "article": "监控拾音器产品综述：把现场声压变成可校时、可举证的原始音频，从 GA/T 1758 电声门槛到平衡远传与禁装合规",
+   "category": "video",
+   "categoryName": "视频物联",
+   "section": "监控拾音器产品综述 › 二、核心参数与选型 › 2.3 A/B 类、指向性与链路形态对照",
+   "text": "链路 模拟平衡远传 已有模拟 DVR / 矩阵、强电干扰区 需独立供电与隔离，长线须核对分布电容 链路 数字/网络拾音 新建 IP 监控、GB/T 28181 联网 标准产品口径空白；须核对采样率、编码、延时与校时",
+   "url": "article.html?slug=surveillance-microphone"
+  },
+  {
+   "id": 4301,
+   "slug": "surveillance-microphone",
+   "article": "监控拾音器产品综述：把现场声压变成可校时、可举证的原始音频，从 GA/T 1758 电声门槛到平衡远传与禁装合规",
+   "category": "video",
+   "categoryName": "视频物联",
+   "section": "监控拾音器产品综述 › 二、核心参数与选型 › 2.4 模拟远传与数字接入两条信号链",
+   "text": "图 2：两条音频信号链与三条工程红线 （上：平衡模拟远传的 100 Ω 输出 / 10 kΩ 输入 / 隔离变压器 / 共模与地环路；下：数字拾音的采样 / 编码 / GB/T 28181 RTP 与 PS 封装；右侧三条红线：≤100 Ω、75% 125% 电源、≤200 ms 采集延时）",
+   "url": "article.html?slug=surveillance-microphone"
+  },
+  {
+   "id": 4302,
+   "slug": "surveillance-microphone",
+   "article": "监控拾音器产品综述：把现场声压变成可校时、可举证的原始音频，从 GA/T 1758 电声门槛到平衡远传与禁装合规",
+   "category": "video",
+   "categoryName": "视频物联",
+   "section": "监控拾音器产品综述 › 二、核心参数与选型 › 2.5 三条选型红线",
+   "text": "红线一：不把厂家「拾音面积/距离」当验收指标，也不把 AEC/AGC 宣传值当标准值。 验收只认 GA/T 1758-2020 的检听 + 电声指标 + 7 天稳定性 + IP20 + EMC，加上系统级「声音复核清晰可辨、音视频同步、原始完整性」（算例 1、3）。 红线二：模拟长线必须平衡、屏蔽、单端接地并加隔离，禁止与强电共管共槽。 非平衡 RCA 拉 50 m 穿过配电间，50 mV 地电位差就能把 5.6 mV 的有用信号彻底淹没（算例 5）。 红线三：先做禁装区与声学覆盖勘测，再打孔。 高灵敏度全向拾音器可以「听穿」隔断；一旦落入国务院令第 799 号第八条范围，技术参数再漂亮也属于违法安装（算例 14）。 ---",
+   "url": "article.html?slug=surveillance-microphone"
+  },
+  {
+   "id": 4303,
+   "slug": "surveillance-microphone",
+   "article": "监控拾音器产品综述：把现场声压变成可校时、可举证的原始音频，从 GA/T 1758 电声门槛到平衡远传与禁装合规",
+   "category": "video",
+   "categoryName": "视频物联",
+   "section": "监控拾音器产品综述 › 三、技术原理 › 3.1 声—电—码—证据四层物理基础",
+   "text": "第一层：换能。 驻极体（ECM）与 MEMS 麦克风本质都是「声压推动振膜 → 两极板间距变化 → 电容变化 → 在恒定偏置下转为电压变化」。自由场灵敏度级把 1 Pa（94 dB SPL）下的开路输出电压折算为 dBV/Pa；GA/T 1758-2020 在额定条件下以 1 kHz、84 dB SPL 平面波自由场作参考点（6.1.3），单只与额定值允差 ±3 dB。 第二层：放大与噪声。 等效噪声级 $L {N,\\mathrm{eq}}$ 是拾音器自身电路噪声折合到输入端的声压级，它与现场背景噪声 $L {\\mathrm{bg}}$ 按 能量（平方和） 叠加，而非分贝直接相加：",
+   "url": "article.html?slug=surveillance-microphone"
+  },
+  {
+   "id": 4304,
+   "slug": "surveillance-microphone",
+   "article": "监控拾音器产品综述：把现场声压变成可校时、可举证的原始音频，从 GA/T 1758 电声门槛到平衡远传与禁装合规",
+   "category": "video",
+   "categoryName": "视频物联",
+   "section": "监控拾音器产品综述 › 三、技术原理 › 3.1 声—电—码—证据四层物理基础",
+   "text": "$$L {N,\\Sigma}=10\\log {10}\\!\\left(10^{L {N,\\mathrm{eq}}/10}+10^{L {\\mathrm{bg}}/10}\\right)$$ 底噪一旦确定，可用动态范围就被封顶；提高前置增益只会同比例放大信号与噪声，不能改善信噪比。",
+   "url": "article.html?slug=surveillance-microphone"
+  },
+  {
+   "id": 4305,
+   "slug": "surveillance-microphone",
+   "article": "监控拾音器产品综述：把现场声压变成可校时、可举证的原始音频，从 GA/T 1758 电声门槛到平衡远传与禁装合规",
+   "category": "video",
+   "categoryName": "视频物联",
+   "section": "监控拾音器产品综述 › 三、技术原理 › 3.1 声—电—码—证据四层物理基础",
+   "text": "第三层：调理与传输。 前置放大把 mV 级信号抬到线路电平（典型 1 Vrms 满量程）；AGC 通过压缩比换取远近都能听清，代价是抹掉绝对声压信息；降噪按 ITU-T G.160-2012 Appendix II 评价 SNRI。模拟链路受输出阻抗与线间电容的 RC 低通、共模干扰与地环路三重制约；数字链路则把连续声波按奈奎斯特采样、按 16 bit 等量化，再送 G.711/AAC 等编码器。",
+   "url": "article.html?slug=surveillance-microphone"
+  },
+  {
+   "id": 4306,
+   "slug": "surveillance-microphone",
+   "article": "监控拾音器产品综述：把现场声压变成可校时、可举证的原始音频，从 GA/T 1758 电声门槛到平衡远传与禁装合规",
+   "category": "video",
+   "categoryName": "视频物联",
+   "section": "监控拾音器产品综述 › 三、技术原理 › 3.1 声—电—码—证据四层物理基础",
+   "text": "第四层：同步与证据。 GB 50395-2007 强条 5.0.5 要求声音与图像信息具有原始完整性，6.0.7(4) 要求同步记录与同步回放。工程上「同步」包含两件事： 采样级的时间戳一致 （同源校时、RTP 时间戳/PS 封装）与 内容级的原始性可证 （原始文件哈希、处理链留痕、不得无记录地替换或降噪）。",
+   "url": "article.html?slug=surveillance-microphone"
+  },
+  {
+   "id": 4307,
+   "slug": "surveillance-microphone",
+   "article": "监控拾音器产品综述：把现场声压变成可校时、可举证的原始音频，从 GA/T 1758 电声门槛到平衡远传与禁装合规",
+   "category": "video",
+   "categoryName": "视频物联",
+   "section": "监控拾音器产品综述 › 三、技术原理 › 3.2 十四笔原创工程算例",
+   "text": "以下算例统一采用工程基准/演示参数，并逐条标明来源；凡标准未给数值处均写明「工程基准」或「演示估算」，不与强制性条款混淆。",
+   "url": "article.html?slug=surveillance-microphone"
+  },
+  {
+   "id": 4308,
+   "slug": "surveillance-microphone",
+   "article": "监控拾音器产品综述：把现场声压变成可校时、可举证的原始音频，从 GA/T 1758 电声门槛到平衡远传与禁装合规",
+   "category": "video",
+   "categoryName": "视频物联",
+   "section": "监控拾音器产品综述 › 三、技术原理 › 3.2 十四笔原创工程算例 › 【原创算例 1】距离—背景噪声—可懂度三角：为什么「覆盖 100 m²」写不进验收",
+   "text": "设 GA/T 1758-2020 6.4.1 检听声源在 1 m 处产生 $L {p,1\\mathrm{m}}=65\\ \\mathrm{dB(A)}$，自由场点声源按 $1/r$ 衰减： $$L p(r)=L {p,1\\mathrm{m}}-20\\log {10}r$$ 取等效噪声级上限 $L {N,\\mathrm{eq}}=40\\ \\mathrm{dB(A)}$（GA/T 1758-2020 5.3.5），背景噪声 $L {\\mathrm{bg}}=45\\ \\mathrm{dB(A)}$（GB 50394-2007 条文说明 5.2.9 条件），先按能量叠加求合成底噪：",
+   "url": "article.html?slug=surveillance-microphone"
+  },
+  {
+   "id": 4309,
+   "slug": "surveillance-microphone",
+   "article": "监控拾音器产品综述：把现场声压变成可校时、可举证的原始音频，从 GA/T 1758 电声门槛到平衡远传与禁装合规",
+   "category": "video",
+   "categoryName": "视频物联",
+   "section": "监控拾音器产品综述 › 三、技术原理 › 3.2 十四笔原创工程算例 › 【原创算例 1】距离—背景噪声—可懂度三角：为什么「覆盖 100 m²」写不进验收",
+   "text": "$$L {N,\\Sigma}=10\\log {10}\\!\\left(10^{4.0}+10^{4.5}\\right)=46.19\\ \\mathrm{dB(A)}$$ 若取语音可懂度的工程基准 SNR ≥15 dB（演示基准，非标准条款），要求 $L p(r)\\ge46.19+15=61.19\\ \\mathrm{dB(A)}$，反推： $$r {\\max}=10^{(65-61.19)/20}=1.55\\ \\mathrm{m}\\quad\\Rightarrow\\quad S=\\pi r^2\\approx7.5\\ \\mathrm{m^2}$$",
+   "url": "article.html?slug=surveillance-microphone"
+  },
+  {
+   "id": 4310,
+   "slug": "surveillance-microphone",
+   "article": "监控拾音器产品综述：把现场声压变成可校时、可举证的原始音频，从 GA/T 1758 电声门槛到平衡远传与禁装合规",
+   "category": "video",
+   "categoryName": "视频物联",
+   "section": "监控拾音器产品综述 › 三、技术原理 › 3.2 十四笔原创工程算例 › 【原创算例 1】距离—背景噪声—可懂度三角：为什么「覆盖 100 m²」写不进验收",
+   "text": "若要求较清晰的复核 SNR ≥25 dB，则 $r {\\max}=0.49\\ \\mathrm{m}$；背景噪声升到 65 dB(A)（大厅/收银台）时 $L {N,\\Sigma}=65.01\\ \\mathrm{dB(A)}$，按 65 dB(A) 正常语音只能听清 $0.18\\ \\mathrm{m}$，除非声源提高到 85 dB(A)（喊话/敲击），此时才回到 $1.78\\ \\mathrm{m}$。 结论：可听半径随声源声压与背景噪声剧烈变化，差 10 20 倍；厂商标称的「覆盖 50 100 m²」隐含了更高声压与 AGC/降噪条件，不能作为验收数值。",
+   "url": "article.html?slug=surveillance-microphone"
+  },
+  {
+   "id": 4311,
+   "slug": "surveillance-microphone",
+   "article": "监控拾音器产品综述：把现场声压变成可校时、可举证的原始音频，从 GA/T 1758 电声门槛到平衡远传与禁装合规",
+   "category": "video",
+   "categoryName": "视频物联",
+   "section": "监控拾音器产品综述 › 三、技术原理 › 3.2 十四笔原创工程算例 › 【原创算例 2】84 dB 参考点下的增益预算与 100 dB 削波账",
+   "text": "取典型灵敏度 $-35\\ \\mathrm{dBV/Pa}$（演示基准，GA/T 1758 允差 ±3 dB）：1 Pa 输出 $10^{-35/20}=17.78\\ \\mathrm{mV}$。84 dB SPL 对应声压： $$p {84}=20\\times10^{-6}\\times10^{84/20}=0.3175\\ \\mathrm{Pa}$$ 前置输出 $U {84}=17.78\\ \\mathrm{mV}\\times0.3175=5.64\\ \\mathrm{mV}$。若后端线路输入满量程为 1 Vrms，需要增益：",
+   "url": "article.html?slug=surveillance-microphone"
+  },
+  {
+   "id": 4312,
+   "slug": "surveillance-microphone",
+   "article": "监控拾音器产品综述：把现场声压变成可校时、可举证的原始音频，从 GA/T 1758 电声门槛到平衡远传与禁装合规",
+   "category": "video",
+   "categoryName": "视频物联",
+   "section": "监控拾音器产品综述 › 三、技术原理 › 3.2 十四笔原创工程算例 › 【原创算例 2】84 dB 参考点下的增益预算与 100 dB 削波账",
+   "text": "$$G=20\\log {10}\\!\\left(\\frac{1}{0.00564}\\right)=44.98\\ \\mathrm{dB}\\approx45\\ \\mathrm{dB}$$",
+   "url": "article.html?slug=surveillance-microphone"
+  },
+  {
+   "id": 4313,
+   "slug": "surveillance-microphone",
+   "article": "监控拾音器产品综述：把现场声压变成可校时、可举证的原始音频，从 GA/T 1758 电声门槛到平衡远传与禁装合规",
+   "category": "video",
+   "categoryName": "视频物联",
+   "section": "监控拾音器产品综述 › 三、技术原理 › 3.2 十四笔原创工程算例 › 【原创算例 2】84 dB 参考点下的增益预算与 100 dB 削波账",
+   "text": "灵敏度允差 ±3 dB 加上标准要求的 ≥10 dB 可调范围，增益链须预留 ≥16 dB 调节余量。再看强声：100 dB SPL 对应 $p=2\\ \\mathrm{Pa}$，经同样灵敏度与 45 dB 增益后输出 $6.32\\ \\mathrm{Vrms}$，是 1 Vrms 满量程的 6.3 倍—— 必然削波，总谐波失真突破 GA/T 1758-2020 5.3.7 的 ≤3% 红线 。这就是「把增益调到最大」在现场反而破音失真的定量原因，也是必须设置 AGC/限幅或选用高动态范围前端的原因。",
+   "url": "article.html?slug=surveillance-microphone"
+  },
+  {
+   "id": 4314,
+   "slug": "surveillance-microphone",
+   "article": "监控拾音器产品综述：把现场声压变成可校时、可举证的原始音频，从 GA/T 1758 电声门槛到平衡远传与禁装合规",
+   "category": "video",
+   "categoryName": "视频物联",
+   "section": "监控拾音器产品综述 › 三、技术原理 › 3.2 十四笔原创工程算例 › 【原创算例 3】等效噪声级 40 dB(A) 能给出多少信噪比：两套 SNR 口径不可混用",
+   "text": "在算例 1 条件下，84 dB SPL 参考点相对合成底噪 46.19 dB(A) 的最大信噪比为 $84-46.19=37.81\\ \\mathrm{dB}$。注意 GB 50394-2007 条文说明 5.2.9 的「信噪比 ≥45 dB」是 声音复核装置在规定灵敏度与现场条件下的系统检听口径 ，GA/T 882-2014 4.3.1.3 的「信噪比 65 dB、动态范围 96 dB」是 讯问同步录音录像系统的设备/系统指标 ——两者都不是「65 dB(A) 远处说话相对 45 dB(A) 背景的路径信噪比」。",
+   "url": "article.html?slug=surveillance-microphone"
+  },
+  {
+   "id": 4315,
+   "slug": "surveillance-microphone",
+   "article": "监控拾音器产品综述：把现场声压变成可校时、可举证的原始音频，从 GA/T 1758 电声门槛到平衡远传与禁装合规",
+   "category": "video",
+   "categoryName": "视频物联",
+   "section": "监控拾音器产品综述 › 三、技术原理 › 3.2 十四笔原创工程算例 › 【原创算例 3】等效噪声级 40 dB(A) 能给出多少信噪比：两套 SNR 口径不可混用",
+   "text": "用低噪声条件演示：若审讯室背景 30 dB(A)、拾音器等效噪声 20 dB(A)，合成底噪 30.41 dB(A)，84 dB 信号下也仅 $84-30.41=53.59\\ \\mathrm{dB}$；要达到 65 dB 需把参考输入抬到 95.4 dB 或进一步压低底噪。 工程结论：选型比对时，必须把「电声 SNR（标准参考点）」「系统复核 SNR（现场检听）」「路径 SNR（声学传播）」三张账分开列，禁止拿 A 家 65 dB 去压 B 家 45 dB。",
+   "url": "article.html?slug=surveillance-microphone"
+  },
+  {
+   "id": 4316,
+   "slug": "surveillance-microphone",
+   "article": "监控拾音器产品综述：把现场声压变成可校时、可举证的原始音频，从 GA/T 1758 电声门槛到平衡远传与禁装合规",
+   "category": "video",
+   "categoryName": "视频物联",
+   "section": "监控拾音器产品综述 › 三、技术原理 › 3.2 十四笔原创工程算例 › 【原创算例 4】输出阻抗 ≤100 Ω 的真实作用：长线分布电容 RC 低通",
+   "text": "GA/T 1758-2020 5.3.4 要求输出阻抗与额定值允差 ±30%、额定值宜 ≤100 Ω。取超五类/音频屏蔽线典型分布电容 $C=15\\ \\mathrm{nF}/100\\mathrm{m}$（工程基准），后级输入阻抗 10 kΩ。先看电压分压： $$20\\log {10}\\!\\frac{10\\,000}{10\\,000+100}=-0.086\\ \\mathrm{dB}$$ 分压几乎无损；真正起作用的是输出阻抗与线电容构成的低通，拐点 $f c=1/(2\\pi R o C)$： 输出阻抗 $R o$ $f c$（100 m 线） 12 kHz 处衰减 对 B 类 100 Hz 12 kHz 的影响",
+   "url": "article.html?slug=surveillance-microphone"
+  },
+  {
+   "id": 4317,
+   "slug": "surveillance-microphone",
+   "article": "监控拾音器产品综述：把现场声压变成可校时、可举证的原始音频，从 GA/T 1758 电声门槛到平衡远传与禁装合规",
+   "category": "video",
+   "categoryName": "视频物联",
+   "section": "监控拾音器产品综述 › 三、技术原理 › 3.2 十四笔原创工程算例 › 【原创算例 4】输出阻抗 ≤100 Ω 的真实作用：长线分布电容 RC 低通",
+   "text": "100 Ω 106.1 kHz −0.055 dB 合格 10 kΩ（高阻话筒口径） 1.06 kHz −21.10 dB 高频被砍光，B 类彻底不合格 结论：≤100 Ω 不是为了「阻抗匹配」，而是为了驱动长线电容，把 RC 拐点推到音频带宽之外。 距离翻倍电容翻倍，100 Ω 在 200 m 时 $f c\\approx53\\ \\mathrm{kHz}$ 仍够用，但此时供电压降与共模干扰会先成为瓶颈（算例 5、13）。",
+   "url": "article.html?slug=surveillance-microphone"
+  },
+  {
+   "id": 4318,
+   "slug": "surveillance-microphone",
+   "article": "监控拾音器产品综述：把现场声压变成可校时、可举证的原始音频，从 GA/T 1758 电声门槛到平衡远传与禁装合规",
+   "category": "video",
+   "categoryName": "视频物联",
+   "section": "监控拾音器产品综述 › 三、技术原理 › 3.2 十四笔原创工程算例 › 【原创算例 5】20 mV 共模与 50 mV 地环路：单端与平衡差 60 dB",
+   "text": "沿用算例 2 的 5.64 mV 有用信号，附近变频器/电机在双绞线上感应 20 mV 共模干扰（工程基准）。 非平衡（RCA 单端） ：共模直接转差模，干扰比信号高 $20\\log {10}(20/5.64)=+11.0\\ \\mathrm{dB}$ → 信噪比 −11.0 dB ，语音被工频与电机噪声淹没。 平衡传输 + CMRR 60 dB （工程基准）：残余干扰 $20\\ \\mathrm{mV}/1000=20\\ \\mu\\mathrm{V}$，比信号低 49.0 dB （SNR +49.0 dB），可懂。",
+   "url": "article.html?slug=surveillance-microphone"
+  },
+  {
+   "id": 4319,
+   "slug": "surveillance-microphone",
+   "article": "监控拾音器产品综述：把现场声压变成可校时、可举证的原始音频，从 GA/T 1758 电声门槛到平衡远传与禁装合规",
+   "category": "video",
+   "categoryName": "视频物联",
+   "section": "监控拾音器产品综述 › 三、技术原理 › 3.2 十四笔原创工程算例 › 【原创算例 5】20 mV 共模与 50 mV 地环路：单端与平衡差 60 dB",
+   "text": "再看地环路：两设备分别接不同配电回路，地电位差 $\\Delta V g=50\\ \\mathrm{mV}$（GB 50395-2007 8.0.1 要求摄像机宜统一供电或同相供电，正是为了避免此类电位差）。非平衡直连时干扰比信号高 18.96 dB ；加 1:1 音频隔离变压器（CMRR 60 dB）后残余 50 μV，比信号低 41.04 dB 。 结论：模拟长线的成败在「平衡 + 屏蔽 + 单端接地 + 隔离」，不在拾音器灵敏度多高。",
+   "url": "article.html?slug=surveillance-microphone"
+  },
+  {
+   "id": 4320,
+   "slug": "surveillance-microphone",
+   "article": "监控拾音器产品综述：把现场声压变成可校时、可举证的原始音频，从 GA/T 1758 电声门槛到平衡远传与禁装合规",
+   "category": "video",
+   "categoryName": "视频物联",
+   "section": "监控拾音器产品综述 › 三、技术原理 › 3.2 十四笔原创工程算例 › 【原创算例 6】AGC 4:1 压缩：换来远近都能听清，抹掉声压绝对值",
+   "text": "设现场从轻声 55 dB SPL 到喊话 85 dB SPL，动态跨度 30 dB。若 AGC 门限 −30 dBV、压缩比 4:1（工程基准），压缩区输出变化量： $$\\Delta L {\\mathrm{out}}=\\frac{\\Delta L {\\mathrm{in}}}{4}=\\frac{30}{4}=7.5\\ \\mathrm{dB}$$",
+   "url": "article.html?slug=surveillance-microphone"
+  },
+  {
+   "id": 4321,
+   "slug": "surveillance-microphone",
+   "article": "监控拾音器产品综述：把现场声压变成可校时、可举证的原始音频，从 GA/T 1758 电声门槛到平衡远传与禁装合规",
+   "category": "video",
+   "categoryName": "视频物联",
+   "section": "监控拾音器产品综述 › 三、技术原理 › 3.2 十四笔原创工程算例 › 【原创算例 6】AGC 4:1 压缩：换来远近都能听清，抹掉声压绝对值",
+   "text": "收益是远近两个说话人在录音里音量接近；代价有两条：① 绝对声压信息被压缩，事后无法从录音电平反推「当时是低语还是喊叫」，削弱证据证明力；② AGC 释放时间若为 100 500 ms，会把「啪」的一声敲击瞬态压低，而撬/砸/凿类动作声恰恰依赖瞬态。 工程做法：证据主通道关 AGC 或保留无损原始流，另开一路 AGC 供实时监听；并在元数据里记录 AGC 开关状态。",
+   "url": "article.html?slug=surveillance-microphone"
+  },
+  {
+   "id": 4322,
+   "slug": "surveillance-microphone",
+   "article": "监控拾音器产品综述：把现场声压变成可校时、可举证的原始音频，从 GA/T 1758 电声门槛到平衡远传与禁装合规",
+   "category": "video",
+   "categoryName": "视频物联",
+   "section": "监控拾音器产品综述 › 三、技术原理 › 3.2 十四笔原创工程算例 › 【原创算例 7】采样率与量化：16 kHz 采样保不住 B 类 12 kHz 频响",
+   "text": "按奈奎斯特准则，采样率 $f s$ 只能无混叠保留 $f s/2$ 以下频谱： 语音对讲 ≥8 kHz / 8 bit（GB 37300 修订稿 6.2.5 趋势口径）：带宽 4 kHz，恰好覆盖 A 类 250 Hz 4 kHz；8 bit 理论信噪比 $6.02\\times8+1.76=49.92\\ \\mathrm{dB}$。",
+   "url": "article.html?slug=surveillance-microphone"
+  },
+  {
+   "id": 4323,
+   "slug": "surveillance-microphone",
+   "article": "监控拾音器产品综述：把现场声压变成可校时、可举证的原始音频，从 GA/T 1758 电声门槛到平衡远传与禁装合规",
+   "category": "video",
+   "categoryName": "视频物联",
+   "section": "监控拾音器产品综述 › 三、技术原理 › 3.2 十四笔原创工程算例 › 【原创算例 7】采样率与量化：16 kHz 采样保不住 B 类 12 kHz 频响",
+   "text": "环境声 ≥16 kHz / 16 bit：带宽 8 kHz， 仍低于 GA/T 1758-2020 B 类的 12 kHz 上限 ；若要完整保留 B 类频响，采样率须 ≥24 kHz（工程常用 32 kHz 或 48 kHz）。16 bit 理论信噪比 $6.02\\times16+1.76=98.08\\ \\mathrm{dB}$，与 GA/T 882-2014 动态范围 96 dB 大致同量级。",
+   "url": "article.html?slug=surveillance-microphone"
+  },
+  {
+   "id": 4324,
+   "slug": "surveillance-microphone",
+   "article": "监控拾音器产品综述：把现场声压变成可校时、可举证的原始音频，从 GA/T 1758 电声门槛到平衡远传与禁装合规",
+   "category": "video",
+   "categoryName": "视频物联",
+   "section": "监控拾音器产品综述 › 三、技术原理 › 3.2 十四笔原创工程算例 › 【原创算例 7】采样率与量化：16 kHz 采样保不住 B 类 12 kHz 频响",
+   "text": "再算存储（单声道，30 日）：16 kHz·16 bit PCM = 256 kbps = 2.7648 GB/天 → 82.94 GB/路/30 日 ；1000 路 = 82.94 TB 。对比同 1000 路 2 Mbps 视频 30 日约 648 TB，音频占 12.8%（PCM）或 3.2%（G.711 64 kbps → 20.74 TB）。 结论：音频存储不是「可以忽略」的小数，但比视频小一个量级；真正的瓶颈是检索与同步。",
+   "url": "article.html?slug=surveillance-microphone"
+  },
+  {
+   "id": 4325,
+   "slug": "surveillance-microphone",
+   "article": "监控拾音器产品综述：把现场声压变成可校时、可举证的原始音频，从 GA/T 1758 电声门槛到平衡远传与禁装合规",
+   "category": "video",
+   "categoryName": "视频物联",
+   "section": "监控拾音器产品综述 › 三、技术原理 › 3.2 十四笔原创工程算例 › 【原创算例 8】编码码率与 GB/T 28181 兼容：1000 路同时回传需 64 Mbps",
+   "text": "GB/T 28181-2022 6.2 / 附录 F 规定音频编码应支持 G.711 / G.723.1 / G.729 / SVAC / AAC 之一，解码应同时支持全部；AAC 建议 PT 102、8 kHz 单声道，PS 流类型 0x0F；G.711A 0x90 / G.711U 0x91 / G.722.1 0x92 / G.723.1 0x93 / G.729 0x99 / SVAC 音频 0x9B。 编码 典型码率 1000 路并发回传 30 日存储（1000 路） 工程取向 G.711 A/μ 律 64 kbps 64.0 Mbps 20.74 TB 无损语音算法、兼容最好，占用带宽最高",
+   "url": "article.html?slug=surveillance-microphone"
+  },
+  {
+   "id": 4326,
+   "slug": "surveillance-microphone",
+   "article": "监控拾音器产品综述：把现场声压变成可校时、可举证的原始音频，从 GA/T 1758 电声门槛到平衡远传与禁装合规",
+   "category": "video",
+   "categoryName": "视频物联",
+   "section": "监控拾音器产品综述 › 三、技术原理 › 3.2 十四笔原创工程算例 › 【原创算例 8】编码码率与 GB/T 28181 兼容：1000 路同时回传需 64 Mbps",
+   "text": "G.729 8 kbps 8.0 Mbps 2.59 TB 带宽省 8 倍，有算法延迟且损伤细节 AAC（8 kHz 单声道） 16 32 kbps（厂商口径） 16 32 Mbps 5.18 10.37 TB 2022 版新增，需与平台逐项核对 SDP/fmtp 结论：全时回传 1000 路 G.711 要额外 64 Mbps 上行，所以工程上通常只在报警联动、对讲与抽查复核时拉起音频流，录像本地仍按与视频同步的方式落盘。",
+   "url": "article.html?slug=surveillance-microphone"
+  },
+  {
+   "id": 4327,
+   "slug": "surveillance-microphone",
+   "article": "监控拾音器产品综述：把现场声压变成可校时、可举证的原始音频，从 GA/T 1758 电声门槛到平衡远传与禁装合规",
+   "category": "video",
+   "categoryName": "视频物联",
+   "section": "监控拾音器产品综述 › 三、技术原理 › 3.2 十四笔原创工程算例 › 【原创算例 9】音视频同步 200 ms 时延预算：五段加起来刚好贴线",
+   "text": "以 GB 37300 修订稿 6.3「采集信息延时 ≤200 ms（加密引起 ≤400 ms）」为参考红线，做端到端分解（演示估算）： 环节 预算 说明 声学传播（10 m） $10/343=29.2$ ms 声速 343 m/s，远距离说话本身就有延迟 拾音器前置 + 降噪/AEC 缓冲 30 ms 降噪帧长与 AEC 收敛缓冲 ADC + 编码帧 30 ms G.711 常按 20 ms 帧打包，含处理余量 RTP 抖动缓冲 + 网络 60 ms 含网络抖动与重排 解码 + 播放/落盘缓冲 50 ms 与视频帧对齐所需（25 fps = 40 ms/帧） 合计 199.2 ms 几乎贴住 200 ms 红线，无加密余量",
+   "url": "article.html?slug=surveillance-microphone"
+  },
+  {
+   "id": 4328,
+   "slug": "surveillance-microphone",
+   "article": "监控拾音器产品综述：把现场声压变成可校时、可举证的原始音频，从 GA/T 1758 电声门槛到平衡远传与禁装合规",
+   "category": "video",
+   "categoryName": "视频物联",
+   "section": "监控拾音器产品综述 › 三、技术原理 › 3.2 十四笔原创工程算例 › 【原创算例 9】音视频同步 200 ms 时延预算：五段加起来刚好贴线",
+   "text": "一旦开启 GB 35114 加密（修订稿允许加密引起额外 ≤400 ms）或走跨级级联，端到端就会超限。更隐蔽的坑是 时钟不同源 ：模拟音频直连 NVR、视频走 IP 平台，两边各自守时，GB 37300 修订稿 6.4.3/6.4.4 要求校时间隔 ≤24 h、与北京时间偏差 ≤5 s，若未接统一 NTP/SIP 校时，回放时「嘴型与声音错位」可达秒级甚至分钟级，证据链直接失效。",
+   "url": "article.html?slug=surveillance-microphone"
+  },
+  {
+   "id": 4329,
+   "slug": "surveillance-microphone",
+   "article": "监控拾音器产品综述：把现场声压变成可校时、可举证的原始音频，从 GA/T 1758 电声门槛到平衡远传与禁装合规",
+   "category": "video",
+   "categoryName": "视频物联",
+   "section": "监控拾音器产品综述 › 三、技术原理 › 3.2 十四笔原创工程算例 › 【原创算例 10】风噪动压量级：户外拾音器为什么必须加防风罩与高通",
+   "text": "湍流脉动动压上限可用 $q=\\tfrac12\\rho v^2$ 估量（$\\rho=1.225\\ \\mathrm{kg/m^3}$，工程示意）： $v=5\\ \\mathrm{m/s}$（三级风）：$q=15.31\\ \\mathrm{Pa}$，折算声压级 $20\\log {10}(15.31/20\\times10^{-6})=117.7\\ \\mathrm{dB}$； $v=10\\ \\mathrm{m/s}$（五级风）：$q=61.3\\ \\mathrm{Pa}$，折算 129.7 dB 。",
+   "url": "article.html?slug=surveillance-microphone"
+  },
+  {
+   "id": 4330,
+   "slug": "surveillance-microphone",
+   "article": "监控拾音器产品综述：把现场声压变成可校时、可举证的原始音频，从 GA/T 1758 电声门槛到平衡远传与禁装合规",
+   "category": "video",
+   "categoryName": "视频物联",
+   "section": "监控拾音器产品综述 › 三、技术原理 › 3.2 十四笔原创工程算例 › 【原创算例 10】风噪动压量级：户外拾音器为什么必须加防风罩与高通",
+   "text": "这是「动压全部转为传声器表面脉动压强」的上过量级（实际转换效率远小于 1，故仅作数量级说明），但足以解释为什么户外 65 dB(A) 语音在风中瞬间不可用。工程对策三层：① 防风海绵/毛套衰减风噪（厂商口径常 15 25 dB，非标准值）；② 120 150 Hz 高通切掉风噪主导的低频湍流（注意 B 类 100 Hz 下限会被牺牲）；③ 麦克风背风安装、远离风管与墙面边缘涡街。 选型时不要指望靠 AGC 压风噪——AGC 会把风声一起抬上来。",
+   "url": "article.html?slug=surveillance-microphone"
+  },
+  {
+   "id": 4331,
+   "slug": "surveillance-microphone",
+   "article": "监控拾音器产品综述：把现场声压变成可校时、可举证的原始音频，从 GA/T 1758 电声门槛到平衡远传与禁装合规",
+   "category": "video",
+   "categoryName": "视频物联",
+   "section": "监控拾音器产品综述 › 三、技术原理 › 3.2 十四笔原创工程算例 › 【原创算例 11】临界距离与指向性：为什么换房间比换拾音器更有效",
+   "text": "4 m × 3 m × 2.8 m 审讯室体积 $V=33.6\\ \\mathrm{m^3}$，设混响时间 $T {60}=0.4\\ \\mathrm{s}$。Sabine 临界距离（直达声等于混响声的距离，工程基准公式）： $$r c=0.057\\sqrt{\\frac{V}{T {60}}}=0.057\\sqrt{\\frac{33.6}{0.4}}=0.522\\ \\mathrm{m}$$",
+   "url": "article.html?slug=surveillance-microphone"
+  },
+  {
+   "id": 4332,
+   "slug": "surveillance-microphone",
+   "article": "监控拾音器产品综述：把现场声压变成可校时、可举证的原始音频，从 GA/T 1758 电声门槛到平衡远传与禁装合规",
+   "category": "video",
+   "categoryName": "视频物联",
+   "section": "监控拾音器产品综述 › 三、技术原理 › 3.2 十四笔原创工程算例 › 【原创算例 11】临界距离与指向性：为什么换房间比换拾音器更有效",
+   "text": "超过 0.52 m，全向拾音器收到的混响声压就超过直达声，说话人稍远一点语音可懂度便急剧下降。若做吸声处理把 $T {60}$ 降到 0.25 s，则 $r c=0.661\\ \\mathrm{m}$（+26.6%）；若再改用单向心形拾音器（GA/T 1758 表 3 要求 135°/180° 灵敏度级差 ≤−8 dB），把后方与侧后反射进一步压低，等效可听距离还可增加。 结论：在小房间/硬质装修场景，吸声 + 指向性 + 靠近声源安装，比买更高灵敏度的全向拾音器有效得多。",
+   "url": "article.html?slug=surveillance-microphone"
+  },
+  {
+   "id": 4333,
+   "slug": "surveillance-microphone",
+   "article": "监控拾音器产品综述：把现场声压变成可校时、可举证的原始音频，从 GA/T 1758 电声门槛到平衡远传与禁装合规",
+   "category": "video",
+   "categoryName": "视频物联",
+   "section": "监控拾音器产品综述 › 三、技术原理 › 3.2 十四笔原创工程算例 › 【原创算例 12】阵列半波长间距与角分辨率：波束成形不是万能",
+   "text": "设阵列基线 $d$，为避免高频出现栅瓣（空间混叠），要求 $d\\le\\lambda/2=c/(2f {\\max})$。取 A 类上限 4 kHz、$c=343\\ \\mathrm{m/s}$： $$\\lambda {4\\mathrm{k}}=85.8\\ \\mathrm{mm}\\quad\\Rightarrow\\quad d {\\max}=42.9\\ \\mathrm{mm}$$ 若把阵元拉到 $d=100\\ \\mathrm{mm}$，在 4 kHz 就会出现栅瓣，定向拾音在高频反而不稳；而 1 kHz 时 $\\lambda=343\\ \\mathrm{mm}$ 无栅瓣，但 4 阵元的角度分辨率量级：",
+   "url": "article.html?slug=surveillance-microphone"
+  },
+  {
+   "id": 4334,
+   "slug": "surveillance-microphone",
+   "article": "监控拾音器产品综述：把现场声压变成可校时、可举证的原始音频，从 GA/T 1758 电声门槛到平衡远传与禁装合规",
+   "category": "video",
+   "categoryName": "视频物联",
+   "section": "监控拾音器产品综述 › 三、技术原理 › 3.2 十四笔原创工程算例 › 【原创算例 12】阵列半波长间距与角分辨率：波束成形不是万能",
+   "text": "$$\\Delta\\theta\\approx\\frac{\\lambda}{Nd}=\\frac{0.343}{4\\times0.1}=0.858\\ \\mathrm{rad}\\approx49.1^\\circ$$ 即 1 kHz 下 4 麦 100 mm 阵列几乎无法区分相距 1 m 的两个同时说话人。 结论：阵列拾音能改善特定方向的信噪比，但物理孔径决定了它无法替代合理布点与指向性选型；对司法证据场景，单通道原始录音仍应保留。",
+   "url": "article.html?slug=surveillance-microphone"
+  },
+  {
+   "id": 4335,
+   "slug": "surveillance-microphone",
+   "article": "监控拾音器产品综述：把现场声压变成可校时、可举证的原始音频，从 GA/T 1758 电声门槛到平衡远传与禁装合规",
+   "category": "video",
+   "categoryName": "视频物联",
+   "section": "监控拾音器产品综述 › 三、技术原理 › 3.2 十四笔原创工程算例 › 【原创算例 13】12 V 远供压降：一路 0.41 V，24 路共线 9.91 V",
+   "text": "模拟拾音器典型 12 V DC / 60 mA（工程基准）。100 m 的 0.5 mm² 双绞线环路电阻（铜电阻率 $\\rho {\\mathrm{Cu}}=0.0172\\ \\Omega\\cdot\\mathrm{mm^2/m}$）： $$R {\\mathrm{loop}}=\\frac{0.0172\\times2\\times100}{0.5}=6.88\\ \\Omega$$",
+   "url": "article.html?slug=surveillance-microphone"
+  },
+  {
+   "id": 4336,
+   "slug": "surveillance-microphone",
+   "article": "监控拾音器产品综述：把现场声压变成可校时、可举证的原始音频，从 GA/T 1758 电声门槛到平衡远传与禁装合规",
+   "category": "video",
+   "categoryName": "视频物联",
+   "section": "监控拾音器产品综述 › 三、技术原理 › 3.2 十四笔原创工程算例 › 【原创算例 13】12 V 远供压降：一路 0.41 V，24 路共线 9.91 V",
+   "text": "单路压降 $\\Delta U=0.06\\times6.88=0.413\\ \\mathrm{V}$（3.44%），末端 11.59 V，稳稳落在 GA/T 1758-2020 5.4.2 直流 75% 125% 适应窗口（9 15 V）内。但若图省事让 24 路（1.44 A）共用一根 0.5 mm² 干线拉 100 m： $$\\Delta U {24}=1.44\\times6.88=9.91\\ \\mathrm{V}\\quad\\Rightarrow\\quad U {\\mathrm{end}}=12-9.91=2.09\\ \\mathrm{V}<9\\ \\mathrm{V}$$",
+   "url": "article.html?slug=surveillance-microphone"
+  },
+  {
+   "id": 4337,
+   "slug": "surveillance-microphone",
+   "article": "监控拾音器产品综述：把现场声压变成可校时、可举证的原始音频，从 GA/T 1758 电声门槛到平衡远传与禁装合规",
+   "category": "video",
+   "categoryName": "视频物联",
+   "section": "监控拾音器产品综述 › 三、技术原理 › 3.2 十四笔原创工程算例 › 【原创算例 13】12 V 远供压降：一路 0.41 V，24 路共线 9.91 V",
+   "text": "末端彻底欠压，拾音器静默失效或噪声激增。 工程做法：每路独立双绞供电或分区供电，主干线截面按总电流反推，远端预留 ≥9 V 校核点；并联点位须防反接（GA/T 1758-2020 5.4.3）。",
+   "url": "article.html?slug=surveillance-microphone"
+  },
+  {
+   "id": 4338,
+   "slug": "surveillance-microphone",
+   "article": "监控拾音器产品综述：把现场声压变成可校时、可举证的原始音频，从 GA/T 1758 电声门槛到平衡远传与禁装合规",
+   "category": "video",
+   "categoryName": "视频物联",
+   "section": "监控拾音器产品综述 › 三、技术原理 › 3.2 十四笔原创工程算例 › 【原创算例 14】30 日留存、证据哈希与禁装处罚账",
+   "text": "按国务院令第 799 号第十七条，公共安全视频系统收集的信息保存不少于 30 日；由算例 7，16 kHz·16 bit PCM 单路 30 日为 82.94 GB，200 路为 16.59 TB 。容量可规划，但 证据可用性取决于三件事 ： 原始性 ：落盘时同时计算原始音频流 SHA-256 并写入台账；按 SF/T 0119-2021《声像资料鉴定通用规范》，录音真实性鉴定含原始性鉴定与完整性鉴定，事后转码/裁剪会破坏链条。 处理留痕 ：GA/T 1431-2017 要求降噪及语音增强处理按规范记录说明；建议元数据显式记录 AGC 开关、降噪开关、SNRI 实测与校时偏差。",
+   "url": "article.html?slug=surveillance-microphone"
+  },
+  {
+   "id": 4339,
+   "slug": "surveillance-microphone",
+   "article": "监控拾音器产品综述：把现场声压变成可校时、可举证的原始音频，从 GA/T 1758 电声门槛到平衡远传与禁装合规",
+   "category": "video",
+   "categoryName": "视频物联",
+   "section": "监控拾音器产品综述 › 三、技术原理 › 3.2 十四笔原创工程算例 › 【原创算例 14】30 日留存、证据哈希与禁装处罚账",
+   "text": "安装合法性 ：违反第八条禁装区域，按第二十七条 没收设备设施、删除信息，个人罚 5000 10000 元、单位罚 10000 20000 元，直接责任人罚 5000 10000 元 ；「偷窥、偷拍、窃听他人隐私」构成违反治安管理行为的依法给予治安管理处罚，构成犯罪的依法追究刑事责任。未设显著提示标识的，按第十三条由公安机关责令改正。 结论：拾音器的选型表里，第一栏应当是「点位合法性」，而不是「灵敏度」。",
+   "url": "article.html?slug=surveillance-microphone"
+  },
+  {
+   "id": 4340,
+   "slug": "surveillance-microphone",
+   "article": "监控拾音器产品综述：把现场声压变成可校时、可举证的原始音频，从 GA/T 1758 电声门槛到平衡远传与禁装合规",
+   "category": "video",
+   "categoryName": "视频物联",
+   "section": "监控拾音器产品综述 › 三、技术原理 › 3.3 三套指标口径不可混用",
+   "text": "口径 代表标准 考核对象 典型数值 常见误用 产品电声口径 GA/T 1758-2020 5.3 有线模拟拾音器单体（自由场、消声室、84 dB SPL 参考点、背景 ≤30 dB(A)） 等效噪声级 ≤40 dB(A)、THD ≤3%、SNRI 宜 ≥3 dB、输出阻抗宜 ≤100 Ω 拿去当「现场能听多远」的承诺 系统声音复核口径 GB 50394-2007 条文说明 5.2.9、GB 50348-2018 9.4.2 报警现场声音复核装置（背景 ≤45 dB(A)、灵敏度 90% 档） 信噪比 ≥45 dB，清晰探测话音与走动/撬/挖/凿/锯声 与产品参考点 SNR 混为一谈",
+   "url": "article.html?slug=surveillance-microphone"
+  },
+  {
+   "id": 4341,
+   "slug": "surveillance-microphone",
+   "article": "监控拾音器产品综述：把现场声压变成可校时、可举证的原始音频，从 GA/T 1758 电声门槛到平衡远传与禁装合规",
+   "category": "video",
+   "categoryName": "视频物联",
+   "section": "监控拾音器产品综述 › 三、技术原理 › 3.3 三套指标口径不可混用",
+   "text": "审讯取证口径 GA/T 882-2014 4.3.1.3/.4、4.3.4.1 讯问同步录音录像系统（心形指向、16 kHz/16 bit、≥2 路独立音频） 灵敏度 −40 dB±3 dB、频响 50 Hz 15 kHz、SNR 65 dB、动态范围 96 dB 用普通监控拾音器直接顶替审讯取证设备",
+   "url": "article.html?slug=surveillance-microphone"
+  },
+  {
+   "id": 4342,
+   "slug": "surveillance-microphone",
+   "article": "监控拾音器产品综述：把现场声压变成可校时、可举证的原始音频，从 GA/T 1758 电声门槛到平衡远传与禁装合规",
+   "category": "video",
+   "categoryName": "视频物联",
+   "section": "监控拾音器产品综述 › 三、技术原理 › 3.4 从勘查到取证的合规闭环",
+   "text": "图 3：安装与证据合规闭环 （禁装区排查 → 声学勘测与指向选型 → 平衡/隔离链路施工 → 同步校时与检听验收 → 30 日留存与哈希留痕 → 降噪处理记录，异常分支显式标注对应阶段） ---",
+   "url": "article.html?slug=surveillance-microphone"
+  },
+  {
+   "id": 4343,
+   "slug": "surveillance-microphone",
+   "article": "监控拾音器产品综述：把现场声压变成可校时、可举证的原始音频，从 GA/T 1758 电声门槛到平衡远传与禁装合规",
+   "category": "video",
+   "categoryName": "视频物联",
+   "section": "监控拾音器产品综述 › 四、产品功能与差异化",
+   "text": "功能 / 特性 工程含义 与相邻品类差异 声音复核联动 报警触发时调出对应点位声音与画面，验证是否误报（GB 50348-2018 9.4.2） 红外对射/张力围栏只给开关量，是否真实入侵需声音/图像复核 原始完整性记录 与视频同步落盘、同源校时、保留原始码流与哈希（GB 50395 强条 5.0.5） 普通语音对讲只追求「听得清」，不要求原始性鉴定 降噪 / SNRI 提升含噪语音信噪比，GA/T 1758 仅对 A 类要求宜 ≥3 dB 与 AI 音频增强不同：后者可生成/重构语音，证据风险更高",
+   "url": "article.html?slug=surveillance-microphone"
+  },
+  {
+   "id": 4344,
+   "slug": "surveillance-microphone",
+   "article": "监控拾音器产品综述：把现场声压变成可校时、可举证的原始音频，从 GA/T 1758 电声门槛到平衡远传与禁装合规",
+   "category": "video",
+   "categoryName": "视频物联",
+   "section": "监控拾音器产品综述 › 四、产品功能与差异化",
+   "text": "指向性选择 全向 / 单向 / 双向，按 GA/T 1758 表 3 的角度级差验收 摄像机靠视场角约束空间，拾音器靠指向性 + 声学衰减，边界更模糊 环境声动作识别输入 B 类覆盖 100 Hz 12 kHz，为撬/砸/凿声与后续 AI 音频事件提供原始波形 AI 边缘计算终端处理的是视频结构化，不替代前端声学采集 公安联网音频 按 GB/T 28181-2022 编码、PS 封装、RTP 传输与校时 平台侧 VMS 负责转发/存储/级联，拾音器只负责前端采集与编码一致性",
+   "url": "article.html?slug=surveillance-microphone"
+  },
+  {
+   "id": 4345,
+   "slug": "surveillance-microphone",
+   "article": "监控拾音器产品综述：把现场声压变成可校时、可举证的原始音频，从 GA/T 1758 电声门槛到平衡远传与禁装合规",
+   "category": "video",
+   "categoryName": "视频物联",
+   "section": "监控拾音器产品综述 › 四、产品功能与差异化",
+   "text": "差异化总结 ：监控拾音器是整条音视频证据链里 单价最低、标准最窄（仅覆盖有线模拟）、法律约束最重 的一环。它的价值不在「音质多HiFi」，而在「在合法点位上，用可核验的电声指标，交付一段与视频同步、未被无记录改写、保存 ≥30 日的原始音频」。 ---",
+   "url": "article.html?slug=surveillance-microphone"
+  },
+  {
+   "id": 4346,
+   "slug": "surveillance-microphone",
+   "article": "监控拾音器产品综述：把现场声压变成可校时、可举证的原始音频，从 GA/T 1758 电声门槛到平衡远传与禁装合规",
+   "category": "video",
+   "categoryName": "视频物联",
+   "section": "监控拾音器产品综述 › 五、应用场景",
+   "text": "场景 痛点 方案 价值 银行/超市收银柜台 纠纷与抢劫警情需还原对话与动作声，大厅背景噪声高 A 类或 B 类心形指向拾音器对准柜台，单向收音 + 关 AGC 主通道 + 独立监听通道 与柜员制视频同步回放，纠纷举证有据可查 讯问/询问室 对语音清晰度、动态范围、采样率与原始性要求最高 GA/T 882-2014 心形指向、−40 dB±3 dB、50 Hz 15 kHz、SNR 65 dB、16 kHz/16 bit、≥2 路独立音频输入；房间吸声降 $T {60}$ 满足同步录音录像与司法真实性/完整性检验",
+   "url": "article.html?slug=surveillance-microphone"
+  },
+  {
+   "id": 4347,
+   "slug": "surveillance-microphone",
+   "article": "监控拾音器产品综述：把现场声压变成可校时、可举证的原始音频，从 GA/T 1758 电声门槛到平衡远传与禁装合规",
+   "category": "video",
+   "categoryName": "视频物联",
+   "section": "监控拾音器产品综述 › 五、应用场景",
+   "text": "周界/库房/配电间声音复核 红外对射或入侵报警误报率高，需确认是撬砸还是风物 B 类拾音器（100 Hz 12 kHz）+ 平衡远传 + 与报警联动录像；避开风机与强电 降低出警空跑率，保留撬/凿/锯瞬态证据 出入口/服务窗口对讲 拾音与扬声器共址，易啸叫与远端回声 采集与对讲分通道，AEC 只在通话链路启用，录音保留原始流 通话可用且证据不被 AEC 改写 户外周界/停车场 风噪、雨水、温变与长线供电同时施压 防风罩 + 高通去低频风噪 + IP66 防护 + 独立 12 V 供电 + 平衡屏蔽线 避免「风一吹全是噪声」「共线欠压静默失效」 ---",
+   "url": "article.html?slug=surveillance-microphone"
+  },
+  {
+   "id": 4348,
+   "slug": "surveillance-microphone",
+   "article": "监控拾音器产品综述：把现场声压变成可校时、可举证的原始音频，从 GA/T 1758 电声门槛到平衡远传与禁装合规",
+   "category": "video",
+   "categoryName": "视频物联",
+   "section": "监控拾音器产品综述 › 六、实际案例与设计方案 › 案例一：银行营业厅柜台风噪与串音整改——从「全向 + AGC」到「心形 + 双通道」",
+   "text": "需求 ：12 个柜台，原配全向拾音器 + AGC 常开，纠纷回放时邻柜串音、空调低频与 AGC 抽吸声明显，客户投诉「听不清谁说的」。 核算 ：营业厅背景约 62 dB(A)，按算例 1 合成底噪约 62 dB(A)，65 dB(A) 正常语音在 15 dB SNR 下半径仅约 0.22 m；全向 + 房间硬质装修（$T {60}\\approx0.9\\ \\mathrm{s}$）临界距离 $r c=0.057\\sqrt{V/0.9}$ 不足 0.4 m，混响与邻柜串音压过直达声；算例 6 的 AGC 4:1 又把轻声与喊话压成同一电平，丢失情绪与声压线索。",
+   "url": "article.html?slug=surveillance-microphone"
+  },
+  {
+   "id": 4349,
+   "slug": "surveillance-microphone",
+   "article": "监控拾音器产品综述：把现场声压变成可校时、可举证的原始音频，从 GA/T 1758 电声门槛到平衡远传与禁装合规",
+   "category": "video",
+   "categoryName": "视频物联",
+   "section": "监控拾音器产品综述 › 六、实际案例与设计方案 › 案例一：银行营业厅柜台风噪与串音整改——从「全向 + AGC」到「心形 + 双通道」",
+   "text": "方案 ：每柜改 A 类心形指向（135°/180° ≤−8 dB）吸顶/挡板近距安装（距口部 0.6 0.9 m），主录通道关 AGC/降噪并保留原始 PCM，另开监听通道启用 AGC；柜台背板加吸声板把 $T {60}$ 降到 0.5 s 以下；供电改每路独立 12 V，音频走平衡双绞 + 隔离变压器（算例 5、13）。 交付价值 ：录音可懂度与说话人区分度提升，元数据明确记录处理开关状态，满足纠纷举证的原始性要求。",
+   "url": "article.html?slug=surveillance-microphone"
+  },
+  {
+   "id": 4350,
+   "slug": "surveillance-microphone",
+   "article": "监控拾音器产品综述：把现场声压变成可校时、可举证的原始音频，从 GA/T 1758 电声门槛到平衡远传与禁装合规",
+   "category": "video",
+   "categoryName": "视频物联",
+   "section": "监控拾音器产品综述 › 六、实际案例与设计方案 › 案例二：看守所讯问室同步录音录像达标改造——按 GA/T 882 逐条校核",
+   "text": "需求 ：既有系统用普通全向监控拾音器，鉴定机构指出频响与 SNR 不满足讯问取证要求。 核算 ：按 GA/T 882-2014 4.3.1.3/.4，须心形指向、灵敏度 −40 dB±3 dB、频响 50 Hz 15 kHz、SNR 65 dB、动态范围 96 dB、16 kHz/16 bit、≥2 路独立音频输入；按算例 7，16 bit 理论 SNR 98.08 dB 与动态范围 96 dB 同量级，但必须用低底噪前端与安静声学环境才能兑现；按算例 11，房间 33.6 m³、$T {60}=0.4\\ \\mathrm{s}$ 时临界距离 0.522 m，必须近距对准并做吸声。",
+   "url": "article.html?slug=surveillance-microphone"
+  },
+  {
+   "id": 4351,
+   "slug": "surveillance-microphone",
+   "article": "监控拾音器产品综述：把现场声压变成可校时、可举证的原始音频，从 GA/T 1758 电声门槛到平衡远传与禁装合规",
+   "category": "video",
+   "categoryName": "视频物联",
+   "section": "监控拾音器产品综述 › 六、实际案例与设计方案 › 案例二：看守所讯问室同步录音录像达标改造——按 GA/T 882 逐条校核",
+   "text": "方案 ：更换心形指向取证级拾音器，双路独立音频输入分别录取讯问人与被讯问人；房间加吸声降 $T {60}$ 至 0.25 s；统一 NTP 校时（≤24 h、偏差 ≤5 s），存原始 16 kHz/16 bit 码流与 SHA-256 哈希，降噪/增强另存副本并写处理说明（GA/T 1431-2017、SF/T 0119-2021）。 交付价值 ：从「有录音」升级到「经得起真实性/完整性鉴定」，同时规避 GB 50395 强条 5.0.5 的原始完整性风险。",
+   "url": "article.html?slug=surveillance-microphone"
+  },
+  {
+   "id": 4352,
+   "slug": "surveillance-microphone",
+   "article": "监控拾音器产品综述：把现场声压变成可校时、可举证的原始音频，从 GA/T 1758 电声门槛到平衡远传与禁装合规",
+   "category": "video",
+   "categoryName": "视频物联",
+   "section": "监控拾音器产品综述 › 六、实际案例与设计方案 › 案例三：园区周界声音复核——100 m 平衡远传与共线欠压的双账校核",
+   "text": "需求 ：园区 24 个周界杆位配 B 类拾音器，与红外对射联动声音复核，杆位距机房 80 100 m，原方案 24 路共用一根 0.5 mm² 供电线 + 非平衡 RCA 传音。 核算 ：按算例 13，24 路 1.44 A 共线 100 m 压降 9.91 V，末端仅 2.09 V < 9 V 下限 → 必然欠压；按算例 5，地电位差 50 mV 非平衡直连时干扰比 5.64 mV 信号高 18.96 dB → 完全淹没；按算例 4，100 Ω 输出阻抗驱动 100 m 线电容 15 nF，12 kHz 仅衰减 0.055 dB → 只要改平衡，带宽不是问题。",
+   "url": "article.html?slug=surveillance-microphone"
+  },
+  {
+   "id": 4353,
+   "slug": "surveillance-microphone",
+   "article": "监控拾音器产品综述：把现场声压变成可校时、可举证的原始音频，从 GA/T 1758 电声门槛到平衡远传与禁装合规",
+   "category": "video",
+   "categoryName": "视频物联",
+   "section": "监控拾音器产品综述 › 六、实际案例与设计方案 › 案例三：园区周界声音复核——100 m 平衡远传与共线欠压的双账校核",
+   "text": "方案 ：供电改为每 4 路分区、主干 4 mm² + 末端 1.0 mm² 独立支线，逐点验 ≥9 V；音频改为平衡双绞屏蔽 + 单端接地 + 1:1 隔离变压器；B 类拾音器加防风罩与 120 Hz 高通（记录该处理），与对射报警联动拉起录像并保留原始流；全点位避开国务院令第 799 号第八条区域，设置显著提示标识。 交付价值 ：一次根治「远端静默 + 工频嗡声」两类顽疾，声音复核真正可用于辨认撬/砸/凿动作声。",
+   "url": "article.html?slug=surveillance-microphone"
+  },
+  {
+   "id": 4354,
+   "slug": "surveillance-microphone",
+   "article": "监控拾音器产品综述：把现场声压变成可校时、可举证的原始音频，从 GA/T 1758 电声门槛到平衡远传与禁装合规",
+   "category": "video",
+   "categoryName": "视频物联",
+   "section": "监控拾音器产品综述 › 六、实际案例与设计方案 › 常见故障与快速定位表",
+   "text": "症状 高概率根因 快速定位与处理 远端无声或时断时续 共线供电欠压、极性反接、超出 75% 125% 窗口（算例 13） 测末端电压 ≥9 V（12 V 系统）；分组独立供电；核对 5.4.3 反接保护 工频嗡声 / 电机干扰 非平衡长线、地环路、与强电共管（算例 5） 改平衡双绞 + 屏蔽单端接地 + 隔离变压器；与强电分槽 ≥规范间距 高频发闷、动作声听不出 输出阻抗过高遇长线电容（算例 4）、误选 A 类、被低通/高通砍掉 核对输出阻抗 ≤100 Ω、B 类 100 Hz 12 kHz 与高通设置 声音忽大忽小、敲击瞬态消失 AGC 压缩与释放时间（算例 6） 主录通道关 AGC；另开监听通道",
+   "url": "article.html?slug=surveillance-microphone"
+  },
+  {
+   "id": 4355,
+   "slug": "surveillance-microphone",
+   "article": "监控拾音器产品综述：把现场声压变成可校时、可举证的原始音频，从 GA/T 1758 电声门槛到平衡远传与禁装合规",
+   "category": "video",
+   "categoryName": "视频物联",
+   "section": "监控拾音器产品综述 › 六、实际案例与设计方案 › 常见故障与快速定位表",
+   "text": "大风天全是低频轰鸣 风噪动压量级远超语音（算例 10） 加防风罩 + 120 150 Hz 高通 + 背风安装，记录处理 回放时嘴型与声音错位 音视频不同源校时、传输链路时延不一致（算例 9） 统一 NTP/SIP 校时，核采集延时 ≤200 ms 与 PS/RTP 时间戳 联网平台搜不到音频轨 编码/PSM/SDP 口径不匹配（算例 8） 核对 GB/T 28181-2022 附录 F：G.711A 0x90、AAC 0x0F、PT 102、8 kHz",
+   "url": "article.html?slug=surveillance-microphone"
+  },
+  {
+   "id": 4356,
+   "slug": "surveillance-microphone",
+   "article": "监控拾音器产品综述：把现场声压变成可校时、可举证的原始音频，从 GA/T 1758 电声门槛到平衡远传与禁装合规",
+   "category": "video",
+   "categoryName": "视频物联",
+   "section": "监控拾音器产品综述 › 六、实际案例与设计方案 › 常见故障与快速定位表",
+   "text": "司法鉴定不认可录音 原始性/完整性链条缺失、降噪无记录（算例 14） 保留原始流与哈希、记录 AGC/降噪开关与处理说明、按 GA/T 1430/1431 与 SF/T 0119 执行 ---",
+   "url": "article.html?slug=surveillance-microphone"
+  },
+  {
+   "id": 4357,
+   "slug": "surveillance-microphone",
+   "article": "监控拾音器产品综述：把现场声压变成可校时、可举证的原始音频，从 GA/T 1758 电声门槛到平衡远传与禁装合规",
+   "category": "video",
+   "categoryName": "视频物联",
+   "section": "监控拾音器产品综述 › 七、市场背景与趋势",
+   "text": "合规驱动强于性能驱动 ：国务院令第 799 号自 2025-04-01 施行后，禁装区域、显著标识、30 日留存与窃听罚则成为拾音器项目的一票否决项；2026 年《民法典》声音权益与 AI 语音合成的司法实践进一步收紧了声音数据的使用边界。 标准体系存在明确空白 ：GA/T 1758-2020 只覆盖有线模拟拾音器，无线与数字音频输出产品无专门产品标准；GB 37300 修订稿（2026-07 草案）补上了采样率、采集延时与校时口径，但正式发布前仍属趋势参考。工程验收宜采用「模拟产品按 GA/T 1758 + 数字系统按 GB/T 28181/GB 50395 + 取证按 GA/T 882/GA/T 1430 系列」的组合框架。",
+   "url": "article.html?slug=surveillance-microphone"
+  },
+  {
+   "id": 4358,
+   "slug": "surveillance-microphone",
+   "article": "监控拾音器产品综述：把现场声压变成可校时、可举证的原始音频，从 GA/T 1758 电声门槛到平衡远传与禁装合规",
+   "category": "video",
+   "categoryName": "视频物联",
+   "section": "监控拾音器产品综述 › 七、市场背景与趋势",
+   "text": "从「能听清」走向「能举证、可审计」 ：原始码流哈希、处理链留痕、时间戳一致性、禁装区点位台账正在成为政府采购与金融/司法行业招标的硬条款；AI 降噪与语音增强须在「可懂度」与「证据原始性」之间保留可切换的双通道。 与视频结构化融合但不可替代 ：AI 音频事件（撬砸、尖叫、异常响动）可减少无效录像调阅，但算法输出只是线索，原始声波形仍是证据本体；前端采集质量与声学布点决定后端分析上限。 ---",
+   "url": "article.html?slug=surveillance-microphone"
+  },
+  {
+   "id": 4359,
+   "slug": "surveillance-microphone",
+   "article": "监控拾音器产品综述：把现场声压变成可校时、可举证的原始音频，从 GA/T 1758 电声门槛到平衡远传与禁装合规",
+   "category": "video",
+   "categoryName": "视频物联",
+   "section": "监控拾音器产品综述 › 附录 A：标准与依据清单",
+   "text": "标准 / 法规 状态与关键条款 本篇用途 GA/T 1758-2020《安防拾音器通用技术要求》 2020-11-27 发布 / 2021-05-01 实施，现行，推荐性行标，SAC/TC100 归口； 仅适用于有线模拟拾音器，不适用于无线与数字音频输出拾音器 ；4.2 分类、5.2 接口、5.3 电声性能、5.4 电源、5.6 EMC、5.8 稳定性、6.1 试验条件、6.4 试验方法、表 7 检验要求 核心产品标准（参数表、算例 1/2/3/4/11/13）",
+   "url": "article.html?slug=surveillance-microphone"
+  },
+  {
+   "id": 4360,
+   "slug": "surveillance-microphone",
+   "article": "监控拾音器产品综述：把现场声压变成可校时、可举证的原始音频，从 GA/T 1758 电声门槛到平衡远传与禁装合规",
+   "category": "video",
+   "categoryName": "视频物联",
+   "section": "监控拾音器产品综述 › 附录 A：标准与依据清单",
+   "text": "GB 50395-2007《视频安防监控系统工程设计规范》 2007-08-01 实施；强条 3.0.3、5.0.4(3)、5.0.5、5.0.7(3)；5.0.7(5)、6.0.7(4)、3.0.5、8.0.1 原始完整性、同步记录回放、阻抗兼容与同相供电 GB 50348-2018《安全防范工程技术标准》 现行；9.4.2 第 12 项报警声音/图像复核 系统级声音复核验收 GB 50394-2007《入侵报警系统工程设计规范》 现行；5.2.9 及条文说明：背景 ≤45 dB(A)、灵敏度 90% 档、信噪比 ≥45 dB 声音复核口径（算例 1/3）",
+   "url": "article.html?slug=surveillance-microphone"
+  },
+  {
+   "id": 4361,
+   "slug": "surveillance-microphone",
+   "article": "监控拾音器产品综述：把现场声压变成可校时、可举证的原始音频，从 GA/T 1758 电声门槛到平衡远传与禁装合规",
+   "category": "video",
+   "categoryName": "视频物联",
+   "section": "监控拾音器产品综述 › 附录 A：标准与依据清单",
+   "text": "GB/T 28181-2022《公共安全视频监控联网系统 信息传输、交换、控制技术要求》 2022-12-30 发布 / 2023-07-01 实施；6.2/6.3、附录 C/F.4/F.10、PSM 流类型、AAC PT 102 音频编解码、PS 封装、RTP 与校时（算例 8/9） GB/T 25724-2017《公共安全视频监控数字视音频编解码技术要求》 现行（2024 年列入修订计划）；SVAC 视音频与监控扩展数据 数字视音频封装与同步数据",
+   "url": "article.html?slug=surveillance-microphone"
+  },
+  {
+   "id": 4362,
+   "slug": "surveillance-microphone",
+   "article": "监控拾音器产品综述：把现场声压变成可校时、可举证的原始音频，从 GA/T 1758 电声门槛到平衡远传与禁装合规",
+   "category": "video",
+   "categoryName": "视频物联",
+   "section": "监控拾音器产品综述 › 附录 A：标准与依据清单",
+   "text": "GA/T 1127-2025《安全防范视频监控摄像机》 2025-10-13 发布 / 2026-02-01 实施，代替 GA/T 1127-2023、1128-2013、645-2014；新增具备拾音功能摄像机的拾音要求、网络安全 Ⅰ Ⅳ 级 摄像机内置拾音功能的关联标准 GA/T 882-2014《讯问同步录音录像系统技术要求》 2014-10-21 发布/实施；4.3.1.3/.4、4.3.4.1 审讯取证口径（算例 3/7、案例二）",
+   "url": "article.html?slug=surveillance-microphone"
+  },
+  {
+   "id": 4363,
+   "slug": "surveillance-microphone",
+   "article": "监控拾音器产品综述：把现场声压变成可校时、可举证的原始音频，从 GA/T 1758 电声门槛到平衡远传与禁装合规",
+   "category": "video",
+   "categoryName": "视频物联",
+   "section": "监控拾音器产品综述 › 附录 A：标准与依据清单",
+   "text": "GB 37300 修订稿《公共安全重点区域视频图像信息采集规范》 2026-07-28 征求意见稿（非现行强制）；5.3 音频信息、6.2.5 采样率、6.3 延时、6.4 校时 趋势口径，明确标注未生效 GA/T 1430-2017 / GA/T 1431-2017 / SF/T 0119-2021 录音真实性检验、降噪及语音增强技术规范、声像资料鉴定通用规范 证据原始性与处理留痕（算例 14） 国务院令第 799 号《公共安全视频图像信息系统管理条例》 2025-01-13 公布 / 2025-04-01 施行；第八/十三/十七/二十七条 禁装区、显著标识、30 日留存与罚则（算例 14）",
+   "url": "article.html?slug=surveillance-microphone"
+  },
+  {
+   "id": 4364,
+   "slug": "surveillance-microphone",
+   "article": "监控拾音器产品综述：把现场声压变成可校时、可举证的原始音频，从 GA/T 1758 电声门槛到平衡远传与禁装合规",
+   "category": "video",
+   "categoryName": "视频物联",
+   "section": "监控拾音器产品综述 › 附录 A：标准与依据清单",
+   "text": "《民法典》第 1023 条第 2 款；《个人信息保护法》第 26/28/29 条 现行；声音权益参照肖像权保护；声纹按敏感个人信息对待需单独同意 声音数据使用边界 GB/T 12060.4-2012 / GB/T 15211-2013 / GB 16796-2009 / GB/T 30148-2013 / GB/T 4208-2017 / ITU-T G.160-2012 App.II GA/T 1758-2020 引用试验依据与 SNRI 算法 电声测量、环境适应性、安全、EMC、IP 与降噪评价",
+   "url": "article.html?slug=surveillance-microphone"
+  },
+  {
+   "id": 4365,
+   "slug": "surveillance-microphone",
+   "article": "监控拾音器产品综述：把现场声压变成可校时、可举证的原始音频，从 GA/T 1758 电声门槛到平衡远传与禁装合规",
+   "category": "video",
+   "categoryName": "视频物联",
+   "section": "监控拾音器产品综述 › 附录 A：标准与依据清单",
+   "text": "诚实边界 ：GA/T 1400.1-2017《公安视频图像信息应用系统 第 1 部分：通用技术要求》本体未对拾音器给出电声指标数值；AEC、AGC 与「拾音距离/覆盖面积」在现行国标与行标中均无数值规定；GB 37300 修订稿数值不得作为现行强制验收依据。厂商公布的降噪 dB 数、AEC 收敛时间与覆盖面积均为企业口径，未独立复现。",
+   "url": "article.html?slug=surveillance-microphone"
+  },
+  {
+   "id": 4366,
+   "slug": "surveillance-microphone",
+   "article": "监控拾音器产品综述：把现场声压变成可校时、可举证的原始音频，从 GA/T 1758 电声门槛到平衡远传与禁装合规",
+   "category": "video",
+   "categoryName": "视频物联",
+   "section": "监控拾音器产品综述 › 附录 B：选型与验收核对清单",
+   "text": "[ ] 点位已对照国务院令第 799 号第八条排除禁装区，并设置显著提示标识（第十三条） [ ] 已按用途确定 A 类（语音）或 B 类（环境声），频响覆盖符合 GA/T 1758-2020 5.3.2 [ ] 已核对 GA/T 1758-2020 表 7 的 A 类不合格项检测报告（含 7 天稳定性、IP20、EMC） [ ] 自由场灵敏度级允差 ±3 dB、可调 ≥10 dB；输出阻抗宜 ≤100 Ω；等效噪声级 ≤40 dB(A)；THD ≤3% [ ] 指向性图案符合表 3（单向 135°/180° ≤−8 dB；双向 90° ≤−20 dB）",
+   "url": "article.html?slug=surveillance-microphone"
+  },
+  {
+   "id": 4367,
+   "slug": "surveillance-microphone",
+   "article": "监控拾音器产品综述：把现场声压变成可校时、可举证的原始音频，从 GA/T 1758 电声门槛到平衡远传与禁装合规",
+   "category": "video",
+   "categoryName": "视频物联",
+   "section": "监控拾音器产品综述 › 附录 B：选型与验收核对清单",
+   "text": "[ ] 带降噪 A 类已测 SNRI 宜 ≥3 dB（ITU-T G.160-2012 App.II），并明确检测时降噪开关状态 [ ] 供电末端电压在额定 75% 125% 窗口内；极性反接保护有效；每路/分区独立供电已核算压降 [ ] 长距离链路为平衡双绞 + 屏蔽 + 单端接地 + 隔离变压器，与强电分槽 [ ] 数字接入已核对 GB/T 28181-2022 编码、PS 流类型、RTP 负载与 SDP 参数 [ ] 已做声学勘测（背景噪声、$T {60}$/临界距离）并保留测点记录；未把厂家「覆盖面积」写进验收",
+   "url": "article.html?slug=surveillance-microphone"
+  },
+  {
+   "id": 4368,
+   "slug": "surveillance-microphone",
+   "article": "监控拾音器产品综述：把现场声压变成可校时、可举证的原始音频，从 GA/T 1758 电声门槛到平衡远传与禁装合规",
+   "category": "video",
+   "categoryName": "视频物联",
+   "section": "监控拾音器产品综述 › 附录 B：选型与验收核对清单",
+   "text": "[ ] 音视频同源校时（≤24 h、偏差 ≤5 s），采集延时 ≤200 ms（加密 ≤400 ms），同步回放实测通过 [ ] ≥30 日留存容量已核算；原始流 SHA-256、AGC/降噪开关状态与处理说明已纳入台账",
+   "url": "article.html?slug=surveillance-microphone"
+  },
+  {
+   "id": 4369,
+   "slug": "surveillance-microphone",
+   "article": "监控拾音器产品综述：把现场声压变成可校时、可举证的原始音频，从 GA/T 1758 电声门槛到平衡远传与禁装合规",
+   "category": "video",
+   "categoryName": "视频物联",
+   "section": "监控拾音器产品综述 › 附录 C：术语与缩略语",
+   "text": "术语 / 缩略语 含义 A 类 / B 类拾音器 GA/T 1758-2020 按用途划分：A 类语音采集（250 Hz 4 kHz），B 类现场环境声采集（100 Hz 12 kHz） 自由场灵敏度级 平面波自由场、0° 入射、额定条件下输出电压相对 1 V/Pa 的 dB 数，允差 ±3 dB 等效噪声级 拾音器固有噪声折算成的等效输入声压级，GA/T 1758-2020 限 ≤40 dB(A) SNRI 信噪比提高量（Signal to Noise Ratio Improvement），降噪开/关输出信噪比之差 AGC / AEC 自动增益控制 / 回音消除；现行标准均无量化数值",
+   "url": "article.html?slug=surveillance-microphone"
+  },
+  {
+   "id": 4370,
+   "slug": "surveillance-microphone",
+   "article": "监控拾音器产品综述：把现场声压变成可校时、可举证的原始音频，从 GA/T 1758 电声门槛到平衡远传与禁装合规",
+   "category": "video",
+   "categoryName": "视频物联",
+   "section": "监控拾音器产品综述 › 附录 C：术语与缩略语",
+   "text": "THD 总谐波失真；GA/T 1758-2020 限 84 dB SPL、250 Hz 与 1 kHz 时 ≤3% $T {60}$ / 临界距离 $r c$ 混响时间（声压衰减 60 dB 所需时间）/ 直达声与混响声相等的距离 PCM / PS / RTP 脉冲编码调制 / MPEG-2 节目流（GB/T 28181 存储封装）/ 实时传输协议 CMRR 共模抑制比，平衡接收抑制共模干扰的能力",
+   "url": "article.html?slug=surveillance-microphone"
+  },
+  {
+   "id": 4371,
+   "slug": "surveillance-microphone",
+   "article": "监控拾音器产品综述：把现场声压变成可校时、可举证的原始音频，从 GA/T 1758 电声门槛到平衡远传与禁装合规",
+   "category": "video",
+   "categoryName": "视频物联",
+   "section": "监控拾音器产品综述 › 附录 D：关键公式汇总",
+   "text": "公式 含义 出处 / 算例 $L p(r)=L {p,1\\mathrm{m}}-20\\log {10}r$ 自由场点声源距离衰减（$1/r$） 算例 1 $L {N,\\Sigma}=10\\log {10}\\!\\left(10^{L {N,\\mathrm{eq}}/10}+10^{L {\\mathrm{bg}}/10}\\right)$ 等效噪声与背景噪声按能量叠加 算例 1、3 $p=20\\times10^{-6}\\times10^{L p/20}\\ \\mathrm{Pa}$ 声压级与声压幅值换算（$p 0=20\\ \\mu\\mathrm{Pa}$） 算例 2",
+   "url": "article.html?slug=surveillance-microphone"
+  },
+  {
+   "id": 4372,
+   "slug": "surveillance-microphone",
+   "article": "监控拾音器产品综述：把现场声压变成可校时、可举证的原始音频，从 GA/T 1758 电声门槛到平衡远传与禁装合规",
+   "category": "video",
+   "categoryName": "视频物联",
+   "section": "监控拾音器产品综述 › 附录 D：关键公式汇总",
+   "text": "$G=20\\log {10}(U {\\mathrm{FS}}/U {84})\\ \\mathrm{dB}$ 前置增益预算 算例 2 $f c=1/(2\\pi R o C)$ 输出阻抗与长线分布电容构成的低通拐点 算例 4 $\\Delta L {\\mathrm{out}}=\\Delta L {\\mathrm{in}}/CR$ AGC 压缩比 $CR$ 下的输出动态变化 算例 6 $\\mathrm{SNR} {\\mathrm{ADC}}\\approx6.02N+1.76\\ \\mathrm{dB}$ $N$ bit 理想量化信噪比 算例 7 $q=\\tfrac12\\rho v^2$ 风动压量级估算（上界示意） 算例 10",
+   "url": "article.html?slug=surveillance-microphone"
+  },
+  {
+   "id": 4373,
+   "slug": "surveillance-microphone",
+   "article": "监控拾音器产品综述：把现场声压变成可校时、可举证的原始音频，从 GA/T 1758 电声门槛到平衡远传与禁装合规",
+   "category": "video",
+   "categoryName": "视频物联",
+   "section": "监控拾音器产品综述 › 附录 D：关键公式汇总",
+   "text": "$r c=0.057\\sqrt{V/T {60}}\\ \\mathrm{m}$ Sabine 临界距离 算例 11 $d\\le\\lambda/2=c/(2f {\\max})$；$\\Delta\\theta\\approx\\lambda/(Nd)$ 阵列无栅瓣间距与角分辨率量级 算例 12 $R {\\mathrm{loop}}=\\rho {\\mathrm{Cu}}2L/S$；$\\Delta U=IR {\\mathrm{loop}}$ 双绞供电环路电阻与压降 算例 13",
+   "url": "article.html?slug=surveillance-microphone"
   }
  ]
 }
